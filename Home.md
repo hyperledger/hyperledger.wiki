@@ -1,7 +1,11 @@
 Welcome to the Hyperledger Project wiki. 
 
 [Charter](https://www.hyperledger.org/about/charter)
-[Scope]()
+
+Scope
+
 Technical Steering Committee
+
 Projects
+
 Proposals
