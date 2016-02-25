@@ -1,1 +1,1 @@
-![](https://docs.google.com/presentation/d/1B4ix-7DDMxJccDZXzfUudXjosUUbT54UAfjZYqn9fiI/edit?usp=sharing)
+Presentation with [scope](https://docs.google.com/presentation/d/1B4ix-7DDMxJccDZXzfUudXjosUUbT54UAfjZYqn9fiI/edit?usp=sharing) defined
