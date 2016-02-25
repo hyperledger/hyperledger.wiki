@@ -8,4 +8,4 @@ Technical Steering Committee
 
 Projects
 
-Proposals
+[Proposals](https://github.com/hyperledger/hyperledger/wiki/Proposals)
