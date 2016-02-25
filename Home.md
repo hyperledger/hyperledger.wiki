@@ -4,7 +4,7 @@ Welcome to the Hyperledger Project wiki.
 
 Scope
 
-Technical Steering Committee
+[Technical Steering Committee](https://github.com/hyperledger/hyperledger/wiki/Technical-Steering-Committee)
 
 Projects
 
