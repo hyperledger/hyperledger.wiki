@@ -1,1 +1,1 @@
-Digital Assets-IBM joint proposal
+Digital Assets-IBM [joint proposal](https://docs.google.com/document/d/1XV6U3kgZ31vZOz2nBLGe3vJgoLTnmOwv5qf3wo4lI68/edit?usp=sharing)
