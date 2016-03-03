@@ -5,7 +5,7 @@ Chair: Christopher Ferris
 Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc)
 
 Minutes
-* March 3, 2016 minutes (coming shortly) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MUm93QlNobkxoRG8) / [Presentation - JP Morgan / Juno (proposed contribution)](https://drive.google.com/open?id=0B42vMkapQi1Ma000eEFRMm5sMk0)
+* March 3, 2016 minutes (coming shortly) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MUm93QlNobkxoRG8) / [Juno Deck (proposed contribution)](https://drive.google.com/open?id=0B42vMkapQi1Ma000eEFRMm5sMk0)
 * Feb 25, 2016 [minutes](https://docs.google.com/document/d/1e2WTwBWDCu8Otd-ZewOJM0Mz7VKAki7Hwh47FQ0YkBs/edit) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MQ2RTRXpudzEySUE)
 * Feb 18, 2016 [minutes](https://drive.google.com/open?id=1573SUIkIJPzqUV0uWEKWCXizKk5EF6qr6xWgPB_WEnM) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MTm84TDJoTjIxbFU)
 * Feb 11, 2016 [minutes](https://drive.google.com/open?id=1Vzij1qi0_aUqhQqEFI_zZ4R_TR7kBOgvdZ4aytX92s4)
