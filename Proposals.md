@@ -3,3 +3,5 @@ Please post project proposals as Google docs that are visible and commentable by
 2016-02-23 - Digital Asset-IBM [joint proposal](https://docs.google.com/document/d/1XV6U3kgZ31vZOz2nBLGe3vJgoLTnmOwv5qf3wo4lI68/edit?usp=sharing) for initial starting point.  
 
 2016-02-27 - [Project proposal template draft 0.2] (https://docs.google.com/document/d/1J4d_Mwq-qhP07LZw2buPlALoxdMpW926xePCH_Avw6c/edit?usp=sharing)
+
+2016-03-08 - [Project Lifecycle Proposal draft 0.1] (https://docs.google.com/document/d/1asqGu-6xlldY4uwmnkgJs3uhqUDa_wCdv9-cGUEEIOY/edit?usp=sharing)
