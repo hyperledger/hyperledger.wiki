@@ -13,8 +13,7 @@ Problem description
 .. This section is optional.
 .. Please use it to provide additional details (if available) about your user story
 .. (if warranted) for further expansion for clarity.  A detailed description of the
-.. problem. This should include the types of functions that you expect to run on
-.. OpenStack and their interactions both with OpenStack and with external systems.
+.. problem. How would the use case use the features of a blockchain?
 .. Please replace "None." with the problem description if you plan to use this
 .. section.
 
@@ -80,6 +79,34 @@ Related User Stories
 
 None.
 
+*Attributes*
+============
+
+Explain the user story relative to each of these attributes:
+
+Size - Number of parties involved in a single blockchain
+
+Connectivity - bandwidth / latency
+
+Identification - Permissioned/Anonymous
+
+Privacy requirements - 
+
+Audit requirements - 
+
+Transaction ordering - UTXO / transaction stream
+
+Finality  - how long does it take for a transaction to become irreversible?
+
+Embedded execution- 
+
+Consensus protocol
+
+Dispute resolution 
+  
+Others ?
+
+
 *Requirements*
 ==============
 .. This section is optional.  It might be useful to specify
@@ -103,8 +130,7 @@ None.
 =====================
 .. This section is optional.
 .. Please use this section to add references for standards or well-defined
-.. mechanisms.  You can also use this section to reference existing functionality
-.. that fits your user story outside of OpenStack.  If any of your requirements
+.. mechanisms.   If any of your requirements
 .. specifically call for the implementation of a standard or protocol or other
 .. well-defined mechanism, use this section to list them.
 
@@ -131,7 +157,7 @@ Glossary
 .. domain. If there are devices, appliances, or software stacks that you expect to
 .. interact with OpenStack, list them here.
 
-.. Remember: OpenStack is used for a large number of deployments, and the better
+.. Remember: The better
 .. you communicate your user story, the more likely it is to be considered by the
 .. project teams and the product working group.
 
