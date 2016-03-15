@@ -76,10 +76,10 @@ Related User Stories
 
 None.
 
-*Attributes*
-============
+*Characteristics*
+=================
 
-Explain the user story relative to each of these attributes:
+Explain the user story relative to each of these characteristics:
 
 Size - Number of parties involved in a single blockchain
 
