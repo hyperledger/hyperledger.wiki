@@ -1,6 +1,3 @@
-(based on OpenStack use case template)
-
-
 The title of your use case
 ==========================
 **Sections in** *italics* **are optional.**
@@ -165,3 +162,6 @@ Glossary
 .. **reST** reStructuredText is a simple markup language
 .. **TLA** Three-Letter Abbreviation is an abbreviation consisting of three letters
 .. **xyz** Another example abbreviation
+
+
+Acknowledgement: This is based on the OpenStack [use case template](https://github.com/openstack/openstack-user-stories/blob/master/user-story-template.rst)
