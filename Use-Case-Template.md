@@ -1,25 +1,9 @@
-.. This template should be in ReSTructured text. Please do not delete any of
-.. the sections in this template.  If you have nothing to say for a whole
-.. section, just write: None.  For help with syntax, see
-.. http://sphinx-doc.org/rest.html You can also use an online RST editor at
-.. rst.ninjs.org to generate proper RST.
+(based on OpenStack use case template)
 
 
 The title of your use case
 ==========================
 **Sections in** *italics* **are optional.**
-
-.. In order to propose submitting a User Story as a cross project spec replace
-.. 'Cross Project Spec - None' with 'Cross Project Spec - Ready for Submission'
-.. after this change is accepted and merged then submit the Cross Project Spec
-.. to the openstack/openstack-specs repository and replace 'Ready for
-.. Submission' with a link to the review, and after merger of the Cross Project
-.. spec with a link to the spec. Before proposing be sure to create and provide
-.. a link to the User Story Tracker
-
-Cross Project Spec - None
-
-User Story Tracker - None
 
 Problem description
 ====================
