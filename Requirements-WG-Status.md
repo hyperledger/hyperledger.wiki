@@ -1,4 +1,4 @@
-### Requirements WG Status as of 16-Mar-2016:
+### As of 16-Mar-2016:
 
 Requirements WG Members:
 
