@@ -6,11 +6,13 @@ Requirements WG Members:
 |-------------------------------------|-----------------------------|
 |Nikilesh Subramoniapillai Ajeetha    |                             |	
 |Tamas Blummer	                      |Digital Asset Holdings       |
+|Richard G Brown                      |R3 CEV                       |
 |Ian Carman	                      |                             |
 |Ovidiu Valentin Drugan Ph.d.	      |DNV GL                       |
 |Vishal Jadhav	                      |Bloomberg LP                 |
 |Benedikt Herudek                     |                             | 	
 |Patrick Holmes	*                     |Intel                        |
+|Alex Kane                            |Songtrust                    |
 |Igor Lilic                           |ConsenSys Enterprise         |
 |Frank Lu                             |IBM                          |
 |Primrose Mbanefo                     |Accenture                    |
@@ -26,7 +28,17 @@ We are developing a template for use cases [here](https://github.com/hyperledger
 
 ***
 
-We have the following source of use cases, which need to be written up:
+We plan to build up a collection of use cases, before organizing them into industries. We have the following source of use cases, which need to be written up:
+
+* Use cases discussed in the first Hyperledger face-to-face meeting.
+* IBM use cases [here](https://github.com/openblockchain/obc-docs/blob/master/biz/usecases.md)
+* Music publishing (Songtrust)
+
+***
+
+Plan to start regular meetings following the meeting at JP Morgan next week.
+
+
 
 
 
