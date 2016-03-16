@@ -36,8 +36,7 @@ We plan to build up a collection of use cases, before organizing them into indus
 
 ***
 
-Plan to start regular meetings following the meeting at JP Morgan next week.
-
+Plan to have some breakout sessions during the meeting at JP morning next week, and to begin weekly conference meeting following that.
 
 
 
