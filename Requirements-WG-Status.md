@@ -36,7 +36,7 @@ We plan to build up a collection of use cases, before organizing them into indus
 
 ***
 
-Plan to have some breakout sessions during the meeting at JP morning next week, and to begin weekly conference meeting following that.
+Plan to have some breakout sessions during the F2F next week, and to begin weekly conference meeting following that.
 
 
 
