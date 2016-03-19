@@ -19,6 +19,7 @@ Requirements WG Members:
 |Judy Priest                          |Cisco                        |
 |Stefan Teis                          |Deutsche Börse AG            |
 |Emmanuel Viale	                      |Accenture Technology Labs    |
+|Howard Huang	                      |                             |
 
 * _Leader_
 
