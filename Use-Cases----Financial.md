@@ -1,4 +1,4 @@
-Financial use cases here:
+F# inancial use cases here:
 
 * Credit Default Swaps (CDS)
 * Syndicated Loan
@@ -18,3 +18,6 @@ Financial use cases here:
 * Private/public company equity (stock certificates, various classes of such stock, membership interests, partnership interests)
 * Private/public company debt (Convertible Notes)
 * Mortgages
+
+# Requirements
+* Permissioned network - All network participants are linked to a validated identity. 
