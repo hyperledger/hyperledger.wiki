@@ -1,4 +1,4 @@
-Financial use cases here
+Financial use cases here:
 
 * Credit Default Swaps (CDS)
 * Syndicated Loan
