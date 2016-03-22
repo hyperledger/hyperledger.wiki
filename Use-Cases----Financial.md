@@ -15,3 +15,6 @@ Financial use cases here:
 * Trade Finance
 * Micro Lending
 * Micro Payment
+* Private/public company equity (stock certificates, various classes of such stock, membership interests, partnership interests)
+* Private/public company debt (Convertible Notes)
+
