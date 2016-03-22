@@ -16,20 +16,21 @@
 
 * Sensitive Record tracking (healthcare, manufacturing test results) - and sensitive records (e.g. medical device logs, IoT) could write their logs to a ledger.
 
-* Voting
-* Music
-  * Royalties, copyright
-* Tracking luxury items
-* Dynamic commerce (pay a driver to move out of the way)
-* Document tracking
-* Real estate
-  * Title
-  * Escrow
-  * Rental management
-*  Directory of blockchains (meta-blockchain - needs stronger correctness guarantees)
+* Voting - record that a particular person voted no more than once and ability to count votes. 
 
-* Human ID tracking - government could use to validate IDs, or to associate biometric data.
-
-
+* Music Royalties - record ID of every publisher, author, musician, etc. recording every song and all of the people associated with the song.
  
+* Tracking luxury items - (e.g. diamonds, jewelry, handbags) track items from the source to prevent counterfeiting. 
+
+* Record timestamping - prove that a record existing at given timestamp
+
+* Real estate title - track title history
+
+* Escrow - all of the steps to close, including verifying payment could be on the blockchain
+
+* Identification tracking - government could use to validate IDs, or to associate biometric data.
+
+* Dynamic commerce (pay a driver to move out of the way)
+* Property Rental management
+* Directory of blockchains (meta-blockchain - needs stronger correctness guarantees)
 
