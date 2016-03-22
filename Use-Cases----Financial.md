@@ -13,3 +13,4 @@ Financial use cases here
 * Commodities
 * Fixed Income
 * Equities
+* Trade Finance
