@@ -175,13 +175,14 @@ Explain why these requirements are needed for your user story:
 
 *External References*
 =====================
-.. This section is optional.
-.. Please use this section to add references for standards or well-defined
-.. mechanisms.   If any of your requirements
-.. specifically call for the implementation of a standard or protocol or other
-.. well-defined mechanism, use this section to list them.
+This section is mandatory.
 
-None.
+Please use this section to add references for standards or well-defined
+mechanisms.   If any of your requirements
+specifically call for the implementation of a standard or protocol or other
+well-defined mechanism, use this section to list them. Basically if you 
+are rolling your own crypto or consensus mechanism, include a reference to
+a proof.
 
 *Rejected User Stories / Usage Scenarios*
 =========================================
