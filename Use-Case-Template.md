@@ -52,7 +52,7 @@ problem. How would the use case use the features of a blockchain?
 
 
 Related User Stories or Problems
-================================
+--------------------------------
 This section is mandatory, but may be "NONE".
 
 If there are related user stories that have some overlap in the problem domain or
@@ -71,9 +71,10 @@ Some examples of information that might be included here are applicable market
 segments, workloads, user bases, etc. and any associated data.
 
 
-*Requirements*
-==============
+Requirements
+============
 This section is mandatory, but only top level sections need to be answered.
+
 It is useful to specify requirements that should be considered but may not be
 apparent through the user story and usage examples.  This information will help
 the developers be aware of any additional known constraints that need to be met
