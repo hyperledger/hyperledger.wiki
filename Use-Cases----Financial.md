@@ -12,5 +12,4 @@ Financial use cases here:
 * Money Markets
 * Commodities
 * Fixed Income
-* Equities
 * Trade Finance
