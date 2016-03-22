@@ -18,16 +18,13 @@ F# inancial use cases here:
 Examples of Microlending platforms include: https://www.kiva.org/ btcjam.com https://loanbase.com/
 * Micro Payment : Any monitory transaction has a transaction fee associated with it. In case of micropayment, the amount of fee become especially important as any fixed amount would not leave any money to the final beneficiary. - so for micro payments : the transaction fee should be ideally 0.
 
-* Private/public company equity 
--- Who might be the operators of the ledger? 
-Governments and States who perform incorporation, governance and servicing of Corps, LLCs, Partnerships
--- Who are the likely users of the ledger?
-Primary - issuing agency
-Secondary - founders of companies, investors into companies, shareholders, employees with stock options
-Tertiary - banks providing services and and that must perform KYC
--- What are the examples of assets to be issued/traded/tracked/serviced/retired on blockchain?
-Primary: stock certificates (various classes of such stock), membership interests, partnership interests
-Secondary: metadata to be attached on top could include all sorts of compliance - registered agents, annual reports, tax filings, certificates of good standing etc
+
+Private/public company equity issuance/trading/tracking/servicing
+User (operator) - governments and States who perform incorporation, governance and servicing of Corps, LLCs, Partnerships
+User (end-user) - issuing agency (ex. State of New York); exchanges; founders of companies, investors into companies, shareholders, employees with stock options; banks providing services and and that must perform KYC
+Assets:
+a) stock certificates (various classes of such stock), membership interests, partnership interests
+b) metadata to be attached on top could include all sorts of compliance - registered agents, annual reports, tax filings, certificates of good standing etc
 
 Trade Capturing - From the time that a trade is captured by the front office until the trade is finally settled, only one contract that specifies the trade will be created and used by all participants. The middle office will enrich the same electronic contract submitted by the front office, and that same contract will then be used by counter parties to confirm and affirm the trade. Finally, securities depository will settle the trade by executing the trading instructions specified on the contract. When dealing with bulk trades, the original contract can be broken down into sub-contracts that are always linked to the original parent contract.
 
