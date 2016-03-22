@@ -84,25 +84,27 @@ None.
 
 *Requirements*
 ==============
-.. This section is mandatory, but only top level sections need to be answered.
-.. It is useful to specify requirements that should be considered but may not be
-.. apparent through the user story and usage examples.  This information will help
-.. the developmers be aware of any additional known constraints that need to be met
-.. for adoption of the newly implemented features/functionality.
-.. 
-.. Use this section to define the functions that must be available or any specific
-.. technical requirements that exist in order to successfully support your use case.
-.. If there are requirements that are external to this group, note them as such.
-.. Please always add a comprehensible description to ensure that people understand your
-.. need.
-..
-.. Explain why these requirements are needed for your user story:
-..
-.. * General Requirments
-.. * Privacy Requirements
-.. * Correctness Requirements
-.. * Hardware Requirements
-.. * Others Use Cases with Similar Requirements
+This section is mandatory, but only top level sections need to be answered.
+It is useful to specify requirements that should be considered but may not be
+apparent through the user story and usage examples.  This information will help
+the developmers be aware of any additional known constraints that need to be met
+for adoption of the newly implemented features/functionality.
+ 
+Use this section to define the functions that must be available or any specific
+technical requirements that exist in order to successfully support your use case.
+If there are requirements that are external to this group, note them as such.
+Please always add a comprehensible description to ensure that people understand your
+need.
+
+Explain why these requirements are needed for your user story:
+
+````
+* General Requirments
+* Correctness Requirements
+* Privacy Requirements
+* Hardware Requirements
+* Others Use Cases with Similar Requirements
+````
 
 * General Requirements
 
