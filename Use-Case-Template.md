@@ -2,84 +2,73 @@ The title of your use case
 ==========================
 **Sections in** *italics* **are optional.**
 
-Problem description
-====================
-
-*Problem Definition*
---------------------
-.. This section is optional.
-.. Please use it to provide additional details (if available) about your user story
-.. (if warranted) for further expansion for clarity.  A detailed description of the
-.. problem. How would the use case use the features of a blockchain?
-.. Please replace "None." with the problem description if you plan to use this
-.. section.
-
-None.
-
-Opportunity/Justification
--------------------------
-.. This section is mandatory.
-.. Use this section to give opportunity details that support why
-.. pursuing these user stories would help address key barriers to adoption or
-.. operation.
-
-.. Some examples of information that might be included here are applicable market
-.. segments, workloads, user bases, etc. and any associated data.  Please replace
-.. "None." with the appropriate data.
-
-None.
-
 Use Cases
 =========
 
 User Stories
 ------------
-..  This section is mandatory. You may submit multiple
-.. user stories in a single submission as long as they are inter-related and can be
-.. associated with a single epic and/or function.  If the user stories are
-.. explaining goals that fall under different epics/themes then please complete a
-.. separate submission for each group of user stories.  Please replace "None." with
-.. the appropriate data.
+This section is mandatory.
 
-.. A list of user stories ideally in this or a similar format:
+You may submit multiple
+user stories in a single submission as long as they are inter-related and can be
+associated with a single epic and/or function.  If the user stories are
+explaining goals that fall under different epics/themes then please complete a
+separate submission for each group of user stories.  Please replace "None." with
+the appropriate data.
 
-.. * As a <type of user>, I want to <goal> so that <benefit>
+A list of user stories ideally in this or a similar format:
 
-None.
+* As a <type of user>, I want to <goal> so that <benefit>
 
 Usage Scenario Examples
 ------------------------
-.. This section is mandatory.
-.. In order to explain your user stories, if possible, provide an example in the
-.. form of a scenario to show how the specified user type might interact with the
-.. user story and what they might expect.  An example of a usage scenario can be
-.. found at http://agilemodeling.com/artifacts/usageScenario.htm of a currently
-.. implemented or documented planned solution.  Please replace "None." with the
-.. appropriate data.
+This section is mandatory.
 
-.. If you have multiple usage scenarios/examples (the more the merrier) you may
-.. want to use a numbered list with a title for each one, like the following:
+In order to explain your user stories, if possible, provide an example in the
+form of a scenario to show how the specified user type might interact with the
+user story and what they might expect.  An example of a usage scenario can be
+found at http://agilemodeling.com/artifacts/usageScenario.htm of a currently
+implemented or documented planned solution.  Please replace "None." with the
+appropriate data.
 
-.. 1. Usage Scenario Title a. 1st Step b. 2nd Step 2. Usage Scenario Title a. 1st
-.. Step b. 2nd Step 3. [...]
+If you have multiple usage scenarios/examples (the more the merrier) you may
+want to use a numbered list with a title for each one, like the following:
 
-None.
+1. Usage Scenario Title 
+  a. 1st Step
+  b. 2nd Step 
+2. Usage Scenario Title
+  a. 1st
+  b. 2nd Step
+  c. [...]
 
+*Problem Definition*
+--------------------
+*This section is optional.*
 
-
-Related User Stories
-====================
-.. This section is mandatory.
-.. If there are related user stories that have some overlap in the problem domain or
-.. that you perceive may partially share requirements or a solution, reference them
-.. here.
-
-None.
-
-*Characteristics*
-=================
+Please use it to provide additional details (if available) about your user story
+(if warranted) for further expansion for clarity.  A detailed description of the
+problem. How would the use case use the features of a blockchain?
 
 
+Related User Stories or Problems
+================================
+This section is mandatory, but may be "NONE".
+
+If there are related user stories that have some overlap in the problem domain or
+that you perceive may partially share requirements or a solution, reference them
+here.
+
+Opportunity/Justification
+-------------------------
+This section is mandatory.
+
+Use this section to give opportunity details that support why
+pursuing these user stories would help address key barriers to adoption or
+operation.
+
+Some examples of information that might be included here are applicable market
+segments, workloads, user bases, etc. and any associated data.
 
 
 *Requirements*
@@ -87,7 +76,7 @@ None.
 This section is mandatory, but only top level sections need to be answered.
 It is useful to specify requirements that should be considered but may not be
 apparent through the user story and usage examples.  This information will help
-the developmers be aware of any additional known constraints that need to be met
+the developers be aware of any additional known constraints that need to be met
 for adoption of the newly implemented features/functionality.
  
 Use this section to define the functions that must be available or any specific
@@ -173,12 +162,12 @@ Explain why these requirements are needed for your user story:
 * Others Use Cases with Similar Requirements
 
 
-*External References*
+External References
 =====================
-This section is mandatory.
+This section is mandatory, but may be NONE.
 
 Please use this section to add references for standards or well-defined
-mechanisms.   If any of your requirements
+mechanisms.   In particular, if any of your requirements
 specifically call for the implementation of a standard or protocol or other
 well-defined mechanism, use this section to list them. Basically if you 
 are rolling your own crypto or consensus mechanism, include a reference to
@@ -186,33 +175,34 @@ a proof.
 
 *Rejected User Stories / Usage Scenarios*
 =========================================
-.. This is optional
-.. Please fill out this section after a User Story has been submitted as a
-.. cross project spec to highlight any user stories deemed out of scope of the
-.. relevant cross project spec.
+This is optional
 
-None.
+Please fill out this section after a User Story has been submitted as a
+cross project spec to highlight any user stories deemed out of scope of the
+relevant cross project spec.
 
-Glossary
+*Glossary/Appendices**
 ========
-.. This section is optional.
-.. It is highly suggested that you define any terms,
-.. abbreviations that are not   commonly used in order to ensure
-.. that your user story is understood properly.
+This section is optional.
 
-.. Provide a list of acronyms, their expansions, and what they actually mean in
-.. general language here. Define any terms that are specific to your problem
-.. domain. If there are devices, appliances, or software stacks that you expect to
-.. interact with OpenStack, list them here.
+It is highly suggested that you define any terms,
+abbreviations that are not   commonly used in order to ensure
+that your user story is understood properly.
 
-.. Remember: The better
-.. you communicate your user story, the more likely it is to be considered by the
-.. project teams and the product working group.
+Provide a list of acronyms, their expansions, and what they actually mean in
+general language here. Define any terms that are specific to your problem
+domain. If there are devices, appliances, or software stacks that you expect to
+interact with Hyperledger, list them here.
 
-.. Examples:
-.. **reST** reStructuredText is a simple markup language
-.. **TLA** Three-Letter Abbreviation is an abbreviation consisting of three letters
-.. **xyz** Another example abbreviation
+Remember: The better
+you communicate your user story, the more likely it is to be considered by the
+project teams and the product working group.
 
+Examples:
+````
+**reST** reStructuredText is a simple markup language
+**TLA** Three-Letter Abbreviation is an abbreviation consisting of three letters
+**xyz** Another example abbreviation
+````
 
-Acknowledgement: This is based on the OpenStack [use case template](https://github.com/openstack/openstack-user-stories/blob/master/user-story-template.rst)
+Acknowledgement: This is very loosely based on the OpenStack [use case template](https://github.com/openstack/openstack-user-stories/blob/master/user-story-template.rst)
