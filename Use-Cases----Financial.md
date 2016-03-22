@@ -8,7 +8,7 @@ F# inancial use cases here:
 * FX
 * Custody: The holding of securities and other assets on behalf of a customer. This is done to maintain the security and ownership of these assets, and can be maintained in either physical or digital copies. Additional services may be applied in the custodial agreement, such as administration, dividend collection and interest payment, tax support, etc. Fees are charged based upon services rendered and the size of the custodial holdings.
 * Interest Rate Swaps (IRS)
-* Payments
+* Payments (interbank) - Financial institutions process hundreds of thousands of interbank payments per day on behalf of their clients. These payment transactions occur over multiple networks such as the Fed Wire, CHIPS, ACH. 
 * Money Markets
 * Commodities
 * Fixed Income
