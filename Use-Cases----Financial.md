@@ -18,6 +18,8 @@ F# inancial use cases here:
 * Private/public company equity (stock certificates, various classes of such stock, membership interests, partnership interests)
 * Private/public company debt (Convertible Notes)
 * Mortgages
+* Repo
+* Trade Finance
 
 # Requirements
 * Permissioned network - All network participants are linked to a validated identity. 
