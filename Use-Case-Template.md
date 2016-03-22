@@ -84,7 +84,7 @@ None.
 
 *Requirements*
 ==============
-.. This section is optional.  It might be useful to specify
+.. It might be useful to specify
 .. additional requirements that should be considered but may not be
 .. apparent through the user story and usage examples.  This information will help
 .. the development be aware of any additional known constraints that need to be met
@@ -102,6 +102,8 @@ None.
 .. * [...]
 
 * Federation Size - Number of parties involved in a single blockchain federation
+
+* Legal Association — legal and structural requirements of federation members, and how the enter (and exit) the federation (for instance entrance bonds or exit costs may be required to avoid sybil attacks).
 
 * Transaction Group Size - Number of parties involved in a blockchain transaction
 
@@ -127,21 +129,32 @@ None.
 
   * Hierarchical Deterministic Keys?
 
+  * Blockchain publication (public, only auditors, blinded, private)
+
+  * Separate signatures and transactions?
+
   * Privacy domains (aka who needs to see or not see signatures, contracts, transactions, consensus)
 
-* Audit requirements - 
+* Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
+
+* Audit requirements - (for instance, with HD keys you need the public deterministic chain code in order to successfully audit a private account).
+
+* Requirement for external or trusted third-party?
+
+* Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?)
 
 * Transaction ordering - UTXO / transaction stream
 
 * Finality  - how long does it take for a transaction to become irreversible?
 
-* Embedded execution- 
+* Embedded Execution / Trusted Hardware? Ring 0, 1, 2?
 
-* Consensus protocol
+* Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS
 
 * Dispute resolution 
-  
-* Others ?
+
+* Others Use Cases with Similar Requirements
+
 
 *External References*
 =====================
