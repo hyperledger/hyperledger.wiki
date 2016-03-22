@@ -15,7 +15,18 @@ F# inancial use cases here:
 * Trade Finance
 * Micro Lending
 * Micro Payment : Any monitory transaction has a transaction fee associated with it. In case of micropayment, the amount of fee become especially important as any fixed amount would not leave any money to the final beneficiary. - so for micro payments : the transaction fee should be ideally 0.
-* Private/public company equity (stock certificates, various classes of such stock, membership interests, partnership interests)
+
+* Private/public company equity 
+-- Who might be the operators of the ledger? 
+Governments and States who perform incorporation, governance and servicing of Corps, LLCs, Partnerships
+-- Who are the likely users of the ledger?
+Primary - issuing agency
+Secondary - founders of companies, investors into companies, shareholders, employees with stock options
+Tertiary - banks providing services and and that must perform KYC
+-- What are the examples of assets to be issued/traded/tracked/serviced/retired on blockchain?
+Primary: stock certificates (various classes of such stock), membership interests, partnership interests
+Secondary: metadata to be attached on top could include all sorts of compliance - registered agents, annual reports, tax filings, certificates of good standing etc
+
 * Private/public company debt (Convertible Notes)
 * Mortgages
 * Repo
