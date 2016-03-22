@@ -176,13 +176,13 @@ a proof.
 
 *Rejected User Stories / Usage Scenarios*
 =========================================
-This is optional
+This is optional.
 
 Please fill out this section after a User Story has been submitted as a
 cross project spec to highlight any user stories deemed out of scope of the
 relevant cross project spec.
 
-*Glossary/Appendices**
+*Glossary/Appendices*
 ========
 This section is optional.
 
