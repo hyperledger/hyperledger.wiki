@@ -6,15 +6,16 @@
 
 * IOT - Moving Things - Shipping containers could identify options, negotiate price and contract for shipping services. 
 
-    * Immutable log of sensor data
-* Telecom
-    * Optimize message exchange between vendors (e.g. roaming)
-    * 
-* Health Care
-    * Ensure log files from medical devices are not modified
-    * Clinical trial results
-    * Health care records (HIPPA compliance?)
-* Sensitive Record tracking (healthcare, manufacturing test results)
+* IOT - (sensitive record tracking) IoT devices could store an immutable log of sensor data. In cases where IoT devices act autonomously, the logs could be valuable.
+
+* Optimize message exchange between vendors - reconciling complex multi-party invoicing by confirming transaction faster.
+   
+* Health Care - (sensitive record tracking) - Ensure log files from medical devices are not modified
+
+* Clinical trial results - test results from clinical trials would be recorded in a blockchain, preventing tampering. Data could later be analyzed. 
+
+* Sensitive Record tracking (healthcare, manufacturing test results) - and sensitive records (e.g. medical device logs, IoT) could write their logs to a ledger.
+
 * Voting
 * Music
   * Royalties, copyright
@@ -27,7 +28,7 @@
   * Rental management
 *  Directory of blockchains (meta-blockchain - needs stronger correctness guarantees)
 
-
+* Human ID tracking - government could use to validate IDs, or to associate biometric data.
 
 
  
