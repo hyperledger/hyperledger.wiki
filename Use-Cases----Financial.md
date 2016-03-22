@@ -21,3 +21,4 @@ F# inancial use cases here:
 
 # Requirements
 * Permissioned network - All network participants are linked to a validated identity. 
+* Auditability - Ledger activity needs to be auditab
