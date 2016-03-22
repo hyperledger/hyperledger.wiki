@@ -27,6 +27,8 @@ Tertiary - banks providing services and and that must perform KYC
 Primary: stock certificates (various classes of such stock), membership interests, partnership interests
 Secondary: metadata to be attached on top could include all sorts of compliance - registered agents, annual reports, tax filings, certificates of good standing etc
 
+Post Trade - Settlement - Delivery vs Payment: Delivery versus payment or DVP is a common form of settlement for securities. The process involves the simultaneous delivery of all documents necessary to give effect to a transfer of securities in exchange for the receipt of the stipulated payment amount. Alternatively, it may involve transfers of two securities in such a way as to ensure that delivery of one security occurs if and only if the corresponding delivery of the other security occurs.This is done to avoid settlement risk such as where one party fails to deliver the security when the other party has already delivered the cash when settling a securities trade.
+
 * Private/public company debt (Convertible Notes)
 * Mortgages
 * Repo
