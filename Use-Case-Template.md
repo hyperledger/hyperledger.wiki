@@ -84,22 +84,25 @@ None.
 
 *Requirements*
 ==============
-.. It might be useful to specify
-.. additional requirements that should be considered but may not be
+.. This section is mandatory, but only top level sections need to be answered.
+.. It is useful to specify requirements that should be considered but may not be
 .. apparent through the user story and usage examples.  This information will help
-.. the development be aware of any additional known constraints that need to be met
-.. for adoption of the newly implemented features/functionality.  Use this section
-.. to define the functions that must be available or any specific technical
-.. requirements that exist in order to successfully support your use case. If there
-.. are requirements that are external to OpenStack, note them as such. Please
-.. always add a comprehensible description to ensure that people understand your
+.. the developmers be aware of any additional known constraints that need to be met
+.. for adoption of the newly implemented features/functionality.
+.. 
+.. Use this section to define the functions that must be available or any specific
+.. technical requirements that exist in order to successfully support your use case.
+.. If there are requirements that are external to this group, note them as such.
+.. Please always add a comprehensible description to ensure that people understand your
 .. need.
 ..
-.. Explain the user story relative to each of these requirements:
+.. Explain why these requirements are needed for your user story:
 ..
-.. * 1st Requirement
-.. * 2nd Requirement
-.. * [...]
+.. * General Requirments
+.. * Privacy Requirements
+.. * Correctness Requirements
+.. * Hardware Requirements
+.. * Others Use Cases with Similar Requirements
 
 * General Requirements
 
@@ -113,6 +116,22 @@ None.
 
   * Transaction ordering - UTXO / transaction stream
 
+* Correctness Requirements 
+
+  * Requirement for external or trusted third-party?
+
+  * Dispute resolution (internal to federation, say by vote or penalty, or external, say by assocation, mediation, arbitration or law)
+
+  * Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
+
+  * Audit requirements - (for instance, with HD keys you need the private deterministic chain code in order to successfully audit a public key account).
+
+  * Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS
+
+  * Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?)
+
+  * Finality  - how long does it take for a transaction to become irreversible?
+
 * Privacy requirements:
 
   * Consensus Makers - permissionless, censorship resistent, permissioned, open federation, closed federation
@@ -122,8 +141,6 @@ None.
   * Identification - Permissioned to Pseudoanonymous, non-correlatable (selective disclosure?), groups
 
   * Signature: single signature multiple auth, multisig, threshold, smart signatures (and/ors between), accountability (know who voted, or to not know who voted for a threshold)
-
-  * Level of cryptographic computation (from low to high): basic cca encryption, blinded, multi-party computation, homomorphic, functional with desired level of functionality.
 
   * Revocation or Short-term auth?
 
@@ -141,21 +158,9 @@ None.
 
   * Biometric Privacy
 
-* Correctness Requirements 
+  * Level of cryptographic computation (from low to high) to support the above correctness and privacy requirements: basic cca encryption, blinded, multi-party computation, homomorphic, functional with desired level of functionality.
 
-  * Requirement for external or trusted third-party?
-
-  * Dispute resolution (internal to federation, say by vote or penalty, or external, say by assocation, mediation, arbitration or law)
-
-  * Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
-
-  * Audit requirements - (for instance, with HD keys you need the private deterministic chain code in order to successfully audit a public key account).
-
-  * Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS
-
-  * Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?)
-
-  * Finality  - how long does it take for a transaction to become irreversible?
+  * Level of general "smart contract" computation requirements to support the above correctness and privacy requirements: none, signature verification only, smart signatures (and/or), bitcoin script level, intermediary level, turing complete language.
 
 * Hardware Requirements
 
