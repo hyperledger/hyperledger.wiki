@@ -12,6 +12,16 @@
     * Health care records (HIPPA compliance?)
 * Sensitive Record tracking (healthcare, manufacturing test results)
 * Voting
+* Music
+  * Royalties, copyright
+* Tracking luxury items
+* Dynamic commerce (pay a driver to move out of the way)
+* Document tracking
+* Real estate
+  * Title
+  * Escrow
+  * Rental management
+
 
 
 
