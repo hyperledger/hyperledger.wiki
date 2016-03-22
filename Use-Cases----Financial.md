@@ -10,3 +10,6 @@ Financial use cases here
 * Interest Rate Swaps (IRS)
 * Payments
 * Money Markets
+* Commodities
+* Fixed Income
+* Equities
