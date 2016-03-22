@@ -13,3 +13,5 @@ Financial use cases here:
 * Commodities
 * Fixed Income
 * Trade Finance
+* Micro Lending
+* Micro Payment
