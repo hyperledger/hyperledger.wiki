@@ -139,21 +139,29 @@ None.
 
   * Privacy domains (aka who needs to see or not see signatures, contracts, transactions, consensus)
 
-* Requirement for external or trusted third-party?
+  * Biometric Privacy
 
-* Dispute resolution 
+* Correctness Requirements 
 
-* Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
+  * Requirement for external or trusted third-party?
 
-* Audit requirements - (for instance, with HD keys you need the public deterministic chain code in order to successfully audit a private account).
+  * Dispute resolution (internal to federation, say by vote or penalty, or external, say by assocation, mediation, arbitration or law)
 
-* Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?)
+  * Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
 
-* Finality  - how long does it take for a transaction to become irreversible?
+  * Audit requirements - (for instance, with HD keys you need the private deterministic chain code in order to successfully audit a public key account).
 
-* Embedded Execution / Trusted Hardware? Ring 0, 1, 2?
+  * Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS
 
-* Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS
+  * Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?)
+
+  * Finality  - how long does it take for a transaction to become irreversible?
+
+* Hardware Requirements
+
+  * Biometric Auth
+  
+  * Embedded Execution / Trusted Hardware? Ring 0, 1, 2?
 
 * Others Use Cases with Similar Requirements
 
