@@ -33,7 +33,10 @@ Post Trade - Settlement - Delivery vs Payment: Delivery versus payment or DVP is
 
 * Private/public company debt (Convertible Notes)
 * Mortgages
-* Repo
+
+* Securities Lending - Alice needs to borrow 10,000 ABC shares in order to short sell them immediately, so Alice entered into a security lending contract with Bob. Bob agreed to lend Alice 10,000 ABC ($1 million market value) contracts for 5 days. Since Alice does not have cash available, she will use her 10 year A rated XYZ bond as her collateral ($1.1 million market value), and pay Bob a fee of $2000 USD. Since these shares are borrowed, Alice must give 10,000 ABC shares back to Bob at the maturity date, and Bob must return her the collateral. If ABC paid any dividend during the contract period, Alice will be obligated to route the payment back to Bob
+* Repo - Johnny sells 500 ABC share (usually fixed-income securities) to David at $100/share at the start of the transaction and commits to repurchase the shares back from David at $101 2 days later or (in the case of an open repo) on demand. If the Johnny defaults during the life of the repo, David (now the new owner) can sell the asset to others to offset his loss.
+
 * Trade Finance
 Letter of Credit: A letter of credit is a document, typically from a bank (Issuing Bank), assuring that a seller (Beneficiary) will receive payment up to the amount of the letter of credit, as long as certain documentary delivery conditions have been met. In the event that the buyer (Applicant) is unable to make payment on the purchase, the Beneficiary may make a demand for payment on the bank. The bank will examine the Beneficiary's demand and if it complies with the terms of the letter of credit, will honor the demand.
 The letter of credit states what documents the Beneficiary must present, what information they must contain, and the place and date it expires. Beneficiaries who sell goods and utilize a letter of credit as the method of payment have the assurance of the issuing bank that if they present the documents stated in the letter of credit, the issuing bank will honor their demand for payment.
