@@ -29,6 +29,8 @@ Tertiary - banks providing services and and that must perform KYC
 Primary: stock certificates (various classes of such stock), membership interests, partnership interests
 Secondary: metadata to be attached on top could include all sorts of compliance - registered agents, annual reports, tax filings, certificates of good standing etc
 
+Trade Capturing - From the time that a trade is captured by the front office until the trade is finally settled, only one contract that specifies the trade will be created and used by all participants. The middle office will enrich the same electronic contract submitted by the front office, and that same contract will then be used by counter parties to confirm and affirm the trade. Finally, securities depository will settle the trade by executing the trading instructions specified on the contract. When dealing with bulk trades, the original contract can be broken down into sub-contracts that are always linked to the original parent contract.
+
 Post Trade - Settlement - Delivery vs Payment: Delivery versus payment or DVP is a common form of settlement for securities. The process involves the simultaneous delivery of all documents necessary to give effect to a transfer of securities in exchange for the receipt of the stipulated payment amount. Alternatively, it may involve transfers of two securities in such a way as to ensure that delivery of one security occurs if and only if the corresponding delivery of the other security occurs.This is done to avoid settlement risk such as where one party fails to deliver the security when the other party has already delivered the cash when settling a securities trade.
 
 * Private/public company debt (Convertible Notes)
