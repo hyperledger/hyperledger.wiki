@@ -21,6 +21,7 @@
   * Title
   * Escrow
   * Rental management
+*  Directory of blockchains (meta-blockchain - needs stronger correctness guarantees)
 
 
 
