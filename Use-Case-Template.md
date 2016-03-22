@@ -101,13 +101,17 @@ None.
 .. * 2nd Requirement
 .. * [...]
 
-* Federation Size - Number of parties involved in a single blockchain federation
+* General Requirements
 
-* Legal Association — legal and structural requirements of federation members, and how the enter (and exit) the federation (for instance entrance bonds or exit costs may be required to avoid sybil attacks).
+ * Federation Size - Number of parties involved in a single blockchain federation
 
-* Transaction Group Size - Number of parties involved in a blockchain transaction
+  * Legal Association — legal and structural requirements of federation members, and how the enter (and exit) the federation (for instance entrance bonds or exit costs may be required to avoid sybil attacks).
 
-* Connectivity / transaction frequency (bandwidth / latency)
+  * Transaction Group Size - Number of parties involved in a blockchain transaction
+
+  * Connectivity / transaction frequency (bandwidth / latency)
+
+  * Transaction ordering - UTXO / transaction stream
 
 * Privacy requirements:
 
@@ -135,23 +139,21 @@ None.
 
   * Privacy domains (aka who needs to see or not see signatures, contracts, transactions, consensus)
 
+* Requirement for external or trusted third-party?
+
+* Dispute resolution 
+
 * Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
 
 * Audit requirements - (for instance, with HD keys you need the public deterministic chain code in order to successfully audit a private account).
 
-* Requirement for external or trusted third-party?
-
 * Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?)
-
-* Transaction ordering - UTXO / transaction stream
 
 * Finality  - how long does it take for a transaction to become irreversible?
 
 * Embedded Execution / Trusted Hardware? Ring 0, 1, 2?
 
 * Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS
-
-* Dispute resolution 
 
 * Others Use Cases with Similar Requirements
 
