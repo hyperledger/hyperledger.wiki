@@ -79,29 +79,7 @@ None.
 *Characteristics*
 =================
 
-Explain the user story relative to each of these characteristics:
 
-Size - Number of parties involved in a single blockchain
-
-Connectivity - bandwidth / latency
-
-Identification - Permissioned/Anonymous
-
-Privacy requirements - 
-
-Audit requirements - 
-
-Transaction ordering - UTXO / transaction stream
-
-Finality  - how long does it take for a transaction to become irreversible?
-
-Embedded execution- 
-
-Consensus protocol
-
-Dispute resolution 
-  
-Others ?
 
 
 *Requirements*
@@ -116,12 +94,54 @@ Others ?
 .. are requirements that are external to OpenStack, note them as such. Please
 .. always add a comprehensible description to ensure that people understand your
 .. need.
-
+..
+.. Explain the user story relative to each of these requirements:
+..
 .. * 1st Requirement
 .. * 2nd Requirement
 .. * [...]
 
-None.
+* Federation Size - Number of parties involved in a single blockchain federation
+
+* Transaction Group Size - Number of parties involved in a blockchain transaction
+
+* Connectivity / transaction frequency (bandwidth / latency)
+
+* Privacy requirements:
+
+  * Consensus Makers - permissionless, censorship resistent, permissioned, open federation, closed federation
+
+  * Delegation - is is required that 
+
+  * Identification - Permissioned to Pseudoanonymous, non-correlatable (selective disclosure?), groups
+
+  * Signature: single signature multiple auth, multisig, threshold, smart signatures (and/ors between), accountability (know who voted, or to not know who voted for a threshold)
+
+  * Level of cryptographic computation (from low to high): basic cca encryption, blinded, multi-party computation, homomorphic, functional with desired level of functionality.
+
+  * Revocation or Short-term auth?
+
+  * Separate signature vs encryption keys?
+
+  * Wallet requirements? Hardware only, etc.
+
+  * Hierarchical Deterministic Keys?
+
+  * Privacy domains (aka who needs to see or not see signatures, contracts, transactions, consensus)
+
+* Audit requirements - 
+
+* Transaction ordering - UTXO / transaction stream
+
+* Finality  - how long does it take for a transaction to become irreversible?
+
+* Embedded execution- 
+
+* Consensus protocol
+
+* Dispute resolution 
+  
+* Others ?
 
 *External References*
 =====================
