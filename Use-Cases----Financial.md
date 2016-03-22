@@ -9,4 +9,4 @@ Financial use cases here
 * Custody
 * Interest Rate Swaps (IRS)
 * Payments
-* Commercial Paper
+* Money Markets
