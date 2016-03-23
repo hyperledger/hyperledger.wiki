@@ -39,6 +39,7 @@ In order to prohibit the use of the Blockchain for initially unintended  purpose
 
 
 ### Owner authentication
+tbd 
 
 # External References
 # Rejected User Stories / Usage Scenarios
