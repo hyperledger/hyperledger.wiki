@@ -1,0 +1,1 @@
+May be closely related to supply chain tracking. Intended to reduce "replica knock-offs".
