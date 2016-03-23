@@ -11,7 +11,7 @@ As a Buyer I want to pay only for products that have been delivered according to
 
 As an issuing banker I want to be able to verify that the seller has performed delivery according to the LoC before paying the seller.
 
-As an advising banker I want to be able to advise the seller regarding the LoC received from the Issuing bank during the contract agreement, and when verify the delivery documents from the Seller and convey it to the Issuing bank.
+As an advising banker I want to be able to advise the seller regarding the LoC received from the Issuing bank during the contract agreement, and conveys the delivery documents from the Seller to the Issuing bank, and accepts payment from the issuing bank for the Seller.
 
 Usage Scenario Examples
 
@@ -23,25 +23,24 @@ Usage Scenario Examples
 
 4. The advising bank verifies authenticity of the LoC and advices the Seller on the terms and conditions in the LoC
 
+5. Seller verifies the terms and conditions and if there are no discrepancies goes about supplying and delivering according to the agreement. If there are discrepancies Seller informs the Buyer to fix them.
 
-1. Usage Scenario Title 
-  a. 1st Step
-  b. 2nd Step 
-2. Usage Scenario Title
-  a. 1st
-  b. 2nd Step
-  c. [...]
+6. On completing shipment/delivery, the Seller obtains the delivery documents specified in the LoC and gives it to the advising bank.
+
+7. The advising banks sends the documents to the issuing bank.
+
+8. The issuing banks verifies that the delivery documents satisfy the terms and conditions specified and if acceptable it sends payment to the Seller via the advising bank.
+
+9. The issuing bank collects payment from Buyer, and provides the delivery documents to the Buyer.
+
 Problem Definition
 
-This section is optional.
+The process today is highly manual and requires the reconciliation between several independent records on each entity involved - Buyer, Issuing Bank, Advising Bank, Seller. The Blockchain could be the shared source of truth and work-flow engine to automate the process and provide cryptographic proof if actions and performance.
 
-Please use it to provide additional details (if available) about your user story (if warranted) for further expansion for clarity. For instance, if your use case(s) boil down to a core technical problem, a detailed description of the problem at hand would be useful here. How would the use case use the features of a blockchain?
 
 Related User Stories or Problems
 
-This section is mandatory, but may be "NONE".
-
-If there are related user stories that have some overlap in the problem domain or that you perceive may partially share requirements or a solution, reference them here.
+ "NONE".
 
 Opportunity/Justification
 
