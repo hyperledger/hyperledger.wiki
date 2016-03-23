@@ -42,41 +42,30 @@ Related User Stories or Problems
 --------------------------------
 This section is mandatory, but may be "NONE".
 
-If there are related user stories that have some overlap in the problem domain or
-that you perceive may partially share requirements or a solution, reference them
-here.
+If there are related user stories that have some overlap in the problem domain or that you perceive may partially share requirements or a solution, reference them here.
 
 Opportunity/Justification
 -------------------------
 This section is mandatory.
 
-Use this section to give opportunity details that support why
-pursuing these user stories would help address key barriers to adoption or
-operation.
+Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
 
-Some examples of information that might be included here are applicable market
-segments, workloads, user bases, etc. and any associated data.
+Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.
 
 
 Requirements
 ============
 This section is mandatory, but only top level sections need to be answered.
 
-It is useful to specify requirements that should be considered but may not be
-apparent through the user story and usage examples.  This information will help
-the developers be aware of any additional known constraints that need to be met
-for adoption of the newly implemented features/functionality.
+It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples.  This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality.  Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert.
  
-Use this section to define the functions that must be available or any specific
-technical requirements that exist in order to successfully support your use case.
-If there are requirements that are external to this group, note them as such.
-Please always add a comprehensible description to ensure that people understand your
-need.
+Use this section to define the functions that must be available or any specific technical requirements that exist in order to successfully support your use case. If there are requirements that are external to this group, note them as such.
+Please always add a comprehensible description to ensure that people understand your need.  If technical requirements go beyond the scope of a user story (i.e. cryptographic signatures with very unique requirements), feel free to add references or supplemental technical material.
 
 Explain why these requirements are needed for your user story:
 
 ````
-* General Requirments
+* General Requirements
 * Correctness Requirements
 * Privacy Requirements
 * Hardware Requirements
@@ -84,6 +73,8 @@ Explain why these requirements are needed for your user story:
 ````
 
 * General Requirements
+
+
 
  * Federation Size - Number of parties involved in a single blockchain federation
 
