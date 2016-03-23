@@ -32,8 +32,12 @@ Authentication is present at several levels, with different requirements re.  co
 
 ### Proof of the existence and authenticity of the assets 
 Proof of the existence and authenticity of the assets can happen in principle in 2 different ways: 
-* A copy of the current means of proof is created in the Blockchain and signed either by a notary public type of entity or the entity that holds/creates the official proof 
+* A copy of the current means of proof is created on the Blockchain and signed either by a notary public type of entity or the entity that holds/creates the official proof - These entities have to be registered and users must be able to convince themselves that their signature is a) authentic and b) the entity has the right to grant the certificate 
+* The primary certificate of an asset's existence and authenticity is held on the Blockchain. In this case it also has to be ensured that the entity issuing the certificate is authentic and has the right of issuing the certificate 
 
+Overall it needs to be ensured that the existence of the assets can be proven via the Blockchain, but it also needs to be ensured that the Blockchain
+
+### Owner authentication
 
 # External References
 # Rejected User Stories / Usage Scenarios
