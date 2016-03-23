@@ -16,7 +16,7 @@ Hyperledger Project is committed to maintain a **positive** [work environment](#
 1. Be honest about your own qualifications, and about any circumstances that might lead to conflicts of interest.
 1. Respect the privacy of others and the confidentiality of data you access.
 1. With respect to cultural differences, be conservative in what you do and liberal in what you accept from others, but not to the point of accepting disrespectful, unprofessional or unfair or [unwelcome behavior](#unwelcome-behavior) or [advances](#unwelcome-sexual-advance).
-1. Promote the rules of this Code and take action (especially if you are in a [leadership position](#leadersip-position)) to bring the discussion back to a more civil level whenever inappropriate behaviors are observed.
+1. Promote the rules of this Code and take action (especially if you are in a [leadership position](#leadership-position)) to bring the discussion back to a more civil level whenever inappropriate behaviors are observed.
 1. Stay on topic: Make sure that you are posting to the correct channel and avoid off-topic discussions. Remember when you update an issue or respond to an email you are potentially sending to a large number of people.
 1. Step down considerately: Members of every project come and go, and the Hyperledger Project is no different. When you leave or disengage from the project, in whole or in part, we ask that you do so in a way that minimizes disruption to the project. This means you should tell people you are leaving and take the proper steps to ensure that others can pick up where you left off.
 
