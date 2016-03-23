@@ -8,6 +8,7 @@
 * [Foreign Exchange](Use-Case-Foreign-Exchange-(FX))
 * [Global KYC Database](Use-Case-Global-KYC-Database)
 * [Interest Rate Swaps](Use-Case-Interest-Rate-Swaps-(IRS))
+* [Micro Lending](Use-Case-Micro-Lending)
 * [Money Markets](Use-Case-Money-Markets)
 * [OTC Bond Options](Use-Case-OTC-Bond-Options)
 * [OTC MBS Options](Use-Case-OTC-MBS-Options)
