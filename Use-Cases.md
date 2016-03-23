@@ -5,7 +5,9 @@
 * [Equity Contracts](Use-Case-Equity-Contracts)
 * [Foreign Exchange](Use-Case-Foreign-Exchange-(FX))
 * [Global KYC Database](Use-Case-Global-KYC-Database)
+* [Interest Rate Swaps](Use-Case-Interest-Rate-Swaps-(IRS))
 * [OTC Bond Options](Use-Case-OTC-Bond-Options)
+* [OTC MBS Options](Use-Case-OTC-MBS-Options)
 * [Payments - interbank](Use-Case-Payments-(interbank))
 * [Syndicated Loan](Use-Case-Syndicated-Loan)
 
