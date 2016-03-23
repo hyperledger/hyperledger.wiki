@@ -1,0 +1,8 @@
+Post Trade - Settlement - Delivery vs Payment: Delivery versus payment or DVP is a common form of settlement for securities. The process involves the simultaneous delivery of all documents necessary to give effect to a transfer of securities in exchange for the receipt of the stipulated payment amount. Alternatively, it may involve transfers of two securities in such a way as to ensure that delivery of one security occurs if and only if the corresponding delivery of the other security occurs.This is done to avoid settlement risk such as where one party fails to deliver the security when the other party has already delivered the cash when settling a securities trade.
+
+Private/public company debt (Convertible Notes)
+Mortgages
+
+Securities Lending - Alice needs to borrow 10,000 ABC shares in order to short sell them immediately, so Alice entered into a security lending contract with Bob. Bob agreed to lend Alice 10,000 ABC ($1 million market value) contracts for 5 days. Since Alice does not have cash available, she will use her 10 year A rated XYZ bond as her collateral ($1.1 million market value), and pay Bob a fee of $2000 USD. Since these shares are borrowed, Alice must give 10,000 ABC shares back to Bob at the maturity date, and Bob must return her the collateral. If ABC paid any dividend during the contract period, Alice will be obligated to route the payment back to Bob
+
+Repo - Johnny sells 500 ABC share (usually fixed-income securities) to David at $100/share at the start of the transaction and commits to repurchase the shares back from David at $101 2 days later or (in the case of an open repo) on demand. If the Johnny defaults during the life of the repo, David (now the new owner) can sell the asset to others to offset his loss.
