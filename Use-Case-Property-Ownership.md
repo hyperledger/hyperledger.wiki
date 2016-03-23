@@ -15,7 +15,7 @@ Today the ownership registration is in most cases done highly decentralized – 
 * Use case global KYC database 
 * Use case sensitive Record Tracking 
 * Use case shipping Manifests 
-* Use case luxury goods tracking 
+* Use case Luxury Goods Tracking 
 
 
 # Opportunity/Justification
