@@ -1,0 +1,1 @@
+test results from clinical trials would be recorded in a blockchain, preventing tampering. Data could later be analyzed.
