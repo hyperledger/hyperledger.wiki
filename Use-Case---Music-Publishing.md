@@ -1,0 +1,1 @@
+record ID of every publisher, author, musician, etc. recording every song and all of the people associated with the song.
