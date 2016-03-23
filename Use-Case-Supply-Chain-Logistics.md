@@ -24,3 +24,4 @@ Also provides visibility in the supply chain locations so that child labor and l
 # Opportunity/Justification
 A manufacturer relies on its suppliers to proactively notify them of delays.  There are also missed deliveries and long gaps in time when pending shipments are not trackable.  When there is a disagreement between parties, there is often fingerpointing and no quick resolution of accountability among the involved parties.
 
+# Requirements
