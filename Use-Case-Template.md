@@ -74,7 +74,7 @@ Explain why these requirements are needed for your user story:
 
 * General Requirements:
 
- * Blockchain Specifics- Amount/type of block chains needed, or interaction with legacy block chains.
+ * Blockchain Specifics - Amount/type of block chains needed, or interaction with legacy block chains.
 
  * Federation Size - Number of parties involved in a single blockchain federation.
 
@@ -90,29 +90,29 @@ Explain why these requirements are needed for your user story:
 
   * Requirement for external or trusted third-party?
 
-  * Dispute resolution (internal to federation, say by vote or penalty, or external, say by assocation, mediation, arbitration or law)
+  * Dispute resolution (internal to federation, say by vote or penalty, or external, say by assocation, mediation, arbitration or law).
 
   * Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
 
   * Audit requirements - (for instance, with HD keys you need the private deterministic chain code in order to successfully audit a public key account).
 
-  * Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS
+  * Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS.
 
-  * Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?)
+  * Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?).
 
-  * Finality  - how long does it take for a transaction to become irreversible?
+  * Finality  - how long does it take for a transaction to become irreversible?  This could have both time and probability of irreversiblity constraints.
 
 * Privacy requirements:
 
-  * Consensus Makers - permissionless, censorship resistent, permissioned, open federation, closed federation
+  * Consensus Makers - permissionless, censorship resistent, permissioned, open federation, closed federation.
 
-  * Delegation - is is required that 
+  * Delegation - Do participants need to delegate permissions/secrets, and if so, how?
 
-  * Identification - Permissioned to Pseudoanonymous, non-correlatable (selective disclosure?), groups
+  * Identification - Permissioned to Pseudoanonymous, non-correlatable (selective disclosure?), groups.
 
-  * Signature: single signature multiple auth, multisig, threshold, smart signatures (and/ors between), accountability (know who voted, or to not know who voted for a threshold)
+  * Signatures: simple signatures, single signature multiple authentication, multi-signatures, threshold signatures, smart signatures (signatures with various functional signing properties ranging from basic to extremely complex), accountability (know who voted, or to not know who voted for a threshold).
 
-  * Revocation or Short-term auth?
+  * Revocation or Short-term authentication?
 
   * Separate signature vs encryption keys?
 
@@ -120,21 +120,21 @@ Explain why these requirements are needed for your user story:
 
   * Hierarchical Deterministic Keys?
 
-  * Blockchain publication (public, only auditors, blinded, private)
+  * Blockchain publication (public, only auditors, blinded, private).
 
   * Separate signatures and transactions?
 
-  * Privacy domains (aka who needs to see or not see signatures, contracts, transactions, consensus)
+  * Privacy domains (aka who needs to see or not see signatures, contracts, transactions, consensus).
 
-  * Biometric Privacy
+  * Biometric Privacy - Are there extra security requirements for particularly sensitive information?
 
-  * Level of cryptographic computation (from low to high) to support the above correctness and privacy requirements: basic cca encryption, blinded, multi-party computation, homomorphic, functional with desired level of functionality.
+  * Level of cryptographic computation (from low to high) to support the above correctness and privacy requirements: basic cca encryption, blinded, multi-party computation, homomorphic encryption/signatures, functional encryption/signatures with desired level of functionality and other properties.
 
-  * Level of general "smart contract" computation requirements to support the above correctness and privacy requirements: none, signature verification only, smart signatures (and/or), bitcoin script level, intermediary level, turing complete language.
+  * Level of general "smart contract" computation requirements to support the above correctness and privacy requirements: none, signature verification only, smart signatures (and/or), bitcoin script level, intermediary level, Turing complete language.
 
 * Hardware Requirements
 
-  * Biometric Auth
+  * Biometric Authentication
   
   * Embedded Execution / Trusted Hardware? Ring 0, 1, 2?
 
