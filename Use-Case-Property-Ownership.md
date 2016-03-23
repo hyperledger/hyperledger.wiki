@@ -12,6 +12,7 @@ Individual user stories
 * Proof of ownership to insurance companies when concluding the insurance contract  and in case of an incident (e. g. theft, loss of property, damage of property, car accident) 
 * Proof of ownership to law enforcement in case of theft 
 
+
 # Usage Scenario Examples
 # Problem Definition
 # Related User Stories or Problems
