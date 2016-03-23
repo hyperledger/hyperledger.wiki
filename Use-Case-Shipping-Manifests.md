@@ -1,5 +1,5 @@
-Multiple parties need simultaneous access to the manifest. Seems ideal for a shared ledger.
+# User Stories
+Multiple parties need simultaneous access to the manifest.  IoT devices on the containers could read the manifest directly and correlate to GPS to ensure they are in the right place.  Sensors on the contents can guarantee environmental quality during shipping.
 
-IoT devices on containers could read the manifest directly and correlate to GPS to ensure they are in the right place.
-
-# User story
+# User Scenario Examples
+When temperature sensitive material, like medicines, wine, 
