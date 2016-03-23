@@ -10,4 +10,4 @@ Projects
 
 [Proposals](https://github.com/hyperledger/hyperledger/wiki/Proposals)
 
-[Requirements WG](requirements)
+[Requirements WG](Requirements-WG)
