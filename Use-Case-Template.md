@@ -35,9 +35,7 @@ If you have multiple usage scenarios/examples (the more the merrier) you may wan
 --------------------
 *This section is optional.*
 
-Please use it to provide additional details (if available) about your user story
-(if warranted) for further expansion for clarity.  A detailed description of the
-problem. How would the use case use the features of a blockchain?
+Please use it to provide additional details (if available) about your user story (if warranted) for further expansion for clarity.  For instance, if your use case(s) boil down to a core technical problem, a detailed description of the problem at hand would be useful here. How would the use case use the features of a blockchain?
 
 
 Related User Stories or Problems
