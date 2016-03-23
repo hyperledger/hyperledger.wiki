@@ -1,3 +1,5 @@
-[Use Case Template](Use-Case-Template)
+* [Latest status](Requirements-WG-Status)
 
-[Use Cases Index](Use-Cases)
+* [Use Case Template](Use-Case-Template)
+
+* [Use Cases Index](Use-Cases)
