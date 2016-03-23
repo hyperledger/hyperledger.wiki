@@ -1,5 +1,6 @@
 # Financial
 
+* [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS))
 * [Global KYC Database](Use-Case-Global-KYC-Database)
 
 # Non-Financial
