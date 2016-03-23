@@ -145,12 +145,9 @@ External References
 =====================
 This section is mandatory, but may be NONE.
 
-Please use this section to add references for standards or well-defined
-mechanisms.   In particular, if any of your requirements
-specifically call for the implementation of a standard or protocol or other
-well-defined mechanism, use this section to list them. Basically if you 
-are rolling your own crypto or consensus mechanism, include a reference to
-a proof.
+Please use this section to add references for standards or well-defined mechanisms.   In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. 
+
+Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs).  Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary.
 
 *Rejected User Stories / Usage Scenarios*
 =========================================
