@@ -1,0 +1,1 @@
+All of the steps to close including verifying payment, title search, etc. could be on the blockchain
