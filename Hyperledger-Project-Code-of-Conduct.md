@@ -1,6 +1,3 @@
-# Hyperledger Project Code of Conduct 
-
-
 Hyperledger Project is a Collaborative Project at The Linux Foundation. It is an open-source and open community project where participants choose to work together, and in that process experience differences in language, location, nationality, and experience. In such a diverse environment, misunderstandings and disagreements happen, which in most cases can be resolved informally. In rare cases, however, behavior can intimidate, harass, or otherwise disrupt one or more people in the community, which Hyperledger Project will not tolerate.
 
 A **Code of Conduct** is useful to define accepted and acceptable behaviors and to promote high standards of professional practice. It also provides a benchmark for self evaluation and acts as a vehicle for better identity of the organization.
@@ -84,5 +81,5 @@ To report incidents or to appeal reports of incidents, send email to conduct@lis
 
 ## Credits
 
-This code is based on the W3C’s Code of Ethics and Professional Conduct with some additions from the Cloud Foundry‘s Code of Conduct.
+This code is based on the [W3C’s Code of Ethics and Professional Conduct](https://www.w3.org/Consortium/cepc) with some additions from the [Cloud Foundry](https://www.cloudfoundry.org/)‘s Code of Conduct.
 
