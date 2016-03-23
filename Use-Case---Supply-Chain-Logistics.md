@@ -1,4 +1,5 @@
 Supply Chain Logistics - asset tracking - (from IBM) "Final assemblers, such as automobile manufacturers, can create a supply chain network managed by its peers and suppliers so that a final assembler can better manage its suppliers and be more responsive to events that would require vehicle recalls (possibly triggered by faulty parts provided by a supplier). The blockchain fabric must provide a standard protocol to allow every participant on a supply chain network to input and track numbered parts that are produced and used on a specific vehicle."
 
-User Stories
+# User Stories
+
 This could be the case described above, where the endpoint is the final assembler and multiple supply vendors contribute their parts to the final product.  This could also be a case where the endpoint is the consumer, i.e., a product is passed along the supply chain, from manufacturer to distributor to retailer to consumer.  
