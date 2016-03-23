@@ -13,9 +13,11 @@ A computer manufacturer gets components and subassemblies from various suppliers
 The 2008 fake milk scandal in China affected 300,000 victims, hospitalized 54,000 babies, and resulted in 6 infant deaths, when infant formula and other milk products were knowingly contaminated. If the entire supply chain from raw material and chemical ingredient suppliers, through packaging at the wholesaler, including transportation and shipping, to retail store to consumer were on a blockchain, there would be a full audit trail and accountability of anyone that touched the product.  Each package could be sealed and tagged with an RFID/NFC that the consumer could read with a smartphone app.  If there was a recall based on one part of the supply chain, the retailer could also read the RFID/NFC rather than pull every product off its shelves.  
 
 # Related User Stories or Problems
-Case 1: Automobile manufacturing, consumer home products (kitchen appliances, lawn, entertainment, etc.), smartphones, clothing, any "hardware" products sold.  
+## Case 1: 
+Automobile manufacturing, consumer home products (kitchen appliances, lawn, entertainment, etc.), smartphones, clothing, any "hardware" products sold.  
 
-Case 2: Any food. medicine, or consumable product.  
+## Case 2: 
+Any food. medicine, or consumable product.  
 
 Also provides visibility in the supply chain locations so that child labor and labor conditions can be audited.
 
