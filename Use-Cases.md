@@ -1,5 +1,6 @@
 # Financial
 
+* [Commodities](Use-Case-Commodities)
 * [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS))
 * [Custody](Use-Case-Custody)
 * [Equity Contracts](Use-Case-Equity-Contracts)
