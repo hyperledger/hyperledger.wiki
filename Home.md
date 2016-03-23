@@ -11,3 +11,5 @@ Projects
 [Proposals](https://github.com/hyperledger/hyperledger/wiki/Proposals)
 
 [Requirements WG](Requirements-WG)
+
+[Code of Conduct](Hyperledger-Project-Code-of-Conduct)
