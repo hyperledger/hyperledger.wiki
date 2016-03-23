@@ -1,20 +1,20 @@
-The title of your use case
-==========================
+# The title of your use case
+
 **Sections in** *italics* **are optional.**
 
-Use Cases
-=========
+# Use Cases
 
-User Stories
-------------
+
+## User Stories
+
 This section is mandatory.
 
 You may submit multiple user stories in a single submission as long as they are inter-related and can be associated with a single epic and/or function.  If the user stories are explaining goals that fall under different epics/themes then please complete a separate submission for each group of user stories.  
 
 A good user story will start with an explanation of why the particular use case is applicable.  Assumptions about the use case and things necessary for it to be interesting and useful should be included in this portion of the story.  Additionally, a good user story will also include relevant alternatives (or the lack thereof) and why the user story in question is preferable to those.  Finally, the user story should include what happens as the result of successful development.  How has the world been improved for at least the people involved in the story?
 
-Usage Scenario Examples
-------------------------
+## Usage Scenario Examples
+
 This section is mandatory.
 
 In order to explain your user stories, provide an example in the form of a scenario to show how the specified user type might interact with the user story and what they might expect.  An example of a usage scenario can be found at http://agilemodeling.com/artifacts/usageScenario.htm of a currently implemented or documented planned solution.  
@@ -31,21 +31,21 @@ If you have multiple usage scenarios/examples (the more the merrier) you may wan
   c. [...]
 ````
 
-*Problem Definition*
---------------------
+## Problem Definition
+
 *This section is optional.*
 
 Please use it to provide additional details (if available) about your user story (if warranted) for further expansion for clarity.  For instance, if your use case(s) boil down to a core technical problem, a detailed description of the problem at hand would be useful here. How would the use case use the features of a blockchain?
 
 
-Related User Stories or Problems
---------------------------------
+## Related User Stories or Problems
+
 This section is mandatory, but may be "NONE".
 
 If there are related user stories that have some overlap in the problem domain or that you perceive may partially share requirements or a solution, reference them here.
 
-Opportunity/Justification
--------------------------
+## Opportunity/Justification
+
 This section is mandatory.
 
 Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
@@ -53,8 +53,8 @@ Use this section to give opportunity details that support why pursuing these use
 Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.
 
 
-Requirements
-============
+## Requirements
+
 This section is mandatory, but only top level sections need to be answered.
 
 It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples.  This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality.  Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert.
@@ -141,24 +141,24 @@ Explain why these requirements are needed for your user story:
 * Others Use Cases with Similar Requirements
 
 
-External References
-=====================
+## External References
+
 This section is mandatory, but may be NONE.
 
 Please use this section to add references for standards or well-defined mechanisms.   In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. 
 
 Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs).  Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary.
 
-*Rejected User Stories / Usage Scenarios*
-=========================================
+## Rejected User Stories / Usage Scenarios
+
 This is optional.
 
 Please fill out this section after a User Story has been submitted as a
 cross project spec to highlight any user stories deemed out of scope of the
 relevant cross project spec.
 
-*Glossary/Appendices*
-========
+## Glossary/Appendices
+
 This section is optional.
 
 It is highly suggested that you define any terms,
