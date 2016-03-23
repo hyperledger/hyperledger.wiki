@@ -24,11 +24,11 @@ The main requirements of this use case center around auditability and authentica
 
 ## Authentication
 Authentication is present at several levels, with different requirements re.  confidentiality/privacy 
-•	User authentication (access to the system) 
-•	Proof of the existence and authenticity of the assets 
-•	Owner authentication 
-•	Authentication of entity/mechanism legally confirming the ownership  
-•	Authentication of entity/mechanism with the right to extract and decrypt information (e. g. insurance companies, law enforcement) 
+* User authentication (access to the system) 
+* Proof of the existence and authenticity of the assets 
+* Owner authentication 
+* Authentication of entity/mechanism legally confirming the ownership  
+* Authentication of entity/mechanism with the right to extract and decrypt information (e. g. insurance companies, law enforcement) 
 
 
 # External References
