@@ -1,0 +1,5 @@
+Asset Financing - Assets should always be owned by their actual owners, and asset owners must be able to allow third-party professionals to manage their assets without having to pass legal ownership of assets to third parties (such as nominee or street name entities). If issuers need to send messages or payments to asset owners (for example, listed share holders), issuers send them directly to asset owners. Third-party asset managers and/or custodians can always buy, sell, and lend assets on behalf of their owners. Under this arrangement, asset custodians can focus on providing value-add services to shareowners, without worrying about asset ownership duties such as managing and redirecting payments from issuers to shareowners.
+
+* Auctions: Multi-party computation. If you didn’t win - than you don’t get the asset. You need to bid the most to win.
+
+* Reputation (ratings, credit, past performance) All sorts of ratings, from credit ratings to history of performance (for example trading models for hedge funds, signal providers). Various parties can pull the public data.
