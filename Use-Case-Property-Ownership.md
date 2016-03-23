@@ -4,5 +4,5 @@ See for example:
 * https://en.bitcoin.it/wiki/Smart_Property
 * http://chromaway.com/papers/A-blockchain-based-property-registry.pdf
 
-User Stories
+# User Stories
 Today the ownership registration is in most cases done highly decentralized – property is registered with the respective city, the ownership of cars, yachts or planes is often not registered with an authority but stated in papers or physical certificates.  
