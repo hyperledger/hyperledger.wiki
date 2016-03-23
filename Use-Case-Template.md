@@ -19,8 +19,9 @@ This section is mandatory.
 
 In order to explain your user stories, provide an example in the form of a scenario to show how the specified user type might interact with the user story and what they might expect.  An example of a usage scenario can be found at http://agilemodeling.com/artifacts/usageScenario.htm of a currently implemented or documented planned solution.  
 
-If you have multiple usage scenarios/examples (the more the merrier) you maywant to use a numbered list with a title for each one, like the following:
+If you have multiple usage scenarios/examples (the more the merrier) you may want to use a numbered list with a title for each one, like the following:
 
+````
 1. Usage Scenario Title 
   a. 1st Step
   b. 2nd Step 
@@ -28,6 +29,7 @@ If you have multiple usage scenarios/examples (the more the merrier) you maywant
   a. 1st
   b. 2nd Step
   c. [...]
+````
 
 *Problem Definition*
 --------------------
