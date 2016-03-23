@@ -1,1 +1,0 @@
-IoT devices could store an immutable log of sensor data. In cases where IoT devices act autonomously, the logs could be valuable.
