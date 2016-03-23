@@ -4,6 +4,7 @@
 * [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS))
 * [Custody](Use-Case-Custody)
 * [Equity Contracts](Use-Case-Equity-Contracts)
+* [Fixed Income](Use-Case-Fixed-Income)
 * [Foreign Exchange](Use-Case-Foreign-Exchange-(FX))
 * [Global KYC Database](Use-Case-Global-KYC-Database)
 * [Interest Rate Swaps](Use-Case-Interest-Rate-Swaps-(IRS))
