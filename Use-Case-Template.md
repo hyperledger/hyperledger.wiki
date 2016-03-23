@@ -9,16 +9,9 @@ User Stories
 ------------
 This section is mandatory.
 
-You may submit multiple
-user stories in a single submission as long as they are inter-related and can be
-associated with a single epic and/or function.  If the user stories are
-explaining goals that fall under different epics/themes then please complete a
-separate submission for each group of user stories.  Please replace "None." with
-the appropriate data.
+You may submit multiple user stories in a single submission as long as they are inter-related and can be associated with a single epic and/or function.  If the user stories are explaining goals that fall under different epics/themes then please complete a separate submission for each group of user stories.  
 
-A list of user stories ideally in this or a similar format:
-
-* As a <type of user>, I want to <goal> so that <benefit>
+A good user story will start with an explanation of why the particular use case is applicable.  Assumptions about the use case and things necessary for it to be interesting and useful should be included in this portion of the story.  Additionally, a good user story will also include relevant alternatives (or the lack thereof) and why the user story in question is preferable to those.  Finally, the user story should include what happens as the result of successful development.  How has the world been improved for at least the people involved in the story?
 
 Usage Scenario Examples
 ------------------------
