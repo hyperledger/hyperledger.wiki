@@ -1,6 +1,7 @@
 # Financial
 
 * [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS))
+* [Custody](Use-Case-Custody)
 * [Global KYC Database](Use-Case-Global-KYC-Database)
 * [Syndicated Loan](Use-Case-Syndicated-Loan)
 
