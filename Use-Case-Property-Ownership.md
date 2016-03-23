@@ -30,6 +30,10 @@ Authentication is present at several levels, with different requirements re.  co
 * Authentication of entity/mechanism legally confirming the ownership  
 * Authentication of entity/mechanism with the right to extract and decrypt information (e. g. insurance companies, law enforcement) 
 
+### Proof of the existence and authenticity of the assets 
+Proof of the existence and authenticity of the assets can happen in principle in 2 different ways: 
+* A copy of the current means of proof is created in the Blockchain and signed either by a notary public type of entity or the entity that holds/creates the official proof 
+
 
 # External References
 # Rejected User Stories / Usage Scenarios
