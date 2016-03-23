@@ -1,1 +1,1 @@
-In Health Care devices, Security systems and many other areas, it would be ideal to record both the sensor values and operations logs in an immutable ledger.
+In Health Care devices, Manufacturing test, Security systems and many other areas, it would be ideal to record both the sensor values and operations logs in an immutable ledger.
