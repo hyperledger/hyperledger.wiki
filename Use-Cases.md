@@ -10,5 +10,5 @@
 * [Sensitive Record Tracking](Use-Case-Sensitive-Record-Tracking)
 * [Shipping Manifests](Use-Case-Shipping-Manifests)
 * [Supply Chain Logistics](Use-Case-Supply-Chain-Logistics)
-* [Luxury Good Tracking](Use-Case-Luxury-Goods-Tracking)
+* [Luxury Goods Tracking](Use-Case-Luxury-Goods-Tracking)
 * [Voting](Use-Case-Voting)
