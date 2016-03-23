@@ -72,21 +72,21 @@ Explain why these requirements are needed for your user story:
 * Others Use Cases with Similar Requirements
 ````
 
-* General Requirements
+* General Requirements:
 
+ * Blockchain Specifics- Amount/type of block chains needed, or interaction with legacy block chains.
 
+ * Federation Size - Number of parties involved in a single blockchain federation.
 
- * Federation Size - Number of parties involved in a single blockchain federation
+ * Legal Association — legal and structural requirements of federation members, and how the enter (and exit) the federation (for instance entrance bonds or exit costs may be required to avoid sybil attacks).
 
-  * Legal Association — legal and structural requirements of federation members, and how the enter (and exit) the federation (for instance entrance bonds or exit costs may be required to avoid sybil attacks).
+ * Transaction Group Size - Number of parties involved in a blockchain transaction.
 
-  * Transaction Group Size - Number of parties involved in a blockchain transaction
+ * Connectivity / transaction frequency (bandwidth / latency).
 
-  * Connectivity / transaction frequency (bandwidth / latency)
+ * Transaction ordering - UTXO / transaction stream.
 
-  * Transaction ordering - UTXO / transaction stream
-
-* Correctness Requirements 
+* Correctness Requirements: 
 
   * Requirement for external or trusted third-party?
 
