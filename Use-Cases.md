@@ -3,6 +3,7 @@
 * [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS))
 * [Custody](Use-Case-Custody)
 * [Global KYC Database](Use-Case-Global-KYC-Database)
+* [OTC Bond Options](Use-Case-OTC-Bond-Options)
 * [Payments - interbank](Use-Case-Payments-(interbank))
 * [Syndicated Loan](Use-Case-Syndicated-Loan)
 
