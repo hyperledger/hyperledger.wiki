@@ -8,3 +8,5 @@
 * [Music Publishing](Use-Case-Music-Publishing)
 * [Property Ownership](Use-Case-Property-Ownership)
 * [Sensitive Record Tracking](Use-Case-Sensitive-Record-Tracking)
+* [Shipping Manifests](Use-Case-Shipping-Manifests)
+* [Supply Chain Logistics](Use-Case-Supply-Chain-Logistics)
