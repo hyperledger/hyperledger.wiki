@@ -1,5 +1,7 @@
 # Financial
 
+* [Global KYC Database](Use-Case-Global-KYC-Database)
+
 # Non-Financial
 
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
