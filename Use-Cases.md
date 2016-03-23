@@ -14,6 +14,7 @@
 * [OTC MBS Options](Use-Case-OTC-MBS-Options)
 * [Payments - interbank](Use-Case-Payments-(interbank))
 * [Syndicated Loan](Use-Case-Syndicated-Loan)
+* [Trade Capturing](Use-Case-Trade-Capturing)
 * [Trade Finance Letter of Credit](Use-Case-Trade-Finance-Letter-of-Credit)
 
 # Non-Financial
