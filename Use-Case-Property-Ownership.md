@@ -10,7 +10,7 @@ Today the ownership registration is in most cases done highly decentralized – 
 # Usage Scenario Examples
 # Problem Definition
 # Related User Stories or Problems
-Use case Escrow 
+Use case Escrow /n
 Use case Custody 
 Use case global KYC database 
 Use case sensitive Record Tracking 
