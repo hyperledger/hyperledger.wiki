@@ -1,6 +1,7 @@
 In Health Care devices, Manufacturing test, Security systems and many other areas, it would be ideal to record both the sensor values and operations logs in an immutable ledger.
 
 User story for Manufacturing
+
 Description: 
 A big international company manufacturing wood harvesting machines which is running through comprehensive test runs in three different locations. Test results conducted in different circumstances can be sent in ledgers to company's Quality assurance unit to verify and compare the results.
 
