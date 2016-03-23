@@ -5,4 +5,4 @@ See for example:
 * http://chromaway.com/papers/A-blockchain-based-property-registry.pdf
 
 # User Stories
-Today the ownership registration is in most cases done highly decentralized – property is registered with the respective city, the ownership of cars, yachts or planes is often not registered with an authority but stated in papers or physical certificates.  
+Today the ownership registration is in most cases done highly decentralized – property is registered with the respective city, the ownership of cars, yachts or planes is often not registered with an authority but stated in papers or physical certificates. Within this application the property right is certified to the owner/user. After registering the asset the owner of a high-value asset can prove his/her ownership to relevant parties: I. e. potential buyers of the asset, banks in case the asset is supposed to be pledged as collateral, police in case of theft. 
