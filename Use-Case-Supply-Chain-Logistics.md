@@ -17,7 +17,7 @@ The 2008 fake milk scandal in China affected 300,000 victims, hospitalized 54,00
 Automobile manufacturing, consumer home products (kitchen appliances, lawn, entertainment, etc.), smartphones, clothing, any "hardware" products sold.  
 
 ## Case 2: 
-Any food. medicine, or consumable product.  
+Any food. medicine, or consumable product.  Products that need certification, e.g., "organic", or "sustainably farmed", will need the certification boards on the blockchain.
 
 Also provides visibility in the supply chain locations so that child labor and labor conditions can be audited.
 
