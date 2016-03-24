@@ -1,3 +1,5 @@
+Jatinder Bali will author this
+
 Payments (interbank):
 
 Financial institutions process hundreds of thousands of interbank payments per day on behalf of their clients. These payment transactions occur over multiple networks such as the Fed Wire, CHIPS, ACH.
