@@ -12,4 +12,6 @@ Projects
 
 [Requirements WG](Requirements-WG)
 
+[Whitepaper WG](Whitepaper-WG)
+
 [Code of Conduct](Hyperledger-Project-Code-of-Conduct)
