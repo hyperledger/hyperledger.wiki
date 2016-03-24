@@ -12,4 +12,6 @@ Whitepaper working group members:
 |Stefan Teis, PhD     |Deutsch Borse Group     |
 
 
+***
 Whitepaper [Working Draft](https://docs.google.com/document/d/1Z4M_qwILLRehPbVRUsJ3OF8Iir-gqS-ZYe7W-LE9gnE/edit?usp=sharing)
+***
