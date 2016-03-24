@@ -1,3 +1,7 @@
+# As of 24-March-2016
+
+Whitepaper working group members:
+
 |      Name           |  Affiliation           |
 |---------------------|------------------------|
 |David Voell          |JP Morgan               |
