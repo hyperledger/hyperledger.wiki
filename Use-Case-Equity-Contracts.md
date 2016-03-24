@@ -1,1 +1,28 @@
-TBD
+#Equity Contracts
+**Equity** (finance), the value of an ownership interest in property, including shareholders' equity in a business. Equity or shareholders´ equity is part of the total capital of a business. Hyperledger technology can be used to implement some of usecases 
+##Transfer the ownership
+The process of changing ownership is more complex than simply giving someone a piece of paper. Transfer of ownership is the means by which the ownership of a property is transferred from one hand to another. This includes the purchase of a property, assumption of mortgage debt, exchange of possession of a property or any other land trust device.
+
+Each transaction of ownership transfer should be confirmed by authority. Such "Transaction confirmation" role can be delegated to comunity with the help of Hyperledger. 
+
+#####Sample application
+
+An example of Hyperledger based application, which emulates share exchange mechanism, is published [here](https://github.com/stanliberman/obc-peer/tree/master/openchain/example/chaincode/asset_manager) 
+
+Application emulates transfer of 'shares'  between registered users' accounts. There are following users' roles: 
+
+* **Issuer** - Only user with role 'Issuer' can place new shares on the market
+* **Transactor** - Can 'buy' or 'sell' shares placed by Issuer
+* **Auditor** - Read-only role. Has an access to information bout transactions and current state for all accounts.
+* **Administrator** - Can create new user accounts. Can grant or revoke permissions. 
+
+Matrix of responsibilities:
+
+Role|Issue new stocks|Read balance*|Transfer stocks between accounts|Manage Users
+---|:---:|:---:|:---:|:---:|
+Issuer|+|+|+|
+Transactor||+|+|
+Auditor||+||
+Administrator||+||+
+
+*In this example all registered users have an access to information about other users' account state. 
