@@ -5,7 +5,7 @@ Requirements WG Members:
 |     Name                            |    Affiliation              |
 |-------------------------------------|-----------------------------|
 |Nikilesh Subramoniapillai Ajeetha    |                             |	
-|Tamas Blummer	                      |Digital Asset Holdings       |
+|Tamas Blummer|Digital Asset Holdings       |
 |Richard G Brown                      |R3 CEV                       |
 |Ian Carman	                      |                             |
 |Ovidiu Valentin Drugan Ph.d.	      |DNV GL                       |
