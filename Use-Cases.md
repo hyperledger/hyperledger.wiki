@@ -24,6 +24,7 @@
 
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
+* [Drug Track and Trace](Use-Case-Drug-Track-and-Trace)
 * [Escrow](Use-Case-Escrow)
 * [Luxury Goods Tracking](Use-Case-Luxury-Goods-Tracking)
 * [Music Publishing](Use-Case-Music-Publishing)
