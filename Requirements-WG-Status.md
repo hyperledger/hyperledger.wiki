@@ -39,7 +39,7 @@ Feel free to add new use cases or edit any of the existing use cases. If you'd l
 
 ***
 
-The Requirement WG will commence regular meetings soon. We will start by finding a good date and time.
+The Requirement WG will commence regular meetings soon. We will start by identifying a good day and time.
 
 ***
 
