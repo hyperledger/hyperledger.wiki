@@ -1,4 +1,4 @@
-### As of 16-Mar-2016:
+## As of 25-Mar-2016:
 
 Requirements WG Members:
 
@@ -25,19 +25,25 @@ Requirements WG Members:
 
 ***
 
-We are developing a template for use cases [here](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template). This is based on the use case template used by OpenStack.
+At the FTF we:
+
+* Further developed the [use case template](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template).
+* Developed several use case titles (financial and non-financial)
+* Developed varying levels of content for each - none of them are to the point where the requirements are clear.
 
 ***
 
-We plan to build up a collection of use cases, before organizing them into industries. We have the following source of use cases, which need to be written up:
+Here is the [Use Case Index](https://github.com/hyperledger/hyperledger/wiki/Use-Cases).
 
-* Use cases discussed in the first Hyperledger face-to-face meeting.
-* IBM use cases [here](https://github.com/openblockchain/obc-docs/blob/master/biz/usecases.md)
-* Music publishing (Songtrust)
+Feel free to add new use cases or edit any of the existing use cases. If you'd like to commit to work on a use case, please edit it and put your name in it, indicating interest.
 
 ***
 
-Plan to have some breakout sessions during the F2F next week, and to begin weekly conference meeting following that.
+The Requirement WG will commence regular meetings soon. We will start by finding a good date time
+
+***
+
+We've had some discussions about bringing in some industry experts (e.g. shipping industry) to give us their use cases. 
 
 
 
