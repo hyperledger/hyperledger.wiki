@@ -11,8 +11,8 @@ An example of Hyperledger based application, which emulates share exchange mecha
 
 Application emulates transfer of 'shares'  between registered users' accounts. There are following users' roles: 
 
-* **Issuer** - Only user with role 'Issuer' can place new shares on the market
-* **Transactor** - Can 'buy' or 'sell' shares placed by Issuer
+* **Issuer** - Only user with role 'Issuer' can issue new shares on the market by placing them in their account.
+* **Transactor** - Can transfer shares from their account.
 * **Auditor** - Read-only role. Has an access to information bout transactions and current state for all accounts.
 * **Administrator** - Can create new user accounts. Can grant or revoke permissions. 
 
