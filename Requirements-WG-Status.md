@@ -28,8 +28,8 @@ Requirements WG Members:
 At the FTF we:
 
 * Further developed the [use case template](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template).
-* Developed several use case titles (financial and non-financial)
-* Developed varying levels of content for each - none of them are to the point where the requirements are clear.
+* Developed several use case titles (financial and non-financial).
+* Developed varying levels of content for each - none of them are to the point where we can clearly derive requirements.
 
 ***
 
