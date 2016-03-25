@@ -39,11 +39,11 @@ Feel free to add new use cases or edit any of the existing use cases. If you'd l
 
 ***
 
-The Requirement WG will commence regular meetings soon. We will start by finding a good date time
+The Requirement WG will commence regular meetings soon. We will start by finding a good date and time.
 
 ***
 
-We've had some discussions about bringing in some industry experts (e.g. shipping industry) to give us their use cases. 
+We've had some discussions about bringing in some industry experts (e.g. shipping industry) to give us their use cases. Chris and Patrick to follow up on this with Linux Foundation.
 
 
 
