@@ -5,7 +5,7 @@ Chair: Christopher Ferris
 Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc)
 
 Minutes
-* March 25, 2016 minutes / [recording](https://meetings.webex.com/collabs/url/9xtZOuAxB4VHUzS62GwBlC2kamfMqK7Oi4WHVv21e8q00000)
+* March 25, 2016 [minutes](https://docs.google.com/document/d/1-DfXWC8uCv10g6l8rxHjlrAuXvsWcWTf6_0KZR1XqbM/edit) / [recording](https://meetings.webex.com/collabs/url/9xtZOuAxB4VHUzS62GwBlC2kamfMqK7Oi4WHVv21e8q00000)
 * March 17, 2016 [minutes](https://docs.google.com/document/d/1_DpxIumfzWNYYJZrfw2NAu6h5s8D_9dCfOADidessBQ/edit) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MVm9zbmtqMkl3QTg) / [proposed F2F agenda](https://drive.google.com/open?id=0B42vMkapQi1MT2QxRDhKR2x4MzA)
 * March 10, 2016 [minutes](https://docs.google.com/document/d/1LXrnbjuPnNiC61gLeJDV-LQwh92fM1xSpau20uggfxw/edit) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MeWNPLURMZ2E1Zk0)
 * March 3, 2016 [minutes](https://drive.google.com/open?id=1_4HMcCVuc4LUA3HtXzjEY5dmsztDtclq11dXFfBFUWM) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MUm93QlNobkxoRG8) / [Juno Deck](https://drive.google.com/open?id=0B42vMkapQi1Mb043Qm0wZThqQzA)
