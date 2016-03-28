@@ -20,6 +20,7 @@ Requirements WG Members:
 |Stefan Teis                          |Deutsche Börse AG            |
 |Emmanuel Viale	                      |Accenture Technology Labs    |
 |Howard Huang	                      |                             |
+|Ari Mutanen	                      |Altoros                      |
 
 * _Leader_
 
