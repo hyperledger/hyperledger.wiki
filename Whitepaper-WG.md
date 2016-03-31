@@ -12,6 +12,7 @@ Whitepaper working group members:
 |Stefan Teis, PhD         |Deutsch Borse Group     |
 |Noam Hershtig            |Digital Asset Holding   |
 |Murali Krishna Katipalli |DTCC                    |
+|Mic Bowman               |Intel                   |
 
 
 ***
