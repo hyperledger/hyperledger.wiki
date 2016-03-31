@@ -25,6 +25,7 @@
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
 * [Drug Track and Trace](Use-Case-Drug-Track-and-Trace)
 * [Escrow](Use-Case-Escrow)
+* [Internet of Things](Use-Case-Internet-of-Things)
 * [Luxury Goods Tracking](Use-Case-Luxury-Goods-Tracking)
 * [Music Publishing](Use-Case-Music-Publishing)
 * [Property Ownership](Use-Case-Property-Ownership)
