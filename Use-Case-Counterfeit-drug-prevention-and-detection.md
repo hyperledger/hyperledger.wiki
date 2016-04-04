@@ -26,6 +26,8 @@ Other governments would be interested in countering statistics about their count
 ##Actor 3. Pharmaceutical industry
 Finally, the pharmaceutical industry as a whole spends a lot of resources in anti-counterfeiting workarounds, regulations and legislation. They would appreciate a tamper proof way of proving the authenticity of a drug at every stage of its manufacture, delivery and eventual consumption.
 
+_This use case is potentially an extension of the [Use Case Supply Chain Logistics](Use-Case-Supply-Chain-Logistics)_
+
 #Usage Scenario Examples
 TBD
 
