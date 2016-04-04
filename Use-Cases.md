@@ -23,7 +23,7 @@
 
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
-* [Drug Track and Trace](Use-Case-Drug-Track-and-Trace)
+* [Counterfeit drug prevention and detection](Use-Case-Counterfeit-drug-prevention-and-detection)
 * [Electronic Health Records](Use-Case-Electronic-Health-Records)
 * [Escrow](Use-Case-Escrow)
 * [Internet of Things](Use-Case-Internet-of-Things)
