@@ -55,6 +55,8 @@ Some examples of information that might be included here are applicable market s
 
 ## Requirements
 
+[COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech and policy requirements. [CA}]
+
 This section is mandatory, but only top level sections need to be answered.
 
 It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples.  This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality.  Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert.
