@@ -3,6 +3,8 @@
 
 * Consensus that the goal is to create system requirements, not use cases. However, most agree that the best way to do this is through use cases. Stay the course.
 
+* We will start a project to begin defining how requirements will be created, organized and presented.
+
 * We have a long list of use case and each of them in varying degrees of completeness (average is about 5%)
 
 * Agreement to take at least one use case all the way through the process of completing the template, in an online meeting. 
