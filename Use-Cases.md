@@ -21,6 +21,7 @@
 
 # Non-Financial
 
+* [Charity](Use-Case-Charity)
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
 * [Counterfeit drug prevention and detection](Use-Case-Counterfeit-drug-prevention-and-detection)
