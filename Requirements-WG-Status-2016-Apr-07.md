@@ -1,11 +1,13 @@
 * Held the first online meeting. Agenda is [here](https://docs.google.com/document/d/13FjPRZT1vzIMzUJfkjCA3lIIL_wjSOhwhUIf-jvKhL0/edit)
   * The meeting was [announced](https://hyperledgerproject.slack.com/archives/requirements/p1459813617000045) on the Slack requirements channel and in an email to all of the members of record, but not on the TSC mailing list. The next meeting will be announced on the TSC mailing list.
 
-* Consensus that the goal is to create system requirements, not use cases. However, most agree that the best way to do this is through use cases.
+* Consensus that the goal is to create system requirements, not use cases. However, most agree that the best way to do this is through use cases. Stay the course.
 
-* Agreement to take at least one use case all the way through the process of completing the template, in a meeting. 
+* We have a long list of use case and each of them in varying degrees of completeness (average is about 5%)
 
-    * In the process, we can educate all of the team members of many of the existing requirement questions in the template
+* Agreement to take at least one use case all the way through the process of completing the template, in an online meeting. 
+
+    * In the process, we can educate all of the team members of many of the existing requirement questions in the template and develop new ones as needed.
     * Primrose Mbanefo (Accenture) volunteered to do this with the [Counterfeit Drugs](Use-Case-Counterfeit-drug-prevention-and-detection) use case.
 
 * Patrick to take a poll on Doodle to determine best day and time for the meeting
