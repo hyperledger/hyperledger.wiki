@@ -12,6 +12,8 @@
     * In the process, we can educate all of the team members of many of the existing requirement questions in the template and develop new ones as needed.
     * Primrose Mbanefo (Accenture) volunteered to do this with the [Counterfeit Drugs](Use-Case-Counterfeit-drug-prevention-and-detection) use case.
 
+* We will continue to use the Wiki for use cases (not Google Docs).
+
 * Patrick to take a poll on Doodle to determine best day and time for the meeting
 
 * We have a semi-active slack channel [here](https://hyperledgerproject.slack.com/archives/requirements). Please join us !
