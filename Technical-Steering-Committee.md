@@ -5,7 +5,7 @@ Chair: Christopher Ferris [@christo4ferris](https://github.com/christo4ferris)
 Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc)
 
 Minutes
-* April 7, 2016 minutes(coming soon) / [recording](https://drive.google.com/open?id=0B42vMkapQi1McEFRR3VUdVljWkk)
+* April 7, 2016 [minutes](https://docs.google.com/document/d/17Rn5QOybbDJuOM2LLHA_pkY2xV9BGUutp5QqV1nYclo/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1McEFRR3VUdVljWkk)
 * March 31, 2016 [minutes](https://drive.google.com/open?id=1g9ieTGL_mGDO2kWyQVaiDBXA6jCCp-Z2BHep7PgCF4w) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MV3RpTDU5YjZtQkk)
 * March 25, 2016 [minutes](https://docs.google.com/document/d/1-DfXWC8uCv10g6l8rxHjlrAuXvsWcWTf6_0KZR1XqbM/edit) / [recording](https://meetings.webex.com/collabs/url/9xtZOuAxB4VHUzS62GwBlC2kamfMqK7Oi4WHVv21e8q00000)
 * March 17, 2016 [minutes](https://docs.google.com/document/d/1_DpxIumfzWNYYJZrfw2NAu6h5s8D_9dCfOADidessBQ/edit) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MVm9zbmtqMkl3QTg) / [proposed F2F agenda](https://drive.google.com/open?id=0B42vMkapQi1MT2QxRDhKR2x4MzA)
