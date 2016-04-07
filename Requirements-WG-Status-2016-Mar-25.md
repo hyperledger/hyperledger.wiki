@@ -1,5 +1,3 @@
-## As of 25-Mar-2016:
-
 At the FTF we:
 
 * Further developed the [use case template](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template).
