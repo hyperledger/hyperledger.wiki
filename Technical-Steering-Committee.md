@@ -1,6 +1,6 @@
 [Members](https://www.hyperledger.org/about/tsc)
 
-Chair: Christopher Ferris
+Chair: Christopher Ferris [@christo4ferris](https://github.com/christo4ferris)
 
 Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc)
 
