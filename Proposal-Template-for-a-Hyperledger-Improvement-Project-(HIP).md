@@ -2,9 +2,9 @@ Sponsor: Vipin Bharathan vipinsun@gmail.com 2016-03-10<your name(s) and contact 
 
 A HIP is any initiative that furthers Hyperledger, including new features, anything that requires resources and commitment from the community.
 
-The project proposal template ushers originators, designers, implementers, testers of a project through community and tsc approval. The proposal should evolve organically as the HIP moves through the stages of conception, design, approval, implementation and deployment. The project and hence the proposal may also need several iterations. In its terminal forms it can also serve as a short manual to the features of the project for users. 
+The project proposal template ushers originators, designers, implementers, testers of a project through community and TSC approval. The proposal should evolve organically as the HIP moves through the stages of conception, design, approval, implementation and deployment. The project and hence the proposal may also need several iterations. In its terminal forms it can also serve as a short manual to the features of the project for users. 
 
-This proposal template is descriptive and not normative, a guide rather than the law. Prior templates like the internet rfc process, Bitcoin Improvement Proposal, Python Improvement Proposal etc. were used as guidelines to develop this template. 
+This proposal template is descriptive and not normative, a guide rather than the law. Prior templates like the internet RFC process, Bitcoin Improvement Proposal, Python Improvement Proposal etc. were used as guidelines to develop this template. 
 
 The seed of a new project has to be vetted in a public forum like hyperledger-technical before creating a project proposal. It is best if the project has technical champions who believe in the project and are the maintainers of the project. The technical champions can change in the middle of the project. 
 
@@ -41,6 +41,6 @@ Please note that readability is very important. The language of the proposal sho
 
 * **References**. See [citation guide](http://www.chicagomanualofstyle.org/tools_citationguide.html).
 
-* **Closure **how do we know that the project succeeded. This has to be measurable if possible. Make references to successor projects if any.
+* **Closure** how do we know that the project succeeded. This has to be measurable if possible. Make references to successor projects if any.
 
 
