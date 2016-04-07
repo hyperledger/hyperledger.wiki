@@ -33,7 +33,9 @@ Projects seeking to graduate from _Incubation_ must:
 Entering _Incubation_ does not guarantee that the project will eventually get to _Mature_ state. Projects may never get to _Mature_ state. 
 
 ## Mature
-Projects that have successfully exited the _Incubation_ phase are in the _Mature_ phase. Anyone may propose that a project be deprecated, by submitting a rationale and identifying a substitute project/component (if any). The maintainers of  the project shall vote on such a request and if it passes, make that recommendation to the TSC. Members of the community that disagree with the request shall make their case before the TSC. The TSC shall consider all points of view and render a final decision to deprecate or not.
+Projects that have successfully exited the _Incubation_ phase are in the _Mature_ phase.
+
+Anyone may propose that a project be deprecated, by submitting a rationale and identifying a substitute project/component (if any). The maintainers of  the project shall vote on such a request and if it passes, make that recommendation to the TSC. Members of the community that disagree with the request shall make their case before the TSC. The TSC shall consider all points of view and render a final decision to deprecate or not.
 
 ## Deprecated
 A deprecated project will be maintained for a six month period by its community, after which it will be removed from any subsequent formal releases. Notice will be given to the public of the project’s deprecation. After the six month deprecation period, the project will be labeled End of Life. 
