@@ -19,7 +19,7 @@ Please note that readability is very important. The language of the proposal sho
 
 * **Motivation** for this project, a longer justification of the project may be a couple of hundred words. Why is this project better at solving a problem compared to parallel proposals or implemented projects?
 
-* **Status** of the project: See [lifecycle](../Project-Lifecycle)
+* **Status** of the project: See [lifecycle](../wiki/Project-Lifecycle)
 
 * **Solution** to the problem addressed in the motivation section. Try to make this as detailed as possible. The topics given below are just suggestions, address only if they are relevant to your problem:
 
