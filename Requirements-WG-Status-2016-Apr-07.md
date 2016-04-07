@@ -11,4 +11,6 @@
     * Primrose Mbanefo (Accenture) volunteered to do this with the [Counterfeit Drugs](Use-Case-Counterfeit-drug-prevention-and-detection) use case.
 
 * Patrick to take a poll on Doodle to determine best day and time for the meeting
+
+* We have a semi-active slack channel [here](https://hyperledgerproject.slack.com/archives/requirements). Please join us !
  
