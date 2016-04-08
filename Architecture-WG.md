@@ -13,3 +13,4 @@ Architecture working group members:
 |Noam Hershtig            |Digital Asset Holding   |
 |Stan Liberman            |CME Group               |
 |Greg Haskins             |LSE                     |
+|Murali Krishna           |DTCC                    |
