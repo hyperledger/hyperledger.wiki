@@ -1,4 +1,4 @@
-1. Welcomed new members, agreed to freeze WG to current 9 members.
+1. Welcomed new members (Noam, Murali, Mic), agreed to freeze WG to current 9 members.
 2. Agreed starting with OBC whitepaper a reasonable strategy. The OBC whitepaper sets a minimum bar of technical journalistic rigor and organization for explaining the need for a new fabric.
 3. Logistics on whitepaper
     * Every 2 weeks we'll publish a version of the draft for comment
