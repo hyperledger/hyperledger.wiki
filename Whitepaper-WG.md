@@ -1,3 +1,4 @@
+* Members
 # As of 25-March-2016
 
 Whitepaper working group members:
