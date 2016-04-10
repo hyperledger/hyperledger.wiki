@@ -1,4 +1,4 @@
-* [Members](Requirements-WG-Members)
+* [Members](Whitepaper-WG-Members)
 
 * Status updates
   * [2016-Apr-07](Whitepaper-WG-Status-2016-Apr-07)
