@@ -3,7 +3,7 @@
 3. Logistics on whitepaper
     * Every 2 weeks we'll publish a version of the draft for comment
     * Broad community feedback solicited through process defined on wiki page (TBD) as well as slack and tech mailing list.
-    * Will likely convert form google docs to LaTeX once finalizing (supports git version control).
+    * Will likely convert from google docs to LaTeX once finalizing (supports git version control).
     * Regarding likelihood of future code stacks/multiple fabrics... the (one) whitepaper should be general enough to apply to any platform, we need to remove (OBC related) implementation details and stick to high level architectural components.
 4. Edits
     * Reviewed and accepted edits in early sections of 
