@@ -1,3 +1,4 @@
+Whitepaper working group members:
 
 |      Name               |  Affiliation           |
 |-------------------------|------------------------|
