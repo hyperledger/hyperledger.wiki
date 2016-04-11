@@ -7,6 +7,7 @@ Requirements WG Members:
 |Richard G Brown                      |R3 CEV                       |
 |Ian Carman	                      |                             |
 |Ovidiu Valentin Drugan Ph.d.	      |DNV GL                       |
+|Andreas Fletcher                     |Deutsche Börse AG            |
 |Vishal Jadhav	                      |Bloomberg LP                 |
 |Benedikt Herudek                     |                             | 	
 |Patrick Holmes	*                     |Intel                        |
@@ -15,7 +16,6 @@ Requirements WG Members:
 |Frank Lu                             |IBM                          |
 |Primrose Mbanefo                     |Accenture                    |
 |Judy Priest                          |Cisco                        |
-|Stefan Teis                          |Deutsche Börse AG            |
 |Emmanuel Viale	                      |Accenture Technology Labs    |
 |Howard Huang	                      |                             |
 |Ari Mutanen	                      |Altoros                      |
