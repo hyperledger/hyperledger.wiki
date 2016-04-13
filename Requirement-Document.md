@@ -8,7 +8,7 @@
 
 ##Financial Use Cases
 
-###Use Case 1
+###Use Case 1 (we will not put the full text of the use case - perhaps title and link)
 ###Use Case N
 
 ##IoT Use Cases
@@ -23,13 +23,18 @@
 
 #Requirements
 
-> The requirement section should contain subsections that describes general requirements from end-user's point of view, tech requirements from dev's point of view and deploy requirements from service provider's point of view.
+> The requirement section should contain subsections that describes:
+    * General requirements from end-user's point of view
+    * Tech requirements from dev's point of view
+    * Deploy requirements from service provider's point of view.
 
 ##User Requirements 
 
 > user requirements should be derived from the use cases
 
 ###Featured Requirements
+
+(We should organize into a taxonomy. Security (identity, integrity, privacy, permissioning, ...), 
 
 - Identity and Auditability
 
@@ -64,14 +69,9 @@
 
 ##Service Provider Requirements
 
-###Infra Requirements
+###Infrastructure Requirements
 
 > Infra requirements documents compute, storage, networking requirements for cloud infrastructure that runs HLP to provide either private or public ledger service
 
-- AWS
-
-- Azure
-
-- GCE
-
-- OpenStack
+* public cloud
+* private cloud
