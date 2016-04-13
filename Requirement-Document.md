@@ -37,7 +37,7 @@
 
 - Modular consensus
 
-- Chaincodes/Smart Contracts
+- Smart Contracts
 
 - Performance and Scalability
 
@@ -52,15 +52,15 @@
 
 ###Membership Requirements
 
-###Fabric Requirements
+###Blockchain Requirements
 
 - Consensus
 
 - Ledger Storage
 
-- Fabric API
+- Blockchain API
 
-###Chaincode Requirements
+###Smart Contract Requirements
 
 ##Service Provider Requirements
 
