@@ -25,9 +25,9 @@
 #Requirements
 
 > The requirement section should contain subsections that describes:
-    * General requirements from end-user's point of view
-    * Tech requirements from dev's point of view
-    * Deploy requirements from service provider's point of view.
+* General requirements from end-user's point of view
+* Tech requirements from dev's point of view
+* Deploy requirements from service provider's point of view.
 
 ##User Requirements 
 
