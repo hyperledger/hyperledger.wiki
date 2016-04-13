@@ -8,11 +8,11 @@ Welcome to the Hyperledger Project wiki.
 
 Projects
 
-[Project Lifecycle](https://github.com/hyperledger/hyperledger/wiki/Project-Lifecycle)
+* [Project Lifecycle](https://github.com/hyperledger/hyperledger/wiki/Project-Lifecycle)
 
-[Proposals](https://github.com/hyperledger/hyperledger/wiki/Proposals)
+* [Proposals](https://github.com/hyperledger/hyperledger/wiki/Proposals)
 
-[Proposal Template](https://github.com/hyperledger/hyperledger/wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-%28HIP%29)
+* [Proposal Template](https://github.com/hyperledger/hyperledger/wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-%28HIP%29)
 
 [Requirements WG](Requirements-WG)
 
