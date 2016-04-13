@@ -8,7 +8,8 @@
 
 ##Financial Use Cases
 
-###Use Case 1 (we will not put the full text of the use case - perhaps title and link)
+###Use Case 1 
+    (we will not put the full text of the use case - perhaps title and link)
 ###Use Case N
 
 ##IoT Use Cases
