@@ -28,17 +28,18 @@
 ##User Requirements 
 
 > user requirements should be derived from the use cases
+
 ###Featured Requirements
 
-####Identity and Auditability
+- Identity and Auditability
 
-####Private transactions and confidential contracts
+- Private transactions and confidential contracts
 
-####Modular consensus
+- Modular consensus
 
-####Chaincodes/Smart Contracts
+- Chaincodes/Smart Contracts
 
-####Performance and Scalability
+- Performance and Scalability
 
 ###Financial Requirements
 
