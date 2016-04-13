@@ -54,23 +54,24 @@
 
 ###Fabric Requirements
 
-####Consensus
+- Consensus
 
-####Ledger Storage
+- Ledger Storage
 
-####Fabric API
+- Fabric API
 
 ###Chaincode Requirements
+
+##Service Provider Requirements
 
 ###Infra Requirements
 
 > Infra requirements documents compute, storage, networking requirements for cloud infrastructure that runs HLP to provide either private or public ledger service
 
-####AWS
+- AWS
 
-####Azure
+- Azure
 
-####GCE
+- GCE
 
-####OpenStack
-
+- OpenStack
