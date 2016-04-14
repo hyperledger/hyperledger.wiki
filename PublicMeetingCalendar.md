@@ -5,7 +5,12 @@ Please join the meeting from your computer, tablet or smartphone at: https://www
 You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
 
 **Requirements WG**  
-Contact Patrick Holmes, Intel
+Contact Patrick Holmes, Intel  
+Every Monday, from Mon, Apr 18, 2016 to no end date, 8:00 am PT | 1 hr  San Francisco (Pacific Daylight Time, GMT-07:00)  
+When it's time, start the meeting from here: https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB  
+Meeting number: 196 738 789  
+Audio Connection:  +1-415-655-0001 US TOLL  
+Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/support
 
 ## One-off Meetings  
 **Initial Hyperledger Identity WG call**  
