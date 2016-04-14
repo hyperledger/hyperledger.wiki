@@ -15,7 +15,11 @@ Audio Connection:  +1-415-655-0001 US TOLL
 Access code: 195 956 159
 
 **Initial Architecture WG call**  
-Friday 15 April, 2016  
+Ram Jagadeeshan, Cisco
+Friday 15 April, 2016  10 AM PT
+
+**Requirements WG**  
+Contact Patrick Holmes, Intel
 
 ## Meeting Proposals  
 **Tooling F2F**  
