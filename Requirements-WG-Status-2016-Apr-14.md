@@ -1,4 +1,4 @@
-* Requirements team meetings will be held every Monday 0800-0900 PDT. I have asked Todd and Philip to provision an online meeting resource. When we have that it will be announced on TSC mailing list, slack and my own requirements team mailing list. 
+* Requirements team meetings will be held every Monday 0800-0900 PDT. Will be announced today.
 
 * There was no meeting this week (while we were polling for the preferred day/time).
 
