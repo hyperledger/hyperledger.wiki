@@ -6,7 +6,7 @@ You can also dial in using your phone. United States (toll-free): 1 877 309 2070
 
 **Requirements WG**  
 Contact Patrick Holmes, Intel  
-Every Monday, from Mon, Apr 18, 2016 to no end date, 8:00 am PT | 1 hr  San Francisco (Pacific Daylight Time, GMT-07:00)  
+Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from here: https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB  
 Meeting number: 196 738 789  
 Audio Connection:  +1-415-655-0001 US TOLL  
