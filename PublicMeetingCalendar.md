@@ -19,7 +19,7 @@ Audio Connection:  +1-415-655-0001 US TOLL
 **Hyperledger Arch WG Kickoff**    
 Contact Ram Jagadeeshan, Cisco
 Friday, April 15, 2016 10:00 am | Pacific Daylight Time (San Francisco, GMT-07:00) | 1 hr  
-+1-408-525-6800 Call-in toll number (US/Canada), +1-866-432-9903 Call-in toll-free number (US/Canada)  
++1-408-525-6800 Call-in toll number (US/Canada), +1-866-432-9903 Call-in toll-free number (US/Canada)
 [Global call in numbers](https://ciscosales.webex.com/cmp3100/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ciscosales&serviceType=MC&eventID=346930332&tollFree=1)  
 Meeting number: 205 310 961   
 Meeting password: hyperledger , Numeric meeting password: 23034620  
