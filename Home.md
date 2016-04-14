@@ -21,3 +21,5 @@ Projects
 [Code of Conduct](Hyperledger-Project-Code-of-Conduct)
 
 [Calendar of Public Meetings](https://github.com/hyperledger/hyperledger/wiki/PublicMeetingCalendar)
+
+[Community tools](https://github.com/hyperledger/hyperledger/wiki/CommunityTools)
