@@ -14,3 +14,4 @@ Architecture working group members:
 |Stan Liberman            |CME Group               |
 |Greg Haskins             |LSE                     |
 |Murali Krishna           |DTCC                    |
+|Navjot Sidhu             | MasterCard             |
