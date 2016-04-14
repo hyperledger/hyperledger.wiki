@@ -10,4 +10,4 @@ IRC - #hyperledger on freenode.net
 
 Mailing lists: http://lists.hyperledger.org/mailman/listinfo
 
-Meetings - 
+Meetings - https://github.com/hyperledger/hyperledger/wiki/PublicMeetingCalendar
