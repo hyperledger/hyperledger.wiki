@@ -13,18 +13,17 @@ Agenda for the first call is to introduce ourselves, focus on what can be a deli
 Friday, April 15, 2016 11:00 AM – 12:00 PM (PDT) / 2:00 PM - 3:00 PM (EDT)  
 San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from here: https://meetings.webex.com/collabs/meetings/join?uuid=M2IKNPC0SPAD4ZXHWF0BF6G8AR-9VIB  
-Meeting number: 195 956 159
-Audio Connection:  +1-415-655-0001 US TOLL
-Access code: 195 956 159
+Meeting number: 195 956 159  
+Audio Connection:  +1-415-655-0001 US TOLL  
 
 **Hyperledger Arch WG Kickoff**    
 Contact Ram Jagadeeshan, Cisco
 Friday, April 15, 2016 10:00 am | Pacific Daylight Time (San Francisco, GMT-07:00) | 1 hr  
 +1-408-525-6800 Call-in toll number (US/Canada), +1-866-432-9903 Call-in toll-free number (US/Canada)  
-[Global call in numbers](https://ciscosales.webex.com/cmp3100/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ciscosales&serviceType=MC&eventID=346930332&tollFree=1)
+[Global call in numbers](https://ciscosales.webex.com/cmp3100/webcomponents/widget/globalcallin/globalcallin.do?siteurl=ciscosales&serviceType=MC&eventID=346930332&tollFree=1)  
 Meeting number: 205 310 961   
-Meeting password: hyperledger , Numeric meeting password: 23034620 
-[Meeting link](https://ciscosales.webex.com/ciscosales/j.php?MTID=m2201604c6e82c13d92ae3f1370f62810)
+Meeting password: hyperledger , Numeric meeting password: 23034620  
+[Meeting link](https://ciscosales.webex.com/ciscosales/j.php?MTID=m2201604c6e82c13d92ae3f1370f62810)  
 
 ## Meeting Proposals  
 **Tooling F2F**  
