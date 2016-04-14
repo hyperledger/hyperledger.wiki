@@ -1,11 +1,11 @@
 ## Recurring meetings:  
-****Hyperledger Project - Technical Steering Committee (TSC)  
+**Hyperledger Project - Technical Steering Committee (TSC) ** 
 Weekly on Thursday, 10:00am – 11:30am ET  
 Please join the meeting from your computer, tablet or smartphone at: https://www.gotomeeting.com/join/613310429  
 You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
 
 ## Working Group Meetings  
-****Initial Hyperledger Identity WG call  
+**Initial Hyperledger Identity WG call**  
 Agenda for the first call is to introduce ourselves, focus on what can be a deliverable, and make a decision on how to collaborate asynchronously (slack, email list, etc.)  
 Friday, April 15, 2016 11:00 AM – 12:00 PM (PDT) / 2:00 PM - 3:00 PM (EDT)  
 San Francisco (Pacific Daylight Time, GMT-07:00)  
@@ -14,9 +14,11 @@ Meeting number: 195 956 159
 Audio Connection:  +1-415-655-0001 US TOLL
 Access code: 195 956 159
 
+**Initial Architecture WG call**
+
 ## Meeting Proposals  
-****Tooling F2F  
+**Tooling F2F**  
 http://doodle.com/poll/qyhxpzhpfrzp72tu
 
-****Hyperledger Project - Technical F2F 2  
+**Hyperledger Project - Technical F2F 2**  
 http://doodle.com/poll/4z3it3c35q8gqsi5fdedi7fr/admin#table
