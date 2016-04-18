@@ -13,6 +13,14 @@ Audio Connection:  +1-415-655-0001 US TOLL
 Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/support
 
 ## One-off Meetings  
+
+**Tooling Meeting**  
+Lead: Chris Ferris
+Thursday (4/21) 8:30am - 10:00am PT (directly after the TSC call)  
+Please join my meeting from your computer, tablet or smartphone. https://www.gotomeeting.com/join/372302869
+You can also dial in using your phone. United States (toll-free): 1 866 899 4679 United States: +1 (224) 501-3318  
+Access Code: 372-302-869
+
 **Initial Hyperledger Identity WG call**  
 Agenda for the first call is to introduce ourselves, focus on what can be a deliverable, and make a decision on how to collaborate asynchronously (slack, email list, etc.)  
 Friday, April 15, 2016 11:00 AM – 12:00 PM (PDT) / 2:00 PM - 3:00 PM (EDT)  
