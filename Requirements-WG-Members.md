@@ -6,7 +6,7 @@ Requirements WG Members:
 |Tamas Blummer                        |Digital Asset Holdings       |
 |Richard G Brown                      |R3 CEV                       |
 |Ian Carman	                      |                             |
-|Ovidiu Valentin Drugan Ph.d.	      |DNV GL                       |
+|Ovidiu Valentin Drugan 	      |DNV GL                       |
 |Andreas Fletcher                     |Deutsche Börse AG            |
 |Vishal Jadhav	                      |Bloomberg LP                 |
 |Benedikt Herudek                     |                             | 	
