@@ -55,7 +55,7 @@ Some examples of information that might be included here are applicable market s
 
 ## Requirements
 
-[COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech, legal and policy requirements. [CA}]
+[COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech, legal and policy requirements. {CA}]
 
 This section is mandatory, but only top level sections need to be answered.
 
@@ -78,7 +78,7 @@ Explain why these requirements are needed for your user story:
 
  * Blockchain Specifics - Amount/type of block chains needed, or interaction with legacy block chains.
 
- * Federation Size - Number of parties involved in a single blockchain federation.
+ * Federation Size - Number of parties involved in a single blockchain federation. [COMMENT: Is this a requirement about the number/ratio of independent validating/non-validating peers {OVD}]
 
  * Legal Association — legal and structural requirements of federation members, and how the enter (and exit) the federation (for instance entrance bonds or exit costs may be required to avoid sybil attacks).
 
