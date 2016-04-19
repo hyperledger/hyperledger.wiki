@@ -87,36 +87,44 @@ Explain why these requirements are needed for your user story:
  * Connectivity / transaction frequency (bandwidth / latency). [COMMENT: Is this a requirement for validating, non-validating peers and clients? {OVD}]
 
  * Transaction ordering - UTXO / transaction stream. [COMMENT: Is this a requirement about the strict and best effort ordering of transactions? This could end-up with requirements on time synchronization for the validating/non-validating peers. {OVD}]
+ 
+ * Public / Private blockchain access [COMMENT: This is connected to "Privacy requirements -> Blockchain publication (public, only auditors, blinded, private)" {OVD}]
+
+ * On-chain and/or off-chain data 
+
+ * Expected lifetime of the blockchain [COMMENT: related also to audit requirements {OVD}]
+ 
+ * Storage and back-up of the blockchain [COMMENT: related to the Public vs Private blockchain {OVD}]
+
+ * Transaction aggregation (Information retrieval including export of aggregated transactinos) requirements from the blockchain 
 
 * Correctness Requirements: 
 
-  * Requirement for external or trusted third-party?
-
-  * Dispute resolution (internal to federation, say by vote or penalty, or external, say by assocation, mediation, arbitration or law).
+  * Dispute resolution (internal to federation, say by vote or penalty, or external, say by association, mediation, arbitration or law).
 
   * Bad Actor / Sybil Attack Resistance level? Mitigation approaches? Policy embodied in code or by contract law?
 
-  * Audit requirements - (for instance, with HD keys you need the private deterministic chain code in order to successfully audit a public key account).
+  * Audit requirements - (for instance, with HD keys you need the private deterministic chain code in order to successfully audit a public key account). Audit: mechanisms to allow continuous / per-request verification of the content by external or trusted third-party? [COMMENT: Is it the main purpose the third party to perform audit on the correctness? {OVD}]
 
   * Consensus protocol: Proof of Work, Proof of Stake, Open Federation, provable BCP, Stellar Consensus, RAFT/PAXOS.
 
-  * Proof of Publication/Existence Timestamp: (how precise? to multiple blockchains?).
+  * Proof of Publication/Existence Timestamps: (how precise? to multiple blockchains?). [COMMENT:  This could end-up with requirements on time synchronization for the validating/non-validating peers. {OVD}]
 
-  * Finality  - how long does it take for a transaction to become irreversible?  This could have both time and probability of irreversiblity constraints.
+  * Timing requirements for transactions to become irreversible or to be included in the ledger. This could have both time and probability of irreversibility constraints.
 
 * Privacy requirements:
 
-  * Consensus Makers - permissionless, censorship resistent, permissioned, open federation, closed federation.
+  * Consensus Makers - permission-less, censorship resistant, permissioned, open federation, closed federation.
 
   * Delegation - Do participants need to delegate permissions/secrets, and if so, how?
 
-  * Identification - Permissioned to Pseudoanonymous, non-correlatable (selective disclosure?), groups.
+  * Identification - Permissioned to Pseudo-anonymous, non-correctable (selective disclosure?), groups.
 
   * Signatures: simple signatures, single signature multiple authentication, multi-signatures, threshold signatures, smart signatures (signatures with various functional signing properties ranging from basic to extremely complex), accountability (know who voted, or to not know who voted for a threshold).
 
   * Revocation or Short-term authentication?
 
-  * Separate signature vs encryption keys?
+  * Separate signature vs. encryption keys?
 
   * Wallet requirements? Hardware only, etc.
 
