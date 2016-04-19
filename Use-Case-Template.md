@@ -78,7 +78,7 @@ Explain why these requirements are needed for your user story:
 
  * Blockchain Specifics - Amount/type of block chains needed, or interaction with legacy block chains.
 
- * Federation Size - Number of parties involved in a single blockchain federation. [COMMENT: Is this a requirement about the number/ratio of independent validating/non-validating peers {OVD}]
+ * Federation Size - Number of parties involved in a single blockchain federation. [COMMENT: Is this a requirement about the number/ratio of independent validating/non-validating peers? {OVD}]
 
  * Legal Association — legal and structural requirements of federation members, and how the enter (and exit) the federation (for instance entrance bonds or exit costs may be required to avoid sybil attacks).
 
@@ -86,7 +86,7 @@ Explain why these requirements are needed for your user story:
 
  * Connectivity / transaction frequency (bandwidth / latency).
 
- * Transaction ordering - UTXO / transaction stream.
+ * Transaction ordering - UTXO / transaction stream. [COMMENT: Is this a requirement about the strict and best effort ordering of transactions? This could end-up with requirements on time synchronization for the validating/non-validating peers. {OVD}]
 
 * Correctness Requirements: 
 
