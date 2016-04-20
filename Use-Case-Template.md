@@ -1,71 +1,57 @@
 `Instructions will be in code blocks like this.`
 
+# Use Case Title
 
+## Section 1 - Into
 
+### Business Problem / Opportunity
 
-# Use Cases
+`Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a blockchain (or immutable, distributed, append-only, etc.)`
 
+### Current Solution
 
-## User Stories
+`If there are systems in place today which automate the above business problem/opportunity, please explain what exists.`
 
-This section is mandatory.
+### Why a Blockchain?
 
-You may submit multiple user stories in a single submission as long as they are inter-related and can be associated with a single epic and/or function.  If the user stories are explaining goals that fall under different epics/themes then please complete a separate submission for each group of user stories.  
+`Please explain how blockchain technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using blockchain technology.`
 
-A good user story will start with an explanation of why the particular use case is applicable.  Assumptions about the use case and things necessary for it to be interesting and useful should be included in this portion of the story.  Additionally, a good user story will also include relevant alternatives (or the lack thereof) and why the user story in question is preferable to those.  Finally, the user story should include what happens as the result of successful development.  How has the world been improved for at least the people involved in the story?
+### User Stories
 
-## Usage Scenario Examples
+`Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related. 
 
-This section is mandatory.
+It would be useful to explain where the use of the blockchain begins. For example, in a use case for prescription drugs, it would be valuable to ensure:
 
-In order to explain your user stories, provide an example in the form of a scenario to show how the specified user type might interact with the user story and what they might expect.  An example of a usage scenario can be found at http://agilemodeling.com/artifacts/usageScenario.htm of a currently implemented or documented planned solution.  
+    * The manufacturer has sourced the correct ingredients
+    * The manufacturer has combined the ingredients properly
+    * The manufacturer has tested the finished product and recorded the results for later audit
+    * The end-user received exactly what the manufacturer shipped
 
-If you have multiple usage scenarios/examples (the more the merrier) you may want to use a numbered list with a title for each one, like the following:
+However, these could all be different use cases. So, it's important to explain where the blockchain would be used.`
 
-````
-1. Usage Scenario Title 
-  a. 1st Step
-  b. 2nd Step 
-2. Usage Scenario Title
-  a. 1st
-  b. 2nd Step
-  c. [...]
-````
+### Opportunity/Justification
 
-## Problem Definition
-
-*This section is optional.*
-
-Please use it to provide additional details (if available) about your user story (if warranted) for further expansion for clarity.  For instance, if your use case(s) boil down to a core technical problem, a detailed description of the problem at hand would be useful here. How would the use case use the features of a blockchain?
-
-
-## Related User Stories or Problems
-
-This section is mandatory, but may be "NONE".
-
-If there are related user stories that have some overlap in the problem domain or that you perceive may partially share requirements or a solution, reference them here.
-
-## Opportunity/Justification
-
-This section is mandatory.
+`This section is mandatory.
 
 Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
 
-Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.
+Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.`
 
+## Section 2 - States and Transactions
 
-## Requirements
+`In this section, please describe at a high level what data would be stored on a blockchain (state), how that data would be changed (transactions), and who would be submitting those transactions to change it. Once we have this, we can progress to the next section where we focus in more detail on the requirements of the blockchain technology to support this.` 
 
+## Section 3 - Requirements
+
+`
 [COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech, legal and policy requirements. {CA}]
-
-This section is mandatory, but only top level sections need to be answered.
 
 It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples.  This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality.  Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert.
  
 Use this section to define the functions that must be available or any specific technical requirements that exist in order to successfully support your use case. If there are requirements that are external to this group, note them as such.
 Please always add a comprehensible description to ensure that people understand your need.  If technical requirements go beyond the scope of a user story (i.e. cryptographic signatures with very unique requirements), feel free to add references or supplemental technical material.
 
-Explain why these requirements are needed for your user story:
+Explain why these requirements are needed for your user story`
 
 ````
 * General Requirements
