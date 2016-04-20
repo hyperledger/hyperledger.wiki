@@ -18,7 +18,7 @@
 
 ### User Stories
 
-`Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related. 
+`Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related`
 
 It would be useful to explain where the use of the blockchain begins. For example, in a use case for prescription drugs, it would be valuable to ensure:
 
