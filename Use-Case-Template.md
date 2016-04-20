@@ -2,7 +2,7 @@
 
 # Use Case Title
 
-## Section 1 - Into
+## Section 1 - Intro
 
 ### Business Problem / Opportunity
 
