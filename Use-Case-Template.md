@@ -27,7 +27,7 @@
     * The manufacturer has tested the finished product and recorded the results for later audit
     * The end-user received exactly what the manufacturer shipped
 
-`However, these could all be different use cases. So, it's important to explain where the blockchain would be used.`
+`However, these could all be different use cases. So, it's important to explain where the use of a blockchain would exist for this use case.`
 
 ### Opportunity/Justification
 
