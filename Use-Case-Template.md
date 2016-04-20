@@ -1,4 +1,4 @@
-`Instructions will be in code blocks like this.`
+> Instructions will be in blockquotes like this.
 
 # Use Case Title
 
@@ -6,7 +6,7 @@
 
 ### Business Problem / Opportunity
 
-`Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a blockchain (or immutable, distributed, append-only, etc.)`
+> Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a blockchain (or immutable, distributed, append-only, etc.)`
 
 ### Current Solution
 
