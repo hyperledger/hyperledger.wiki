@@ -6,49 +6,53 @@
 
 ### Business Problem / Opportunity
 
-> Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a blockchain (or immutable, distributed, append-only, etc.)`
+> Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a blockchain (or immutable, distributed, append-only, etc.)
 
 ### Current Solution
 
-`If there are systems in place today which automate the above business problem/opportunity, please explain what exists.`
+> If there are systems in place today which automate the above business problem/opportunity, please explain what exists.
 
 ### Why a Blockchain?
 
-`Please explain how blockchain technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using blockchain technology.`
+> Please explain how blockchain technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using blockchain technology.
 
 ### User Stories
 
-`Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related.`
+> Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related.
 
-`It would be useful to explain where the use of the blockchain begins. For example, in a use case for prescription drugs, it would be valuable to ensure:`
+> It would be useful to explain where the use of the blockchain begins. For example, in a use case for prescription drugs, it would be valuable to ensure:
 
-    * The manufacturer has sourced the correct ingredients
-    * The manufacturer has combined the ingredients properly
-    * The manufacturer has tested the finished product and recorded the results for later audit
-    * The end-user received exactly what the manufacturer shipped
+* The manufacturer has sourced the correct ingredients
+* The manufacturer has combined the ingredients properly
+* The manufacturer has tested the finished product and recorded the results for later audit
+* The end-user received exactly what the manufacturer shipped
 
-`However, these could all be different use cases. So, it's important to explain where the use of a blockchain would exist for this use case.`
+> However, these could all be different use cases. So, it's important to explain where the use of a blockchain would exist for this use case.
 
 ### Opportunity/Justification
 
-`Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
+> Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
 
-Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.`
+> Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.
+
+***
 
 ## Section 2 - States and Transactions
 
-`In this section, please describe at a high level what data would be stored on a blockchain (state), how that data would be changed (transactions), and who would be submitting those transactions to change it. Once we have this, we can progress to the next section where we focus in more detail on the requirements of the blockchain technology to support this.` 
+> In this section, please describe at a high level what data would be stored on a blockchain (state), how that data would be changed (transactions), and who would be submitting those transactions to change it. Once we have this, we can progress to the next section where we focus in more detail on the requirements of the blockchain technology to support this. 
+
+***
 
 ## Section 3 - Requirements
-`
-[COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech, legal and policy requirements. {CA}]
 
-It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples.  This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality.  Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert.
+> [COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech, legal and policy requirements. {CA}]
+
+> It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples.  This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality.  Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert.
  
-Use this section to define the functions that must be available or any specific technical requirements that exist in order to successfully support your use case. If there are requirements that are external to this group, note them as such.
+> Use this section to define the functions that must be available or any specific technical requirements that exist in order to successfully support your use case. If there are requirements that are external to this group, note them as such.
 Please always add a comprehensible description to ensure that people understand your need.  If technical requirements go beyond the scope of a user story (i.e. cryptographic signatures with very unique requirements), feel free to add references or supplemental technical material.
 
-Explain why these requirements are needed for your user story`
+> Explain why these requirements are needed for your user story
 
 ````
 * General Requirements
@@ -135,44 +139,23 @@ Explain why these requirements are needed for your user story`
 * Others Use Cases with Similar Requirements
 
 
-## External References
+### External References
 
-This section is mandatory, but may be NONE.
+> Please use this section to add references for standards or well-defined mechanisms.   In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. 
 
-Please use this section to add references for standards or well-defined mechanisms.   In particular, if any of your requirements specifically call for the implementation of a standard or protocol or other well-defined mechanism, use this section to list them. 
+> Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs).  Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary.
 
-Additionally, if your use case needs non-standard consensus mechanisms or cryptographic tools, please include technical material here, or references to technical material (i.e. a link to an eprint paper with security proofs).  Remember, the burden of proof for security or consensus of non-standard mechanisms will be placed upon the proposer rather than the evaluator of the proposal, so be verbose here if necessary.
+### Glossary/Appendices
 
-## Rejected User Stories / Usage Scenarios
-
-This is optional.
-
-Please fill out this section after a User Story has been submitted as a
-cross project spec to highlight any user stories deemed out of scope of the
-relevant cross project spec.
-
-## Glossary/Appendices
-
-This section is optional.
-
-It is highly suggested that you define any terms,
+> It is highly suggested that you define any terms,
 abbreviations that are not   commonly used in order to ensure
 that your user story is understood properly.
 
-Provide a list of acronyms, their expansions, and what they actually mean in
+> Provide a list of acronyms, their expansions, and what they actually mean in
 general language here. Define any terms that are specific to your problem
 domain. If there are devices, appliances, or software stacks that you expect to
 interact with Hyperledger, list them here.
 
-Remember: The better
-you communicate your user story, the more likely it is to be considered by the
-project teams and the product working group.
 
-Examples:
-````
-**reST** reStructuredText is a simple markup language
-**TLA** Three-Letter Abbreviation is an abbreviation consisting of three letters
-**xyz** Another example abbreviation
-````
-
+***
 Acknowledgement: This is very loosely based on the OpenStack [use case template](https://github.com/openstack/openstack-user-stories/blob/master/user-story-template.rst)
