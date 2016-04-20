@@ -18,22 +18,20 @@
 
 ### User Stories
 
-`Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related.
+`Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related.`
 
-It would be useful to explain where the use of the blockchain begins. For example, in a use case for prescription drugs, it would be valuable to ensure:`
+`It would be useful to explain where the use of the blockchain begins. For example, in a use case for prescription drugs, it would be valuable to ensure:`
 
     * The manufacturer has sourced the correct ingredients
     * The manufacturer has combined the ingredients properly
     * The manufacturer has tested the finished product and recorded the results for later audit
     * The end-user received exactly what the manufacturer shipped
 
-However, these could all be different use cases. So, it's important to explain where the blockchain would be used.`
+`However, these could all be different use cases. So, it's important to explain where the blockchain would be used.`
 
 ### Opportunity/Justification
 
-`This section is mandatory.
-
-Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
+`Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
 
 Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.`
 
@@ -42,7 +40,6 @@ Some examples of information that might be included here are applicable market s
 `In this section, please describe at a high level what data would be stored on a blockchain (state), how that data would be changed (transactions), and who would be submitting those transactions to change it. Once we have this, we can progress to the next section where we focus in more detail on the requirements of the blockchain technology to support this.` 
 
 ## Section 3 - Requirements
-
 `
 [COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech, legal and policy requirements. {CA}]
 
