@@ -5,6 +5,7 @@ Chair: Christopher Ferris [@christo4ferris](https://github.com/christo4ferris)
 Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc)
 
 Minutes
+* April 21, 2016 minutes (coming shortly)/[recording](https://drive.google.com/open?id=0B42vMkapQi1Mb3VPM3JTb3kzRVE)
 * April 14, 2016 [minutes](https://drive.google.com/open?id=1x0PUrD-kRa9x5C4uaaPrCUgmh-ALT_dadjw12NA1gjM) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MYkt2Ml9DemY4V2M)
 * April 7, 2016 [minutes](https://docs.google.com/document/d/17Rn5QOybbDJuOM2LLHA_pkY2xV9BGUutp5QqV1nYclo/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1McEFRR3VUdVljWkk)
 * March 31, 2016 [minutes](https://drive.google.com/open?id=1g9ieTGL_mGDO2kWyQVaiDBXA6jCCp-Z2BHep7PgCF4w) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MV3RpTDU5YjZtQkk)
