@@ -6,7 +6,7 @@
 
 ### Business Problem / Opportunity
 
-> Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a blockchain (or immutable, distributed, append-only, etc.)
+> Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a distributed ledger.
 
 ### Current Solution
 
@@ -14,32 +14,30 @@
 
 ### Why a Blockchain?
 
-> Please explain how blockchain technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using blockchain technology.
+> Please explain how distributed ledger technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using digital ledger technology.
 
 ### User Stories
 
-> Please explain this use case using actors and interactions and assuming the ideal blockchain technology exists. You can tell one or more user stories if they are inter-related.
+> Please explain this use case using actors and interactions and assuming the ideal distributed ledger technology exists. You can tell one or more user stories if they are inter-related.
 
-> It would be useful to explain where the use of the blockchain begins. For example, in a use case for prescription drugs, it would be valuable to ensure:
+> It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure:
 
 * The manufacturer has sourced the correct ingredients
 * The manufacturer has combined the ingredients properly
 * The manufacturer has tested the finished product and recorded the results for later audit
-* The end-user received exactly what the manufacturer shipped
+* The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped
 
-> However, these could all be different use cases. So, it's important to explain where the use of a blockchain would exist for this use case.
+> However, these could all be different use cases addressed with different solutions. So, it's important to explain where the problem starts and where distributed ledger technology would help.
 
 ### Opportunity/Justification
 
-> Use this section to give opportunity details that support why pursuing these user stories would help address key barriers to adoption or operation.
-
-> Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.
+> Use this section to give details that support the value of pursuing these user stories using distributed ledger technology. Some examples of information that might be included here are applicable market segments, workloads, user bases, etc. and any associated data.
 
 ***
 
 ## Section 2 - States and Transactions
 
-> In this section, please describe at a high level what data would be stored on a blockchain (state), how that data would be changed (transactions), and who would be submitting those transactions to change it. Once we have this, we can progress to the next section where we focus in more detail on the requirements of the blockchain technology to support this. 
+> In this section, please describe at a high level what data would be stored on a blockchain (state), how that data would be changed (transactions), and who would be submitting those transactions. Once we have this, we can progress to the next section where we focus in more detail on the requirements of the blockchain technology to support this. 
 
 ***
 
