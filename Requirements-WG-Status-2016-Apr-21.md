@@ -2,8 +2,8 @@
 
 * Good discussion about the need to establish where the problem starts (e.g. is the goal:
 
-** To ensure the drug came from the company whose name is on the label
-** Or, to ensure that company actually is delivering the product advertised on the label
+ * To ensure the drug came from the company whose name is on the label
+ * Or, to ensure that company actually is delivering the product advertised on the label
 
 * Recognized several improvements that could be made to the use case template. The [changes have been made.](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template) 
 
