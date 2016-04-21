@@ -18,5 +18,3 @@
 
 * [Use Cases Index](Use-Cases)
 
-* [Requirements document skeleton](https://github.com/hyperledger/hyperledger/wiki/Requirement-Document)
-
