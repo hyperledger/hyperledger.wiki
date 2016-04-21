@@ -1,3 +1,5 @@
+SaRose Dass - Owner 
+
 Use Case Global KYC Database:
 * KYC - Know Your Customer
 * Many Financial Institutions have to comply with KYC regulations and many institutions does KYC in a silo. This silo model adds no value to consumers who goes through this process with more than one financial institution
