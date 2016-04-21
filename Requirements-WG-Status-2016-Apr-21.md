@@ -1,11 +1,6 @@
 * Held first regular meeting on Monday the 18th. Primrose Mbanefo walked through the [Counterfeit Drugs use case](Use-Case-Counterfeit-drug-prevention-and-detection). 
 
-* Good discussion about the need to establish where the problem starts (e.g. is the goal:
-
- * To ensure the drug the end-user receives came from the company whose name is on the label
- * Or, to ensure that company is shipping exactly what is advertised on the label
-
-* Recognized several improvements that could be made to the use case template. The [changes have been made](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template).
+* Recognized several improvements that could be made to the use case template. The [changes have been made](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template) in sections 1 and 2. Section 3, Requirements needs much more work.
 
 * [Next meeting on 25-Apr](https://github.com/hyperledger/hyperledger/wiki/Requirements-WG) will walk through the requirements section of the use case template.
 
