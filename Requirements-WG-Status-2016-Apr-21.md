@@ -2,12 +2,12 @@
 
 * Good discussion about the need to establish where the problem starts (e.g. is the goal:
 
- * To ensure the drug came from the company whose name is on the label
- * Or, to ensure that company actually is shipping what is advertised on the label
+ * To ensure the drug the end-user receives came from the company whose name is on the label
+ * Or, to ensure that company is shipping exactly what is advertised on the label
 
 * Recognized several improvements that could be made to the use case template. The [changes have been made](https://github.com/hyperledger/hyperledger/wiki/Use-Case-Template).
 
-* Next meeting will walk through the requirements section of the use case template
+* [Next meeting on 25-Apr](https://github.com/hyperledger/hyperledger/wiki/Requirements-WG) will walk through the requirements section of the use case template.
 
 * If you know of people with skills in writing use cases and requirements, please send them to us.
 
