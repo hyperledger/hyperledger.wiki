@@ -20,7 +20,7 @@ A Proposal must:
 ## Incubation
 Approved project proposals enter into _Incubation_. For new components/modules, a repository will be created under the [hyperledger Github org](https://github.com/hyperledger). New features/capabilities should be handled through pull requests labeled with tags that identify the project and tag it as "incubator" (and will ideally be capable of being enabled/disabled with feature-flags).
 
-Projects in Incubation may overlap with one another. Entering Incubation is meant to be fairly easy to allow for community exploration of different ideas.
+Projects in _Incubation_ may overlap with one another. Entering _Incubation_ is meant to be fairly easy to allow for community exploration of different ideas.
 
 Once a project reaches a mature state, the project’s maintainers can then vote to request a graduation review by the TSC to be declared _Mature_.
 
@@ -38,7 +38,7 @@ Projects that have successfully exited the _Incubation_ phase are in the _Mature
 Anyone may propose that a project be deprecated, by submitting a rationale and identifying a substitute project/component (if any). The maintainers of  the project shall vote on such a request and if it passes, make that recommendation to the TSC. Members of the community that disagree with the request shall make their case before the TSC. The TSC shall consider all points of view and render a final decision to deprecate or not.
 
 ## Deprecated
-A Deprecated project will be maintained for a six month period by its community, after which it will be removed from any subsequent formal releases. Notice will be given to the public of the project’s deprecation. After the six-month deprecation period, the project will be labeled End of Life. 
+A _Deprecated_ project will be maintained for a six month period by its community, after which it will be removed from any subsequent formal releases. Notice will be given to the public of the project’s deprecation. After the six-month deprecation period, the project will be labeled _End of Life_. 
 
 ## End of Life
 A project that is no longer actively developed or maintained.
