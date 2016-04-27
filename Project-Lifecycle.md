@@ -10,6 +10,7 @@ Projects are in one of five possible states:
 * _Mature_
 * _Deprecated_
 * _End of Life_
+
 Projects may not necessarily move through those states in a linear way and may go through several iterations. 
 
 ## Proposal
