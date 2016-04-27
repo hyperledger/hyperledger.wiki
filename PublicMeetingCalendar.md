@@ -16,7 +16,7 @@ Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/suppo
 Contact Ram Jagadeeshan, Cisco
 27 April 2016, 9 AM PT, 
 Meetings every other week (11 May, 25 May, 8 June, 22 June)  
-Join WebEx meeting  
+Join WebEx meeting https://meetings.webex.com/collabs/#/meetings/joinbynumber
 Meeting number: 208 983 747  
 Meeting password: EJP23Ui2 
 Join by phone 
