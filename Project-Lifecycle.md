@@ -8,7 +8,7 @@ Projects are in one of five possible states: _Proposal_, _Incubation_, _Mature_,
 Projects may not necessarily move through those states in a linear way and may go through several iterations. 
 
 ## Proposal
-Project proposals shall be submitted to the TSC for review, using a [template](../wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-%28HIP%29). Proposals that are approved shall enter into an _Incubation_ state, unless they are of a refactoring nature, in which case they will be turned over to the relevant project maintainer(s) to handle as they see fit. 
+Project Proposals shall be submitted to the TSC for review, using a [Proposal Template](../wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-%28HIP%29). Proposals that are approved shall enter into an _Incubation_ state, unless they are of a refactoring nature, in which case they will be turned over to the relevant project maintainer(s) to handle as they deem fit. 
 
 A Proposal must:
 * have a clear description
