@@ -4,7 +4,12 @@ Many other open source initiatives leverage an incubation process for new work i
 
 Therefore the Hyperledger Project has adopted a similar lifecycle process as follows:
 
-Projects are in one of five possible states: _Proposal_, _Incubation_, _Mature_, _Deprecated_, and _End of Life_.
+Projects are in one of five possible states:
+* _Proposal_
+* _Incubation_
+* _Mature_
+* _Deprecated_
+* _End of Life_
 Projects may not necessarily move through those states in a linear way and may go through several iterations. 
 
 ## Proposal
