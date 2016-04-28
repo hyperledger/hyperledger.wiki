@@ -32,6 +32,12 @@ Contact: Christopher Allen, Blockstream
 Next meeting will be held during Hyperledger F2F at DTCC, Thursday 5 April 2016 from 10:30 to 12:30
 Next call 18 May 2016, 9am PT (noon ET)
 Regular meetings every other week (18 May, 1 Jun, 15 June, 29 June)
+* Every 2 weeks on Wednesday, from Wed, May 18, 2016 to no end date, 9:00 am PT | 1 hr
+* When it's time, start the meeting from here:
+* https://meetings.webex.com/collabs/meetings/join?uuid=M13E85PQ13KWSMVJJLZ1FZ3XNX-9VIB
+* Meeting number: 190 609 401
+* Audio Connection: +1-415-655-0001 US TOLL
+* Access code: 190 609 401
 
 ## One-off Meetings  
 None  
