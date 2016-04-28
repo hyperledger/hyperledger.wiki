@@ -13,8 +13,9 @@ Audio Connection:  +1-415-655-0001 US TOLL
 Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/support
 
 **Hyperledger Arch WG Biweekly meeting**    
-Contact Ram Jagadeeshan, Cisco
-27 April 2016, 9 AM PT, 
+Contact: Ram Jagadeeshan, Cisco
+Next meeting will be held during Hyperledger F2F at DTCC, Friday 6 April 2016 from 10:30 to 12:30
+Next call 11 May 2016, 9 AM PT (noon ET)
 Meetings every other week (11 May, 25 May, 8 June, 22 June)  
 Join WebEx meeting https://meetings.webex.com/collabs/#/meetings/joinbynumber  
 Meeting number: 208 983 747  
@@ -26,6 +27,11 @@ Access code: 208 983 747
 Numeric meeting password: 86620926 
 Global call-in numbers | Toll-free calling restrictions
 
+**Hyperledger Identity WG Biweekly meeting**    
+Contact: Christopher Allen, Blockstream
+Next meeting will be held during Hyperledger F2F at DTCC, Thursday 5 April 2016 from 10:30 to 12:30
+Next call 18 May 2016, 9am PT (noon ET)
+Regular meetings every other week (18 May, 1 Jun, 15 June, 29 June)
 
 ## One-off Meetings  
 None  
