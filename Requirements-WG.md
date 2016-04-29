@@ -1,6 +1,6 @@
 * Meetings:
 
-** NOTE THERE IS NO MEETING ON MAY 2 (because many people are at Consensus 2016 **
+**NOTE THERE IS NO MEETING ON MAY 2 (because many people are at Consensus 2016**
 
     > Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
     > When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?                   uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
