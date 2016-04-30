@@ -6,15 +6,15 @@
 
 ### Business Problem / Opportunity
 
-> The Federal Drug Administration (FDA) requires all publically funded labs conducting clinical trials to make the data on human subjects available online to the public. Presently, very few research groups follow through, especially in the case of negative data. Additionally, the groups that do upload their data fail to maintain it over the long-term. The end result is that the data often goes missing in action. 
+> The Federal Drug Administration (FDA) requires all publically funded labs conducting clinical trials to submit the data on human subjects to public repositories. Presently, very few research groups follow through, especially in the case of negative data. Additionally, the groups that do upload their data fail to maintain it over the long-term. The end result is that the data often goes missing in action. 
 
 ### Current Solution
 
-> There are some public repositories provided by the NIH where data from clinical trials can be deposited such as [ClinicalTrials.gov](https://clinicaltrials.gov/) and researh data sharing services like [figshare](https://figshare.com/).
+> There are some public repositories provided by the NIH where data from clinical trials can be deposited such as [ClinicalTrials.gov](https://clinicaltrials.gov/) and research data sharing services like [figshare](https://figshare.com/).
 
 ### Why a Blockchain?
 
-> A blockchain can provide accnountability and transparency into the reporting process of clinical trials. The data itself can be deposited anywhere, but the blockchain can store the links to those clinical trials. All the trials associated with a published study can be curated within a "block" and published on the blockchain. 
+> A blockchain can provide accountability and transparency into the reporting process of clinical trials. The data itself can be deposited anywhere, but the blockchain can store the links to those clinical trials. All the trials associated with a published study can be curated within a "block" and published on the blockchain. 
 
 > This service can be made available as a subscription for research labs where the partner institutions have dedicated project pages that list all the trials that were conducted or currently going on. This can significantly help gain transparency into what trials are happening and offer an opportunity to the research groups to upload negative data links into the blockchain. The links also have an advantage of being timestamped. Being on a blockchain, the curated links and blocks can also be entered into a "rewards" program that promotes a healthy environment to publish as much of the trials data as possible.
 
