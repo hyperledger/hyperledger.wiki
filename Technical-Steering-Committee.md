@@ -15,7 +15,7 @@ Weekly on Thursday, 10:00am – 11:30am ET
 Please join the meeting from your computer, tablet or smartphone at: https://www.gotomeeting.com/join/613310429  
 You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
 
-**Minutes**
+**Minutes**  
 * April 28, 2016 [minutes](https://docs.google.com/document/d/1Ue9pZsT1j7lJMC6Z7rfXdV82LVusMfAjlYdiI-MVJuU/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MREpMMlUwR2V1UDQ) / [Ethereum Deck](https://drive.google.com/open?id=0B42vMkapQi1MeHh5OVg3bnpQTDg)
 * April 21, 2016 [minutes](https://drive.google.com/open?id=1H1ntBfvdkftJ2i19oxItiWYJQj0dslpd29D2l-Fi-Z0) / [recording](https://drive.google.com/open?id=0B42vMkapQi1Mb3VPM3JTb3kzRVE)
 * April 14, 2016 [minutes](https://drive.google.com/open?id=1x0PUrD-kRa9x5C4uaaPrCUgmh-ALT_dadjw12NA1gjM) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MYkt2Ml9DemY4V2M)
