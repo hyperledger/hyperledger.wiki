@@ -9,6 +9,12 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 * [DRAFT Agenda](https://docs.google.com/document/d/1aBhacZvX64dJ6pms4ussxSMer9CPFAg-GHbU8XHDzSI/edit)  
 * [Register here](https://www.regonline.com/Register/Checkin.aspx?EventID=1840768)  
 
+**Weekly TSC Call**
+Weekly on Thursday, 10:00am – 11:30am ET  
+---> 5 May 2016 Meeting canceled due to F2F <---  
+Please join the meeting from your computer, tablet or smartphone at: https://www.gotomeeting.com/join/613310429  
+You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
+
 **Minutes**
 * April 28, 2016 [minutes](https://docs.google.com/document/d/1Ue9pZsT1j7lJMC6Z7rfXdV82LVusMfAjlYdiI-MVJuU/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MREpMMlUwR2V1UDQ) / [Ethereum Deck](https://drive.google.com/open?id=0B42vMkapQi1MeHh5OVg3bnpQTDg)
 * April 21, 2016 [minutes](https://drive.google.com/open?id=1H1ntBfvdkftJ2i19oxItiWYJQj0dslpd29D2l-Fi-Z0) / [recording](https://drive.google.com/open?id=0B42vMkapQi1Mb3VPM3JTb3kzRVE)
