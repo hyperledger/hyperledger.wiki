@@ -5,9 +5,9 @@ Chair: Christopher Ferris [@christo4ferris](https://github.com/christo4ferris)
 Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc)
 
 **Face to Face 2** - Thursday, May 05, 2016 - Friday, May 06, 2016  
-DTCC, 570 Washington Blvd, Jersey City, New Jersey 07310  
-[DRAFT Agenda](https://docs.google.com/document/d/1aBhacZvX64dJ6pms4ussxSMer9CPFAg-GHbU8XHDzSI/edit)  
-[Register here](https://www.regonline.com/Register/Checkin.aspx?EventID=1840768)  
+* Hosted at DTCC, [570 Washington Blvd, Jersey City, New Jersey 07310](https://www.google.com/maps/place/570+Washington+Blvd,+Jersey+City,+NJ+07310/@40.7289032,-74.0363846,17z/data=!3m1!4b1!4m2!3m1!1s0x89c257569559f4b1:0xa2b8d2647a0f1e94)  
+* [DRAFT Agenda](https://docs.google.com/document/d/1aBhacZvX64dJ6pms4ussxSMer9CPFAg-GHbU8XHDzSI/edit)  
+* [Register here](https://www.regonline.com/Register/Checkin.aspx?EventID=1840768)  
 
 Minutes
 * April 28, 2016 [minutes](https://docs.google.com/document/d/1Ue9pZsT1j7lJMC6Z7rfXdV82LVusMfAjlYdiI-MVJuU/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MREpMMlUwR2V1UDQ) / [Ethereum Deck](https://drive.google.com/open?id=0B42vMkapQi1MeHh5OVg3bnpQTDg)
