@@ -6,8 +6,8 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 
 **Face to Face 2** - Thursday, May 05, 2016 - Friday, May 06, 2016  
 DTCC, 570 Washington Blvd, Jersey City, New Jersey 07310  
-DRAFT Agenda [https://docs.google.com/document/d/1aBhacZvX64dJ6pms4ussxSMer9CPFAg-GHbU8XHDzSI/edit]  
-Register here [https://www.regonline.com/Register/Checkin.aspx?EventID=1840768]  
+[DRAFT Agenda](https://docs.google.com/document/d/1aBhacZvX64dJ6pms4ussxSMer9CPFAg-GHbU8XHDzSI/edit)  
+[Register here](https://www.regonline.com/Register/Checkin.aspx?EventID=1840768)  
 
 Minutes
 * April 28, 2016 [minutes](https://docs.google.com/document/d/1Ue9pZsT1j7lJMC6Z7rfXdV82LVusMfAjlYdiI-MVJuU/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MREpMMlUwR2V1UDQ) / [Ethereum Deck](https://drive.google.com/open?id=0B42vMkapQi1MeHh5OVg3bnpQTDg)
