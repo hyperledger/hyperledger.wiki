@@ -9,7 +9,7 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 * [DRAFT Agenda](https://docs.google.com/document/d/1aBhacZvX64dJ6pms4ussxSMer9CPFAg-GHbU8XHDzSI/edit)  
 * [Register here](https://www.regonline.com/Register/Checkin.aspx?EventID=1840768)  
 
-**Weekly TSC Call**
+**Weekly TSC Call**  
 Weekly on Thursday, 10:00am – 11:30am ET  
 ---> 5 May 2016 Meeting canceled due to F2F <---  
 Please join the meeting from your computer, tablet or smartphone at: https://www.gotomeeting.com/join/613310429  
