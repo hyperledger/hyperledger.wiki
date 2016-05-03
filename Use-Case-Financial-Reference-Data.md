@@ -1,1 +1,1 @@
-Open Reference Data Ledger for Client, Product and Pricing Data
+Open Reference Data Ledger for Global Client, Product and Pricing Data
