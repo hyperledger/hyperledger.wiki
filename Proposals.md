@@ -1,5 +1,8 @@
 Please post project proposals as Google docs that are visible and commentable by all with link and link here with date.
 
+2016-05-03 - Hyperledger Improvement Project : _**busywork**_ Exerciser for the Hyperledger Fabric v0.1 [Proposal]
+(https://docs.google.com/document/d/11x81AwDHvlp7-CJTFlTgLPZI8GVsVov_jfwxoighW-s/edit?usp=sharing)
+
 2016-03-29 - Incubating Project [Proposal](https://docs.google.com/document/d/1XECRVN9hXGrjAjysrnuNSdggzAKYm6XESR6KmABwhkE/pub) - approved [2016-03-31](https://docs.google.com/document/d/1g9ieTGL_mGDO2kWyQVaiDBXA6jCCp-Z2BHep7PgCF4w/edit)
 
 2016-03-08 - [Project Lifecycle Proposal draft 0.1] (https://docs.google.com/document/d/1asqGu-6xlldY4uwmnkgJs3uhqUDa_wCdv9-cGUEEIOY/edit?usp=sharing)
