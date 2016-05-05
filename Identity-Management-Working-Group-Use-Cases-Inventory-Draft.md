@@ -1,3 +1,5 @@
+This is a draft list of use cases that came up during the Identity Management Working Group at DTCC on May 5, 2016.
+
 			§ Cross border data transfer
 			§ Identity theft
 			§ Panama papers
