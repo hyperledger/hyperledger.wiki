@@ -1,14 +1,20 @@
 The following are the raw notes from the Identity Management Working Group meeting at DTCC on May 5, 2016 on potential sub-streams within the working group.
 
-1 Commons
+1 Commons & Principles
+* Self-Sovereign Identity
+  * Slides: http://www.slideshare.net/ChristopherA/identity-of-the-blockchain-perils-and-promise
+  * 10 Principles and some history: http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html
 * Ostrom's work - Where tragedy of the commons didn't happen
-* Principles
+  * A Revised “Ostrom’s Design Principles for Collective Governance of the Commons”: http://www.lifewithalacrity.com/2015/11/a-revised-ostroms-design-principles-for-collective-governance-of-the-commons-.html
 * Taxonomy
+  * What are the different terms of art in the existing communities of practice, and which more accurately represent our vision?
+    * Subject / issuer
+    * Entitlements
+    * Credential / Assertion, 
 * Boaty mcboatface
-* Subject / issuer
 * Non-repudiation of transaction / event
-* Entitlements
-* Process
+* Oneboarding / Bootstraping Process
+* Life cycle of identity
 * HLTP - What's most useful leanest
 
 2 Federation - permission-less, permissioned or mix
