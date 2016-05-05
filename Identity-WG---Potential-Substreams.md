@@ -4,6 +4,8 @@ The following are the raw notes from the Identity Management Working Group meeti
 * Self-Sovereign Identity
   * Slides: http://www.slideshare.net/ChristopherA/identity-of-the-blockchain-perils-and-promise
   * 10 Principles and some history: http://www.lifewithalacrity.com/2016/04/the-path-to-self-soverereign-identity.html
+  * ID 2020 Summit on Digital Identity at United Nations May 20th http://id2020summit.org
+  * #RebootingWebOfTrust Design Workshop after UN Summit May 21st & 22nd http://www.WebOfTrust.info 
 * Ostrom's work - Where tragedy of the commons didn't happen
   * A Revised “Ostrom’s Design Principles for Collective Governance of the Commons”: http://www.lifewithalacrity.com/2015/11/a-revised-ostroms-design-principles-for-collective-governance-of-the-commons-.html
 * Taxonomy
