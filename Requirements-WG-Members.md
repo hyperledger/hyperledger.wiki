@@ -19,5 +19,6 @@ Requirements WG Members:
 |Emmanuel Viale	                      |Accenture Technology Labs    |
 |Howard Huang	                      |                             |
 |Ari Mutanen	                      |Altoros                      |
+|Mark Parzygnat                       |IBM                          |
 
 * _Leader_
