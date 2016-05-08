@@ -1,4 +1,4 @@
-> Instructions will be in blockquotes like this.
+> Instructions are in blockquotes like this.
 
 # Use Case Title
 
@@ -12,9 +12,9 @@
 
 > If there are systems in place today which automate the above business problem/opportunity, please explain what exists.
 
-### Why a Blockchain?
+### Why Distributed Ledger technology?
 
-> Please explain how distributed ledger technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using digital ledger technology.
+> Please explain how distributed ledger technology would improve the current solutions (if they exist) or enable new solutions which were previously unavailable. The goal here is to ensure we do not have a solution looking for problems, but problems where solutions would become possible or significantly improved by using distributed ledger technology.
 
 ### User Stories
 
@@ -23,7 +23,7 @@
 > It would be useful to explain where the use of the distributed ledger begins. For example, in a use case for prescription drugs, it would be valuable to ensure:
 
 * The manufacturer has sourced the correct ingredients
-* The manufacturer has combined the ingredients properly
+* The manufacturer has combined the ingredients correctly
 * The manufacturer has tested the finished product and recorded the results for later audit
 * The finished goods are tracked to ensure the end user received exactly what the manufacturer shipped
 
