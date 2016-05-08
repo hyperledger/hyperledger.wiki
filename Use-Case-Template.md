@@ -4,7 +4,7 @@
 
 ## Section 1 - Intro
 
-### Business Problem / Opportunity
+### Overview of the Business Problem or Opportunity
 
 > Please explain the business problem or opportunity in business terms without technical jargon, and without mention of a distributed ledger.
 
