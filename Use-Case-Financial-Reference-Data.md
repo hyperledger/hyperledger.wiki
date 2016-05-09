@@ -10,4 +10,4 @@ Yet there is no decentralized, largely consensus driven and open data set to lin
 * PROINS - Instruments Reference Data
 * PRIMAR - Pricing and Market Data
 
-Detailed use case with the recommended format - Work in progress.
+Detailed use case in the recommended template/format - Work in progress.
