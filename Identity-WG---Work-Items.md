@@ -8,6 +8,7 @@ Draft proposed list of work items per the May 5, 2016 meeting at DTCC.
 * What happens when someone loses the private keys - how recover from this
 * Teasing out what we mean by permissioned network
 * Multi-country rule structures (e.g., ICANN, rules maintained by consensus, who is/are the sovereign(s))
+ - https://github.com/18dew/melange
 * Use security in a smart contract and proper roles enforced
 * Integration of identity management with existing systems in outside world
 * Management of identity to be completely decentralized or a mix
