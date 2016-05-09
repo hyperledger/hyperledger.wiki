@@ -9,3 +9,5 @@ Yet there is no decentralized, largely consensus driven and open data set to lin
 * CLIPAR - AML-CFT, KYC, Client Onboarding (CIP, CDD/EDD, Risk Assessment and Rating)
 * PROINS - Instruments Reference Data
 * PRIMAR - Pricing and Market Data
+
+Detailed use case with the recommended format - Work in progress.
