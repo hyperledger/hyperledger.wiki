@@ -14,20 +14,17 @@ Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/suppo
 
 **Hyperledger Arch WG Biweekly meeting**    
 
-* Contact: Ram Jagadeeshan, Cisco
-
-* Next call 11 May 2016, 9 AM PT (noon ET)
-
-* Meetings every other week (11 May, 25 May, 8 June, 22 June) alternating with Identity WG
-
-  Join WebEx meeting https://meetings.webex.com/collabs/#/meetings/joinbynumber  
-  Meeting number: 208 983 747  
-  Meeting password: EJP23Ui2 
-  Join by phone 
-  +1-408-525-6800 Call-in toll number (US/Canada) 
-  +1-866-432-9903 Call-in toll-free number (US/Canada) 
-  Access code: 208 983 747 
-  Numeric meeting password: 86620926 
+Contact: Ram Jagadeeshan, Cisco
+Next call 11 May 2016, 9 AM PT (noon ET)
+Meetings every other week (11 May, 25 May, 8 June, 22 June) alternating with Identity WG
+Join WebEx meeting https://meetings.webex.com/collabs/#/meetings/joinbynumber  
+Meeting number: 208 983 747  
+Meeting password: EJP23Ui2  
+Join by phone  
++1-408-525-6800 Call-in toll number (US/Canada)  
++1-866-432-9903 Call-in toll-free number (US/Canada)  
+Access code: 208 983 747  
+Numeric meeting password: 86620926  
 
 **Hyperledger Identity WG Biweekly meeting**    
 
