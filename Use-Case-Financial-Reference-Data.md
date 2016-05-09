@@ -1,4 +1,4 @@
-**Open Reference Data Ledger (ORFL) for Global Client, Party, Product and Pricing Data**
+**Open Financial Reference Data Ledger (DATUM) for Global Client, Party, Product and Pricing Data**
 
 In Banking and Financial Services, financial instruments represents either ownership (equity), rights to ownership (options) or creditor relationship (bonds) depending on the business transaction. 
 
