@@ -13,30 +13,37 @@ Audio Connection:  +1-415-655-0001 US TOLL
 Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/support
 
 **Hyperledger Arch WG Biweekly meeting**    
-Contact: Ram Jagadeeshan, Cisco
-Next call 11 May 2016, 9 AM PT (noon ET)
-Meetings every other week (11 May, 25 May, 8 June, 22 June) alternating with Identity WG
-Join WebEx meeting https://meetings.webex.com/collabs/#/meetings/joinbynumber  
-Meeting number: 208 983 747  
-Meeting password: EJP23Ui2 
-Join by phone 
-+1-408-525-6800 Call-in toll number (US/Canada) 
-+1-866-432-9903 Call-in toll-free number (US/Canada) 
-Access code: 208 983 747 
-Numeric meeting password: 86620926 
-Global call-in numbers | Toll-free calling restrictions
+
+* Contact: Ram Jagadeeshan, Cisco
+
+* Next call 11 May 2016, 9 AM PT (noon ET)
+
+* Meetings every other week (11 May, 25 May, 8 June, 22 June) alternating with Identity WG
+
+  Join WebEx meeting https://meetings.webex.com/collabs/#/meetings/joinbynumber  
+  Meeting number: 208 983 747  
+  Meeting password: EJP23Ui2 
+  Join by phone 
+  +1-408-525-6800 Call-in toll number (US/Canada) 
+  +1-866-432-9903 Call-in toll-free number (US/Canada) 
+  Access code: 208 983 747 
+  Numeric meeting password: 86620926 
 
 **Hyperledger Identity WG Biweekly meeting**    
-Contact: Christopher Allen, Blockstream
-Next call 18 May 2016, 9am PT (noon ET)
-Regular meetings every other week (18 May, 1 Jun, 15 June, 29 June) alternating with Architecture WG
-* Every 2 weeks on Wednesday, from Wed, May 18, 2016 to no end date, 9:00 am PT | 1 hr
-* When it's time, start the meeting from here:
-* https://meetings.webex.com/collabs/meetings/join?uuid=M13E85PQ13KWSMVJJLZ1FZ3XNX-9VIB
-* Meeting number: 190 609 401
-* Audio Connection: +1-415-655-0001 US TOLL
-* Access code: 190 609 401
 
+* Contact: Christopher Allen, Blockstream
+
+* Next call 18 May 2016, 9am PT (noon ET)
+
+* Regular meetings every other week (18 May, 1 Jun, 15 June, 29 June) alternating with Architecture WG
+
+  Join WebEx meeting https://meetings.webex.com/collabs/meetings/join?uuid=M13E85PQ13KWSMVJJLZ1FZ3XNX-9VIB  
+  Meeting number: 190 609 401  
+  Join by phone 
+  +1-408-525-6800 Call-in toll number (US/Canada) 
+  +1-866-432-9903 Call-in toll-free number (US/Canada) 
+  Access code: 190 609 401
+ 
 ## One-off Meetings  
 None  
 
