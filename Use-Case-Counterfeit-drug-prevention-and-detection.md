@@ -1,5 +1,7 @@
 # Counterfeit drug prevention and detection
 
+> Primrose Mbanefo is working on this one
+
 ## Section 1 - Intro
 
 ### Business Problem / Opportunity
