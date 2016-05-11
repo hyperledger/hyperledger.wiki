@@ -22,13 +22,13 @@
 
 # Non-Financial
 
-* [Charity](Use-Case-Charity)
+* [Charity TBD](Use-Case-Charity)
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
 * [Counterfeit drug prevention and detection](Use-Case-Counterfeit-drug-prevention-and-detection)
-* [Electronic Health Records](Use-Case-Electronic-Health-Records)
-* [Escrow](Use-Case-Escrow)
-* [Internet of Things](Use-Case-Internet-of-Things)
+* [Electronic Health Records TBD](Use-Case-Electronic-Health-Records)
+* [Escrow TBD](Use-Case-Escrow)
+* [Internet of Things TBD](Use-Case-Internet-of-Things)
 * [Luxury Goods Tracking](Use-Case-Luxury-Goods-Tracking)
 * [Music Publishing](Use-Case-Music-Publishing)
 * [Property Ownership](Use-Case-Property-Ownership)
