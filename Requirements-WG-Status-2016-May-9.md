@@ -10,7 +10,7 @@ These ideas were supported by the WG and by other key members of the project pri
 * Oleg started implementing:
     * created a [Google form](https://docs.google.com/forms/d/18winVKVH-lUQEohTqt9SYYSCjyRefo2V3yHM8uGOTXM/viewform) to gather new use cases from the wider community
     * created and analyzed a database of the project members on Slack to determine experts from the industries not yet covered by use cases. Will reach out to solicit their input.
-    * normalizing existing use cases to conform to the template
+    * working to normalize existing use cases to conform to the template
 * there's a concern that some project members may be bound by NDAs not to reveal their use cases. One of the solutions is come with the existing use cases to the experts and have them not volunteer but only validate or comment on them.
 * a suggestion was made to approach the Linux community for the new use cases
 
