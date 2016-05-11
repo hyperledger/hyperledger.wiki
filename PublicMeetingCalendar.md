@@ -15,7 +15,7 @@ Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/suppo
 **Hyperledger Arch WG Biweekly meeting**    
 
 Contact: Ram Jagadeeshan, Cisco  
-Next call 11 May 2016, 9 AM PT (noon ET)  
+Next call 25 May 2016, 9 AM PT (noon ET)  
 Meetings every other week (25 May, 8 June, 22 June) alternating with Identity WG
 Join WebEx meeting https://meetings.webex.com/collabs/#/meetings/joinbynumber  
 Meeting number: 208 983 747  
