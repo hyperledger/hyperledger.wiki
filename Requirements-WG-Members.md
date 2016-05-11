@@ -20,5 +20,6 @@ Requirements WG Members:
 |Howard Huang	                      |                             |
 |Ari Mutanen	                      |Altoros                      |
 |Mark Parzygnat                       |IBM                          |
+|Oleg Abdrashitov                     |Altoros                      |
 
 * _Leader_
