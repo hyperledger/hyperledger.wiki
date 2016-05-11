@@ -1,6 +1,6 @@
 # Counterfeit drug prevention and detection
 
-> Primrose Mbanefo is working on this one
+> Primrose Mbanefo is working on this. Contributors welcome.
 
 ## Section 1 - Intro
 
