@@ -3,7 +3,7 @@ Please post project proposals as Google docs that are visible and commentable by
 2016-05-03 - Hyperledger Improvement Project : _**busywork**_ Exerciser for the Hyperledger Fabric v0.1 [Proposal]
 (https://docs.google.com/document/d/11x81AwDHvlp7-CJTFlTgLPZI8GVsVov_jfwxoighW-s/edit?usp=sharing)
 
-2016-04-14 - Sawtooth Lake Incubation Project [Proposal](https://docs.google.com/document/d/1j7YcGLJH6LkzvWdOYFIt2kpkVlLEmILErXL6t-Ky2zU/edit)
+2016-04-14 - Sawtooth Lake Incubation Project [Proposal](https://docs.google.com/document/d/1j7YcGLJH6LkzvWdOYFIt2kpkVlLEmILErXL6t-Ky2zU/edit) - approved [2016-04-14](https://docs.google.com/document/d/1x0PUrD-kRa9x5C4uaaPrCUgmh-ALT_dadjw12NA1gjM/edit)
 
 2016-03-29 - Fabric Incubation Project [Proposal](https://docs.google.com/document/d/1XECRVN9hXGrjAjysrnuNSdggzAKYm6XESR6KmABwhkE/pub) - approved [2016-03-31](https://docs.google.com/document/d/1g9ieTGL_mGDO2kWyQVaiDBXA6jCCp-Z2BHep7PgCF4w/edit)
 
