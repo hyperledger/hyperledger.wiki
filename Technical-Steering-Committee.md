@@ -14,6 +14,7 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 > You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
 
 **Minutes**  
+* May 12, 2016 minutes (coming shortly) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MbUh6UGpBTThXUkE)
 * May 5, 2016 skipped due to F2F meeting
 * April 28, 2016 [minutes](https://docs.google.com/document/d/1Ue9pZsT1j7lJMC6Z7rfXdV82LVusMfAjlYdiI-MVJuU/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MREpMMlUwR2V1UDQ) / [Ethereum Deck](https://drive.google.com/open?id=0B42vMkapQi1MeHh5OVg3bnpQTDg)
 * April 21, 2016 [minutes](https://drive.google.com/open?id=1H1ntBfvdkftJ2i19oxItiWYJQj0dslpd29D2l-Fi-Z0) / [recording](https://drive.google.com/open?id=0B42vMkapQi1Mb3VPM3JTb3kzRVE)
