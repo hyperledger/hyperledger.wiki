@@ -19,3 +19,5 @@ These ideas were supported by the WG and by other key members of the project pri
 * The WG agreed to introduce milestones into the development of the use cases
     * Milestone 1: Sections 1 (Intro and User Stories) and Section 2 (States and Transitions). When completed, announce to the Architecture and other WGs.
     * Milestone 2: Section 3 (Requirements). Work with the Architecture group to develop technical requirements such as Correctness, Privacy, Hardware
+
+* Nikilesh Subramoniapillai Ajeetha shared a mindmap of the requirements space captured so far by WG. It can be accessed [here](https://coggle.it/diagram/VwXUxFREA9UkQydB)
