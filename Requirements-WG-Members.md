@@ -10,7 +10,7 @@ Requirements WG Members:
 |Andreas Fletcher                     |Deutsche Börse AG            |
 |Vishal Jadhav	                      |Bloomberg LP                 |
 |Benedikt Herudek                     |                             | 	
-|Patrick Holmes	*                     |Intel                        |
+|Patrick Holmes	**                    |Intel                        |
 |Alex Kane                            |Songtrust                    |
 |Igor Lilic                           |ConsenSys Enterprise         |
 |Frank Lu                             |IBM                          |
@@ -20,6 +20,7 @@ Requirements WG Members:
 |Howard Huang	                      |                             |
 |Ari Mutanen	                      |Altoros                      |
 |Mark Parzygnat                       |IBM                          |
-|Oleg Abdrashitov                     |Altoros                      |
+|Oleg Abdrashitov *                   |Altoros                      |
 
 * _Leader_
+** _Retired_
