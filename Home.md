@@ -14,6 +14,8 @@ Projects
 
 * [Proposal Template](https://github.com/hyperledger/hyperledger/wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-%28HIP%29)
 
+* [Use Cases](https://github.com/hyperledger/hyperledger/wiki/Use-Cases)
+
 [Requirements WG](Requirements-WG)
 
 [Whitepaper WG](Whitepaper-WG)
