@@ -22,5 +22,6 @@ Requirements WG Members:
 |Mark Parzygnat                       |IBM                          |
 |Oleg Abdrashitov *                   |Altoros                      |
 
-* _Leader_
+\* _Leader_
+
 ** _Retired_
