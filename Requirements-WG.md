@@ -12,6 +12,8 @@
 
 * [Use Cases Index](Use-Cases)
 
+* [Use Case Development Dashboard](Use-Case-Development-Dashboard)
+
 * Status updates
   * [2016-May-09](Requirements-WG-Status-2016-May-9)
   * [2016-Apr-21](Requirements-WG-Status-2016-Apr-21)
