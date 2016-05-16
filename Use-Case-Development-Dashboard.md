@@ -17,7 +17,7 @@ Use cases follow the [template](Use-Case-Template) with the Intro, user stories,
 * [Property Ownership](Use-Case-Property-Ownership) *Jonathan Mohan*
 * [Shipping Manifests](Use-Case-Shipping-Manifests)
 * [Supply Chain Logistics](Use-Case-Supply-Chain-Logistics)
-* [Equity Contracts](Use-Case-Equity-Contracts)
+* [Equity Contracts](Use-Case-Equity-Contracts) *Oleg Abdrashitov*
  
 
 # Free Form Text
@@ -47,8 +47,8 @@ Ideas to develop into use cases
 
 * [Commodities](Use-Case-Commodities)
 * [Fixed Income](Use-Case-Fixed-Income)
-* [Foreign Exchange](Use-Case-Foreign-Exchange-(FX))
-* [Interest Rate Swaps](Use-Case-Interest-Rate-Swaps-(IRS))
+* [Foreign Exchange](Use-Case-Foreign-Exchange-(FX)) *Oleg Abdrashitov*
+* [Interest Rate Swaps](Use-Case-Interest-Rate-Swaps-(IRS)) *Oleg Abdrashitov*
 * [Money Markets](Use-Case-Money-Markets)
 * [OTC Bond Options](Use-Case-OTC-Bond-Options)
 * [OTC MBS Options](Use-Case-OTC-MBS-Options)
