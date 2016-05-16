@@ -6,6 +6,8 @@
     > Audio Connection:  +1-415-655-0001 US TOLL  
     > Can't access your meeting? Get [help](https://meetings.webex.com/collabs/#/support)
 
+    > [Live Meeting Notes Google Doc](https://docs.google.com/document/d/1PMYUk5Q9nNvvj1TVQARHbbKYXshqX1iy-QlmrF5LheE/edit). Please add yourself to the list of attendees.
+
 * [Members](Requirements-WG-Members)
 
 * [Use Case Template](Use-Case-Template)
