@@ -1,4 +1,4 @@
-** Consider deprecating this page, and listing use-cases and requirements pages in progress directly in the [[Requirements WG]] page - it gives one place for people to see the work of the requirements workgroup**
+*Consider deprecating this page, and listing use-cases and requirements pages in progress directly in the [[Requirements WG]] page - it gives one place for people to see the work of the requirements workgroup*
 
 # Financial
 
