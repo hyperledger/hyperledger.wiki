@@ -1,4 +1,5 @@
-* Meetings:
+
+## Meetings:
 
     > Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
     > When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?                   uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
@@ -7,6 +8,15 @@
     > Can't access your meeting? Get [help](https://meetings.webex.com/collabs/#/support)
 
     > [Live Meeting Notes Google Doc](https://docs.google.com/document/d/1PMYUk5Q9nNvvj1TVQARHbbKYXshqX1iy-QlmrF5LheE/edit). Please add yourself to the list of attendees.
+
+
+## WG Working documents
+
+* [Members](Requirements-WG-Members)
+* [Use Case Development Dashboard](Use-Case-Development-Dashboard)
+* [Use Case Template](Use-Case-Template)
+* [Challenges facing the Requirements WG](https://docs.google.com/document/d/1BlWWgtGArBb7v_cJsaJ9SsMclRHNfEdaJ623CrDHez8/edit)
+
 
 ## Active use-cases
 
@@ -48,6 +58,8 @@
 
 ### Future use-cases to be documented
 
+**[Propose a new use-case](https://docs.google.com/forms/d/18winVKVH-lUQEohTqt9SYYSCjyRefo2V3yHM8uGOTXM/viewform)**
+
 * [Charity TBD](Use-Case-Charity)
 * [Commodities TBD](Use-Case-Commodities)
 * [Escrow TBD](Use-Case-Escrow)
@@ -59,15 +71,6 @@
 * [Money Markets TBD](Use-Case-Money-Markets)
 * [OTC Bond Options TBD](Use-Case-OTC-Bond-Options)
 * [OTC MBS Options TBD](Use-Case-OTC-MBS-Options)
-
-
-## Working documents
-
-* [Members](Requirements-WG-Members)
-* [Use Case Development Dashboard](Use-Case-Development-Dashboard)
-* [Use Case Template](Use-Case-Template)
-* [Challenges facing the Requirements WG](https://docs.google.com/document/d/1BlWWgtGArBb7v_cJsaJ9SsMclRHNfEdaJ623CrDHez8/edit)
-
 
 ## Status updates
 
