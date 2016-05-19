@@ -13,4 +13,6 @@
 
 ***
 Whitepaper [Draft 0.1] (https://docs.google.com/document/d/1Z4M_qwILLRehPbVRUsJ3OF8Iir-gqS-ZYe7W-LE9gnE/pub) (published May 19, 2016)
+
+Please provide feedback to the Whitepaper working group through the [Feedback From] (Whitepaper-Feedback-Form)
 ***
