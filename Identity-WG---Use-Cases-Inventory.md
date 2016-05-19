@@ -1,4 +1,4 @@
-_Deprecated Page - Has been merged into the Requirements WG page_
+_Deprecated Page - Has been merged into the [Requirements WG](https://github.com/hyperledger/hyperledger/wiki/Requirements-WG) page_
 
 The following use cases are expected to be relevant to identity management for Hyperledger. This current list is:
 	
