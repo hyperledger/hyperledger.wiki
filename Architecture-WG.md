@@ -16,3 +16,4 @@ Architecture working group members:
 |Murali Krishna           |DTCC                    |
 |Navjot Sidhu             |MasterCard              |
 |Chris Price              |Northern Trust          |
+|Vipin Bharathan          |BNP Paribas             |
