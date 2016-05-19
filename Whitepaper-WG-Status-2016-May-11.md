@@ -1,0 +1,1 @@
+Team held a 2-hour session reviewing the breakout group edits to the document.
