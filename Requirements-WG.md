@@ -20,57 +20,65 @@
 
 ## Active use-cases
 
+For the use-cases below, the status represents the following:
+*  TBD: Empty, please add some information to get us started
+*  Raw: Free text notes on a use-case - does not follow the [use-case template](Use-Case-Template)
+*  In development: Use-cases have moved to the template, but no sections are completed
+*  Milestone 1: Section 1 (Intro) and Section 2 (States and Transitions) of the template are complete
+*  Milestone 2: Sections 1, 2, and 3 (Requirements) of template are complete
+
 * [Use Cases Index](Use-Cases)
 
 ### Financial use-cases
 
-* [Asset Financing](Use-Case-Asset-Financing)
-* [Corporate Action](Use-Case-Corporate-Action)
-* [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS))
-* [Custody](Use-Case-Custody)
-* [Equity Contracts](Use-Case-Equity-Contracts)
-* [Financial Reference Data](Use-Case-Financial-Reference-Data)
-* [Global KYC Database](Use-Case-Global-KYC-Database)
-* [Micro Lending](Use-Case-Micro-Lending)
-* [Payments - interbank](Use-Case-Payments-(interbank))
-* [Syndicated Loan](Use-Case-Syndicated-Loan)
-* [Trade Capturing](Use-Case-Trade-Capturing)
-* [Trade Finance Letter of Credit](Use-Case-Trade-Finance-Letter-of-Credit)
+* [Asset Financing](Use-Case-Asset-Financing) - Raw
+* [Corporate Action](Use-Case-Corporate-Action) - Raw
+* [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS)) - Raw
+* [Currency swap](Use-Case-Currency-Swap) - Milestone 1
+* [Custody](Use-Case-Custody) - Raw
+* [Equity Contracts](Use-Case-Equity-Contracts) - In development
+* [Financial Reference Data](Use-Case-Financial-Reference-Data) - Raw
+* [Global KYC Database](Use-Case-Global-KYC-Database) - Raw
+* [Micro Lending](Use-Case-Micro-Lending) - Raw
+* [Payments - interbank](Use-Case-Payments-(interbank)) - Raw
+* [Syndicated Loan](Use-Case-Syndicated-Loan) - Raw
+* [Trade Capturing](Use-Case-Trade-Capturing) - Raw
+* [Trade Finance Letter of Credit](Use-Case-Trade-Finance-Letter-of-Credit) - Raw
 
 ### Healthcare use-cases
 
-* [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
-* [Counterfeit drug prevention and detection](Use-Case-Counterfeit-drug-prevention-and-detection)
+* [Clinical Trial Results](Use-Case-Clinical-Trial-Results) - In development
+* [Counterfeit drug prevention and detection](Use-Case-Counterfeit-drug-prevention-and-detection) - In development
 
 ### Property/Supply chain use-cases
 
-* [Luxury Goods Tracking](Use-Case-Luxury-Goods-Tracking)
-* [Property Ownership](Use-Case-Property-Ownership)
-* [Shipping Manifests](Use-Case-Shipping-Manifests)
-* [Supply Chain Logistics](Use-Case-Supply-Chain-Logistics)
+* [Luxury Goods Tracking](Use-Case-Luxury-Goods-Tracking) - Raw
+* [Property Ownership](Use-Case-Property-Ownership) - In development
+* [Shipping Manifests](Use-Case-Shipping-Manifests) - In development
+* [Supply Chain Logistics](Use-Case-Supply-Chain-Logistics) - In development
 
 ### Other use-cases
 
-* [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
-* [Music Publishing](Use-Case-Music-Publishing)
-* [Sensitive Record Tracking](Use-Case-Sensitive-Record-Tracking)
-* [Voting](Use-Case-Voting)
+* [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking) - Raw
+* [Music Publishing](Use-Case-Music-Publishing) - In development
+* [Sensitive Record Tracking](Use-Case-Sensitive-Record-Tracking) - Raw
+* [Voting](Use-Case-Voting) - Raw
 
 ### Future use-cases to be documented
 
 **[Propose a new use-case](https://docs.google.com/forms/d/18winVKVH-lUQEohTqt9SYYSCjyRefo2V3yHM8uGOTXM/viewform)**
 
-* [Charity TBD](Use-Case-Charity)
-* [Commodities TBD](Use-Case-Commodities)
-* [Escrow TBD](Use-Case-Escrow)
-* [Electronic Health Records TBD](Use-Case-Electronic-Health-Records)
-* [Fixed Income TBD](Use-Case-Fixed-Income)
-* [Foreign Exchange TBD](Use-Case-Foreign-Exchange-(FX))
-* [Interest Rate Swaps TBD](Use-Case-Interest-Rate-Swaps-(IRS))
-* [Internet of Things TBD](Use-Case-Internet-of-Things)
-* [Money Markets TBD](Use-Case-Money-Markets)
-* [OTC Bond Options TBD](Use-Case-OTC-Bond-Options)
-* [OTC MBS Options TBD](Use-Case-OTC-MBS-Options)
+* [Charity](Use-Case-Charity) - TBD
+* [Commodities](Use-Case-Commodities) - TBD
+* [Escrow](Use-Case-Escrow) - TBD
+* [Electronic Health Records](Use-Case-Electronic-Health-Records) - TBD
+* [Fixed Income](Use-Case-Fixed-Income) - TBD
+* [Foreign Exchange](Use-Case-Foreign-Exchange-(FX)) - TBD
+* [Interest Rate Swaps](Use-Case-Interest-Rate-Swaps-(IRS)) - TBD
+* [Internet of Things](Use-Case-Internet-of-Things) - TBD
+* [Money Markets](Use-Case-Money-Markets) - TBD
+* [OTC Bond Options](Use-Case-OTC-Bond-Options) - TBD
+* [OTC MBS Options](Use-Case-OTC-MBS-Options) - TBD
 
 ## Status updates
 
