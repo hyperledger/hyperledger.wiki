@@ -80,6 +80,50 @@ For the use-cases below, the status represents the following:
 * [OTC Bond Options](Use-Case-OTC-Bond-Options) - TBD
 * [OTC MBS Options](Use-Case-OTC-MBS-Options) - TBD
 
+#### Identity Management
+
+The following use cases are expected to be relevant to identity management for Hyperledger. The deprecated page that they came from is [here](https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Use-Cases-Inventory/_edit).
+
+As of 2016-May-19, the status of this current list is:
+	
+* DRAFT and in no way final, complete nor sufficient
+* Not-yet-reconciled with the use case pages within this wiki
+* Not-yet-rationalized down to core use cases
+* Not-yet-peer-reviewed
+
+The following are based upon notes from the Identity WG meeting held at the DTCC in the NYC area on May 5th, 2016:
+
+* [Cross Border Data Transfer](Use-Case-Cross-Border-Data-Transfer) - TBD
+* [Cross Border Capital Controls](Use-Case-Cross-Border-Capital-Controls) - TBD
+* [Identity Theft](Use-Case-Identity-Theft) - TBD
+* [Panama Papers](Use-Case-Panama-Papers) - TBD
+* [Secure Hardware](Use-Case-Secure-Hardware) - TBD
+* [Commonwealth Countries Shared Id System](Use-Case-Commonwealth-Countries-Shared-Id-System) - TBD
+* [Fair Trade and Fair Labor Supply Chain](Use-Case-Fair-Trade-and-Fair-Labor-Supply-Chain) - TBD
+* [Client Onboarding Of Institutional Customers Into Investment Banks](Use-Case-Client-Onboarding-Of-Institutional-Customers-Into-Investment-Banks) - TBD
+* [Trade Matching Smart Contracts](Use-Case-Trade-Matching-Smart-Contracts) - TBD
+* [SWIFT Ukraine](Use-Case-SWIFT-Ukraine) - TBD
+* [SWIFT Bangladesh Wi-Fi](Use-Case-SWIFT-Bangladesh-Wi-Fi) - TBD
+* [One Entity One Vote](Use-Case-One-Entity-One-Vote) - TBD
+* [ICANN](Use-Case-ICANN) - TBD
+* [RSA The Firm Getting Hacked](Use-Case-RSA-The-Firm-Getting-Hacked) - TBD
+* [Right To Participate](Use-Case-Right-To-Participate) - TBD
+* [Key Management Private Key Loss](Use-Case-Key-Management-Private-Key-Loss) - TBD
+* [Identity Lifecycle](Use-Case-Identity-Lifecycle) - TBD
+* [Federation Lifecycle](Use-Case-Federation-Lifecycle) - TBD
+
+The following list of use cases draws upon the Beyond Bitcoin graphic accompanying the [Bloomberg article, "Blythe Masters Tells Banks the Blockchain Changes Everything."](http://www.bloomberg.com/news/features/2015-09-01/blythe-masters-tells-banks-the-blockchain-changes-everything)
+
+* [Cross Border Remittances](Use-Case-Cross-Border-Remittances) - TBD
+* [Diamonds Physical Identity And Title](Use-Case-Diamonds-Physical-Identity-And-Title) - TBD
+* [Property Titles and Land Records](Use-Case-Property-Titles-/-Land-Records) - TBD
+* [Interbank Payments](Use-Case-Interbank-Payments) - TBD
+* [Airline Miles](Use-Case-Airline-Miles) - TBD
+* [US Treasury Repos Sovereign Bond Repurchase Agreements](Use-Case-US-Treasury-Repos-Sovereign-Bond-Repurchase-Agreements) - TBD
+* [US 144a Style Private Shares](Use-Case-US-144a-Style-Private-Shares) - TBD
+* [Syndicated Loans](Use-Case-Syndicated-Loans) - TBD
+* [Gold Bullion Title And Trading](Use-Case-Gold-Bullion-Title-And-Trading) - TBD
+
 ## Status updates
 
 * [2016-May-16](Requirements-WG-Status-2016-May-16)
