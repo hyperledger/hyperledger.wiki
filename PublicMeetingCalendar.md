@@ -13,7 +13,6 @@ Audio Connection:  +1-415-655-0001 US TOLL
 Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/support
 
 **Hyperledger Project - Fabric Technical Planning**
-
 Contact:  Binh Nguyen
 Every Monday, 10:00 am ET | 1 hr
 https://meetings.webex.com/collabs/meetings/join?uuid=M7ME8OZ0FX8ZY45U79CEWHFSOD-9VIB
