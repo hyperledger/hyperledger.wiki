@@ -31,8 +31,10 @@ For the use-cases below, the status represents the following:
 
 ### Financial use-cases
 
+
+* [Asset Depository](Use-Case-Asset-Depository) - In development
 * [Asset Financing](Use-Case-Asset-Financing) - Raw
-* [Corporate Action](Use-Case-Corporate-Action) - Raw
+* [Corporate Action](Use-Case-Corporate-Action) - In development
 * [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS)) - Raw
 * [Currency swap](Use-Case-Currency-Swap) - Milestone 1
 * [Custody](Use-Case-Custody) - Raw
