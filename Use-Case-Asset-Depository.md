@@ -6,6 +6,8 @@
 
 Assets such as financial securities represent real world assets and liabilities: they can be created, traded and destroyed. These assets are dematerialized as records in a depositary trusted by all stakeholders. The depositary manages the lifecycle of the assets and their ownership. This use case describes the basic functions of such depositary.
 
+Transfer of fiat money in compensation for the transfer of assets lies outside of the distributed ledger's capability and is not covered by this use case. Whenever a transfer of ownership is approved by both parties to the trade it is assumed the seller has been compensated.
+
 Payment of investor premiums such as dividends or coupons is handled differently for different asset classes and is covered by the use cases derived from this one. 
 
 ### Current Solution
