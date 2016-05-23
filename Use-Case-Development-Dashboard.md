@@ -8,6 +8,7 @@ Sections 1, 2 and 3 'Requirements' are complete
 Section 1 'Intro' and Section 2 'States and Transitions' are complete
 
 * [Currency Swap](Use-Case-Currency-Swap) *Oleg Abdrashitov*
+* [Asset Depository](Use-Case-Asset-Depository) *Oleg Abdrashitov*
 
 # In Development
 
