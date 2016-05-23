@@ -52,10 +52,13 @@ Payment of premium to the investor as well as trading of the assets happen outsi
 
 Issuer creates a records on the ledger representing assets. Common properties of the assets are grouped into another record.
 
+Example: Bond
+
 * A company needs to borrow money from investors. It will issue a 5 year corporate bond that can be sold to the general public and traded. 
 * The company assumes the role of Issuer and creates a record on the ledger to represent the bond with its properties like principal $1000,000, rate 5% and maturity 2021-05-22. The identifier of this record will be used to refer to the bond in trading. 
 * The principal is divided into smaller contracts of $10,000 which are traded on exchanges and cannot be divided. Issuer creates a record on the ledger for each contract.
 
+Example: Equity
 
 * A company needs to raise money by selling its stock to investors. It will issue 1000 common shares. 
 * The company assumes the role of Issuer and creates a record on the ledger to represent the investment round with its properties. The identifier of this record will be used to refer to the stock in trading. 
@@ -65,11 +68,14 @@ Issuer creates a records on the ledger representing assets. Common properties of
 
 Current and next owners of assets command the ledger to change their ownership.
 
+Example: Private Sale
+
 * 100 shares are sold privately from one Investor to another. The Investors know each other. The shares are identified by one common id like a company ticker, or each stock certificate may be identified.
 * The buyer reports the trade to the ledger, supplying ids of the buyer and the seller, and approving the trade from his side with a signature proving its identity. The buyer also supplies the id of the issue and the number of assets traded.
 * The seller receives compensation for the assets and approves the trade by supplying its signature.
 * The ledger has the trade record approved by the buyer and the seller and changes ownership of the assets. 
 
+Example: Trade on an Exchange
 
 * 100 shares are sold on an Exchange. The Investors don't know each other, but Exchange does.
 * Exchange reports the trade to the ledger, supplying the buyer and seller ids which will remain hidden from them. The ledger creates a record of trade and returns its id to Exchange.
