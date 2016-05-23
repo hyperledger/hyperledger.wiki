@@ -9,7 +9,7 @@ Section 1 'Intro' and Section 2 'States and Transitions' are complete
 
 * [Currency Swap](Use-Case-Currency-Swap) *Oleg Abdrashitov*
 * [Interest Rate Swap](Use-Case-Interest-Rate-Swap) *Oleg Abdrashitov*
-* [Asset Depository](Use-Case-Asset-Depository) *Oleg Abdrashitov* *Frank Lu*
+* [Asset Depository](Use-Case-Asset-Depository) *Oleg Abdrashitov*, *Frank Lu*
 
 # In Development
 
