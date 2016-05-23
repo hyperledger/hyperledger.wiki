@@ -9,13 +9,14 @@ Section 1 'Intro' and Section 2 'States and Transitions' are complete
 
 * [Currency Swap](Use-Case-Currency-Swap) *Oleg Abdrashitov*
 * [Interest Rate Swap](Use-Case-Interest-Rate-Swap) *Oleg Abdrashitov*
-* [Asset Depository](Use-Case-Asset-Depository) *Oleg Abdrashitov*
+* [Asset Depository](Use-Case-Asset-Depository) *Oleg Abdrashitov* *Frank Lu*
 
 # In Development
 
 Use cases follow the [template](Use-Case-Template) with the Intro, user stories, States and Transitions being developed.
 
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results) *Vikram Dhillon*
+* [Corporate Action](Use-Case-Corporate-Action) *Frank Lu*
 * [Counterfeit drug prevention and detection](Use-Case-Counterfeit-drug-prevention-and-detection) *Primrose Mbanefo*
 * [Music Publishing](Use-Case-Music-Publishing) *Joe Conyers and Alex Kane of Songtrust*
 * [Property Ownership](Use-Case-Property-Ownership) *Jonathan Mohan*
