@@ -1,6 +1,6 @@
 Please post project proposals as Google docs that are visible and commentable by all with link and link here with date.
 
-2016-05-24 - Hyperledger Improvement Project : Java Chaincode support for Hyperledger Fabric [Proposal]
+2016-05-24 - Hyperledger Improvement Project : _**Java Chaincode support for Hyperledger Fabric**_ [Proposal]
 (https://docs.google.com/document/d/1ZBRO0X6OAQXKaq3_SjIgZ6uQ_eSFyglex-h2eQ8-H_o/edit)
 
 2016-05-03 - Hyperledger Improvement Project : _**busywork**_ Exerciser for the Hyperledger Fabric v0.2 [Proposal]
