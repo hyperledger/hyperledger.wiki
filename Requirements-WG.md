@@ -53,6 +53,7 @@ For the use-cases below, the status represents the following:
 
 ### Property/Supply chain use-cases
 
+* [Escrow](Use-Case-Escrow) - Raw
 * [Luxury Goods Tracking](Use-Case-Luxury-Goods-Tracking) - Raw
 * [Property Ownership](Use-Case-Property-Ownership) - In development
 * [Shipping Manifests](Use-Case-Shipping-Manifests) - In development
@@ -71,7 +72,6 @@ For the use-cases below, the status represents the following:
 
 * [Charity](Use-Case-Charity) - TBD
 * [Commodities](Use-Case-Commodities) - TBD
-* [Escrow](Use-Case-Escrow) - TBD
 * [Electronic Health Records](Use-Case-Electronic-Health-Records) - TBD
 * [Fixed Income](Use-Case-Fixed-Income) - TBD
 * [Foreign Exchange](Use-Case-Foreign-Exchange-(FX)) - TBD
