@@ -23,7 +23,7 @@ Access code: 195 533 376
 **Hyperledger Arch WG Biweekly meeting**    
 
 Contact: Ram Jagadeesan, Cisco  
-Next call 25 May 2016, 9 AM PT (noon ET)  
+Next call 8 June 2016, 9 AM PT (noon ET)  
 Meetings every other week (25 May, 8 June, 22 June) alternating with Identity WG
 Join WebEx meeting https://cisco.webex.com/ciscosales/j.php?MTID=mf70b3eb75944d925b2967da2244650d2  
 Meeting number: 208 983 747  
