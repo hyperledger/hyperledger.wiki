@@ -1,3 +1,5 @@
+_We may want to consider reconciling/refactoring the inventory of use cases, their status and active editors on the Requirement WG page and below on this page. {JCMS}_
+
 # Milestone 2
 
 Sections 1, 2 and 3 'Requirements' are complete
