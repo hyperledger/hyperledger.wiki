@@ -88,7 +88,7 @@ Borrower defaults
 
 ## Section 3 - Requirements
 
-_Migrated CA's laundry list of potentially applicable requirements to separate page in order to facilitate reuse{JCMS}_
+_Migrated CA's laundry list of potentially applicable requirements to [List of Potentially Applicable Requirements](https://github.com/hyperledger/hyperledger/wiki/CA's-List-of-Potentially-Applicable-Requirements) page in order to facilitate reuse{JCMS}_
 
 ### External References
 
