@@ -43,6 +43,7 @@
 
 ## Section 3 - Requirements
 
+> [COMMENT: The list below could be considered a set of detailed solution considerations for potential use case/user stories. It is instructive to compare it to the solution section of the [template used for proposing improvements to the Hyperledger project](https://github.com/hyperledger/hyperledger/wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-(HIP)) itself. The reason for the comparison is that some would argue that the requirements listed below might be considered solutioning considerations/options that have to be examined in light of requirements rather than as requirements themselves.  {JCMS}]
 > [COMMENT: This version is probably only 40% of the potential requirements that we need to cover. Mostly here are cryptographic security and privacy requirements, and it is missing a number of fintech, legal and policy requirements. {CA}]
 
 > It is useful to specify requirements that should be considered but may not be apparent through the user story and usage examples.  This information will help the developers be aware of any additional known constraints that need to be met for adoption of the newly implemented features/functionality.  Precise specifications of the requirements make a developer's job much easier, so when in doubt, consult a technical expert.
