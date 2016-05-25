@@ -33,7 +33,7 @@ Company A announces its intention to raise 2 Billion USD by way of rights issue.
 
 **Straight through communication with asset owners** – ability to allow authorized parties to connect with asset owners without going through third parties.
 
-_User Story_: E-Fun Inc, a hypothetical gaming company use blockchain to manage its common stock, should be allowed to connect with its investors without going through intermediaries. However, method used to connect with investors must be kept confidential from unauthorized entities monitoring blockchain data and traffics.
+_User Story_: E-Fun Inc, a hypothetical gaming company use blockchain to manage its common stock, should be allowed to access the contact information of its investors without going through intermediaries. However, such information must be kept confidential from unauthorized entities monitoring blockchain data and traffics.
 
 **Selective Dissemination of Information** – ability to alert asset owners of corporate action events, and provide them necessary information and mechanism for them to perform follow up action.
 
