@@ -12,7 +12,8 @@ Can't access your meeting? Get [help](https://meetings.webex.com/collabs/#/suppo
 ## WG Working documents
 
 * [Members](Requirements-WG-Members)
-* [Use Case Development Dashboard](Use-Case-Development-Dashboard) _We may want to consider reconciling/refactoring the inventory of use cases, their status and active editors on the dashboard and below on this page. {JCMS}_
+* [Use Case Development Dashboard](Use-Case-Development-Dashboard)
+  * _We may want to consider [reformatting the inventory of use cases, their status and active editors](Reformatted-Use-Case-Dashboard) {JCMS}_
 * [Use Case Template](Use-Case-Template)
 * [Challenges facing the Requirements WG](https://docs.google.com/document/d/1BlWWgtGArBb7v_cJsaJ9SsMclRHNfEdaJ623CrDHez8/edit)
 
