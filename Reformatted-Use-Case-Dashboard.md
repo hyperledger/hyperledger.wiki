@@ -11,7 +11,9 @@ This is a refactoring of the inventory of use cases, their statuses, and active 
 _It would already be useful to be able to sort and filter this table. Perhaps it could be ported to a datatable or similar javascript library._
 
 -------------------------------------------------------------------------------
-<sub>
+### Use Case Inventory
+_Note that GitHub's wiki formatting is hiding 1+ of the right-hand columns of the table. No luck in suppressing that._
+
 <table>
 	<th> Category </th>
 	<th> Use Case </th>
@@ -760,7 +762,6 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 	</tr>
 
 </table>
-</sub>
 -------------------------------------------------------------------------------
 
 # Status Definitions
