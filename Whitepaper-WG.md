@@ -1,6 +1,7 @@
 * [Members](Whitepaper-WG-Members)
 
 * Status updates
+  * [2016-May-25](Whitepaper-WG-Status-2016-May-25)
   * [2016-May-18](Whitepaper-WG-Status-2016-May-18)
   * [2016-May-11](Whitepaper-WG-Status-2016-May-11)
   * [2016-Apr-27](Whitepaper-WG-Status-2016-Apr-27)
