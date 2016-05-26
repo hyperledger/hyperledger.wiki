@@ -210,11 +210,6 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> </td>
 	</tr>
-</table>
-	
-# Table of Use Cases
-<table>
-		
 	<tr>
 		<td> Capital Markets </td>
 		<td> <a href="Use-Case-Foreign-Exchange-(FX)"> Foreign Exchange </a> </td>
@@ -344,6 +339,11 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> Government / Legal / Regulatory </td>
 	</tr>
+		
+</table>
+	
+# Table of Use Cases
+<table>
 		
 	<tr>
 		<td> Government / Legal / Regulatory </td>
