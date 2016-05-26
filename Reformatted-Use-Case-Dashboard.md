@@ -31,20 +31,6 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> </td>
 	</tr>
-</table>
-	
-# Table of Use Cases
-<table>
-	<tr>
-		<td> Capital Markets </td>
-		<td> <a href="Use-Case-Asset-Depository"> Asset Depository </a> </td>
-		<td> Oleg Abdrashitov, Frank Lu </td>
-		<td> Milestone 1 </td>
-		<td> 2016-05-23 </td>
-		<td> </td>
-		<td> </td>
-	</tr>
-
 	<tr>
 		<td> Capital Markets </td>
 		<td> <a href="Use-Case-Currency-Swap"> Currency Swap </a> </td>
@@ -54,6 +40,10 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> </td>
 	</tr>
+</table>
+	
+# Table of Use Cases
+<table>
 
 	<tr>
 		<td> Capital Markets </td>
