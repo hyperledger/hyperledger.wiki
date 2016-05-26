@@ -15,21 +15,6 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 -------------------------------------------------------------------------------
 
 # Table of Use Cases
-
-<head>
-
-<style>
-table, th, td {
-	border: 1px solid black;
-	padding: 3px;
-	border-collapse: collapse;
-	text-align: center;
-}
-
-</style>
-
-</head>
-
 <table>
 	<th> Category </th>
 	<th> Use Case </th>
