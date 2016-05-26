@@ -339,12 +339,7 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> Government / Legal / Regulatory </td>
 	</tr>
-		
-</table>
-	
-# Table of Use Cases
-<table>
-		
+
 	<tr>
 		<td> Government / Legal / Regulatory </td>
 		<td> <a href="Use-Case-Property-Ownership"> Property Ownership </a> </td>
@@ -585,6 +580,12 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> </td>
 	</tr>
+		
+		
+</table>
+	
+# Table of Use Cases
+<table>
 		
 	<tr>
 		<td> Healthcare / Medical </td>
