@@ -660,22 +660,6 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> Government / Legal / Regulatory </td>
 	</tr>
-		
-		
-</table>
-	
-# Table of Use Cases
-<table>
-		
-	<tr>
-		<td> Property/Supply </td>
-		<td> <a href="Use-Case-Property-Titles-/-Land-Records">	Property Titles and Land Records </a> </td>
-		<td> </td>
-		<td> Placeholder </td>
-		<td> </td>
-		<td> </td>
-		<td> Government / Legal / Regulatory </td>
-	</tr>
 </table>
 	
 # Table of Use Cases
