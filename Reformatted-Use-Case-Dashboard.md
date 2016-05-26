@@ -631,6 +631,13 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 	</tr>
 
+		
+		
+</table>
+	
+# Table of Use Cases
+<table>
+		
 	<tr>
 		<td> Internet of Things </td>
 		<td> <a href="Use-Case-Internet-of-Things"> Internet of Things </a> </td>
@@ -690,13 +697,6 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> </td>
 	</tr>
-		
-		
-		
-</table>
-	
-# Table of Use Cases
-<table>
 		
 	<tr>
 		<td> Supply Chain / Logistics </td>
