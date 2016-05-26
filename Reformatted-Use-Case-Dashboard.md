@@ -14,6 +14,16 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 
 -------------------------------------------------------------------------------
 
+<table>
+	<th> Category </th>
+	<th> Use Case </th>
+	<th> Volunteer Resource(s) </th>
+	<th> Status </th>
+	<th> Status as of Date </th>
+	<th> Notes </th>
+	<th> Alternate Categorization(s) </th>
+</table>
+	
 # Table of Use Cases
 <table>
 	<th> Category </th>
