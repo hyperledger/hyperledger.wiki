@@ -38,3 +38,7 @@ A Digital Service Provider needs to pay the publishers for the compositions that
 
 A self published Songwriter has been approached by a Music Publishing Company that wishes to do a publishing deal with the writer. Both parties agree on the terms and the transaction is recorded in blockchain ledger, cryptographically signed by both parties.
 A Music Publishing Company has been approached by another Music Publishing Company that wishes to buy the publishing deal for one of their songwriters. Both parties agree on the terms and the transaction is recorded in blockchain ledger, cryptographically signed by both parties.
+
+# Examples
+
+* [Imogen Heap released "Tiny Human" with Blockchain](https://www.theguardian.com/membership/2015/oct/02/live-stream-imogen-heap-releases-tiny-human-using-blockchain-technology)
