@@ -1,6 +1,4 @@
--------------------------------------------------------------------------------
-
-# Page Context
+### Page Context
 
 This is a refactoring of the inventory of use cases, their statuses, and active editors as of Wednesday 25-May-2016. This is suggested as an alternative format for the dashboard, but keeping the content the same:
   
@@ -11,45 +9,6 @@ This is a refactoring of the inventory of use cases, their statuses, and active 
  * [Identity WG Use Cases Inventory](Identity-WG---Use-Cases-Inventory)
  
 _It would already be useful to be able to sort and filter this table. Perhaps it could be ported to a datatable or similar javascript library._
-
--------------------------------------------------------------------------------
-
-# Status Definitions
-
-For the use cases above, the status represents the degree of completion as gauged against the use case template:
-
-* <b> TBD, or Placeholder </b>
- * Empty, please add some information to get us started
- * Ideas to develop into use cases
-* <b>Raw, or Free-form Text</b>
- * Free text notes on a use-case - does not follow the [use-case template
-Use-Case-Template)
- * The [template
-Use-Case-Template) not yet applied.
-* <b>In development</b>
- * Use-cases have moved to the template, but no sections are completed
- * Use cases follow the [template
-Use-Case-Template) with the Intro, user stories, States and Transitions being developed.
-* <b>Milestone 1</b>
-  * Section 1 (Intro) and Section 2 (States and Transitions) of the template are complete
-  * Section 1 'Intro' and Section 2 'States and Transitions' are complete
-* <b>Milestone 2</b>
- * Sections 1, 2, and 3 (Requirements) of template are complete
- * Sections 1, 2 and 3 'Requirements' are complete
-
-
--------------------------------------------------------------------------------
-
-# [Propose a new use-case](https://docs.google.com/forms/d/18winVKVH-lUQEohTqt9SYYSCjyRefo2V3yHM8uGOTXM/viewform)
-
--------------------------------------------------------------------------------
-
-# As of 2016-May-26, the status of this current list is:
-	
-* DRAFT and in no way final, complete nor sufficient
-* Not-yet-reconciled with the use case pages within this wiki
-* Not-yet-rationalized down to core use cases
-* Not-yet-peer-reviewed
 
 -------------------------------------------------------------------------------
 
@@ -801,6 +760,45 @@ Use-Case-Template) with the Intro, user stories, States and Transitions being de
 	</tr>
 
 </table>
+
+-------------------------------------------------------------------------------
+
+# Status Definitions
+
+For the use cases above, the status represents the degree of completion as gauged against the use case template:
+
+* <b> TBD, or Placeholder </b>
+ * Empty, please add some information to get us started
+ * Ideas to develop into use cases
+* <b>Raw, or Free-form Text</b>
+ * Free text notes on a use-case - does not follow the [use-case template
+Use-Case-Template)
+ * The [template
+Use-Case-Template) not yet applied.
+* <b>In development</b>
+ * Use-cases have moved to the template, but no sections are completed
+ * Use cases follow the [template
+Use-Case-Template) with the Intro, user stories, States and Transitions being developed.
+* <b>Milestone 1</b>
+  * Section 1 (Intro) and Section 2 (States and Transitions) of the template are complete
+  * Section 1 'Intro' and Section 2 'States and Transitions' are complete
+* <b>Milestone 2</b>
+ * Sections 1, 2, and 3 (Requirements) of template are complete
+ * Sections 1, 2 and 3 'Requirements' are complete
+
+
+-------------------------------------------------------------------------------
+
+# [Propose a new use-case](https://docs.google.com/forms/d/18winVKVH-lUQEohTqt9SYYSCjyRefo2V3yHM8uGOTXM/viewform)
+
+-------------------------------------------------------------------------------
+
+# As of 2016-May-26, the status of this current list is:
+	
+* DRAFT and in no way final, complete nor sufficient
+* Not-yet-reconciled with the use case pages within this wiki
+* Not-yet-rationalized down to core use cases
+* Not-yet-peer-reviewed
 
 -------------------------------------------------------------------------------
 
