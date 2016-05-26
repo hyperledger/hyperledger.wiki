@@ -580,13 +580,7 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> </td>
 	</tr>
-		
-		
-</table>
-	
-# Table of Use Cases
-<table>
-		
+
 	<tr>
 		<td> Healthcare / Medical </td>
 		<td> <a href="Use-Case-Clinical-Trial-Results"> Clinical Trial Results </a> </td>
@@ -696,6 +690,13 @@ _It would already be useful to be able to sort and filter this table. Perhaps it
 		<td> </td>
 		<td> </td>
 	</tr>
+		
+		
+		
+</table>
+	
+# Table of Use Cases
+<table>
 		
 	<tr>
 		<td> Supply Chain / Logistics </td>
