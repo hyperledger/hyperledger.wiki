@@ -41,6 +41,7 @@ The [template](Use-Case-Template) not yet applied.
 * [Corporate Action](Use-Case-Corporate-Action)
 * [Credit Default Swaps](Use-Case-Credit-Default-Swaps-(CDS))
 * [Custody](Use-Case-Custody)
+* [Escrow](Use-Case-Escrow)
 * [Trade Finance Letter of Credit](Use-Case-Trade-Finance-Letter-of-Credit)
 * [Trade Capturing](Use-Case-Trade-Capturing)
 * [Syndicated Loan](Use-Case-Syndicated-Loan)
@@ -61,5 +62,4 @@ Ideas to develop into use cases
 * [OTC MBS Options](Use-Case-OTC-MBS-Options)
 * [Charity](Use-Case-Charity)
 * [Electronic Health Records](Use-Case-Electronic-Health-Records)
-* [Escrow](Use-Case-Escrow)
 * [Internet of Things](Use-Case-Internet-of-Things)
