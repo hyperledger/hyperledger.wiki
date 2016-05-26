@@ -6,8 +6,8 @@ Every day, we have thousands of firms (entities) and individuals interact with e
 
 Yet there is no decentralized, largely consensus driven and open data set to link all these aspects (client-party, products, pricing) to help to efficient management throughout the transaction and relationship life cycle(s). Also it would help cutting across different domains which includes risk, regulatory to client reporting activities.
 
-* CLIPAR - AML-CFT, KYC, Client Onboarding (CIP, CDD/EDD, Risk Assessment and Rating)
-* PROINS - Instruments Reference Data
-* PRIMAR - Pricing and Market Data
+* AML-CFT, KYC, Client Onboarding (CIP, CDD/EDD, Risk Assessment and Rating)
+* Instruments Reference Data
+* Pricing and Market Data (EOD cut)
 
 Detailed use case in the recommended template/format - Work in progress.
