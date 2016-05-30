@@ -2,7 +2,7 @@
 ## Meetings:
 
 Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
-When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?    uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
+When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
 Meeting number: 196 738 789  
 Audio Connection:  +1-415-655-0001 US TOLL  
 Can't access your meeting? Get [help](https://meetings.webex.com/collabs/#/support)
