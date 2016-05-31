@@ -1,22 +1,5 @@
 ## Meetings:
 
-Tuesday May 31 2016 Meeting Only:
-
-1.  Please join my meeting, May 31, 2016 at 08:00 PDT.
-https://global.gotomeeting.com/join/602855733
-
-2.  Use your microphone and speakers (VoIP) - a headset is recommended. Or, call in using your telephone.
-
-United States: +1 (571) 317-3129
-United Kingdom: +44 (0) 20 3535 0621
-
-Access Code: 602-855-733
-Audio PIN: Shown after joining the meeting
-
-Meeting ID: 602-855-733
-
-
-
 Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
 Meeting number: 196 738 789  
@@ -144,6 +127,8 @@ The following list of use cases draws upon the Beyond Bitcoin graphic accompanyi
 
 ## Status updates
 
+* [2016-May-31](Requirements-WG-Status-2016-May-31)
+* [2016-May-23](Requirements-WG-Status-2016-May-23)
 * [2016-May-16](Requirements-WG-Status-2016-May-16)
 * [2016-May-09](Requirements-WG-Status-2016-May-9)
 * [2016-May-09](Requirements-WG-Status-2016-May-9)
