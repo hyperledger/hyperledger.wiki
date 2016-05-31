@@ -15,7 +15,7 @@ Can't access your meeting? Get [help](https://meetings.webex.com/collabs/#/suppo
   * _We may want to consider [reformatting the inventory of use cases, their status and active editors](Reformatted-Use-Case-Dashboard) {JCMS}_
 * [Use Case Template](Use-Case-Template)
 * [Challenges facing the Requirements WG](https://docs.google.com/document/d/1BlWWgtGArBb7v_cJsaJ9SsMclRHNfEdaJ623CrDHez8/edit)
-
+* [OBC / Fabric Use Cases](https://github.com/hyperledger/fabric/blob/master/docs/biz/usecases.md)
 
 ## Active use-cases
 
