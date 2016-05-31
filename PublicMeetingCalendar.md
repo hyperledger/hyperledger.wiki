@@ -36,8 +36,8 @@ Numeric meeting password: 86620926
 
 **Hyperledger Identity WG Biweekly meeting**    
 Contact: Christopher Allen, Blockstream  
-Next call 18 May 2016, 9am PT (noon ET)  
-Regular meetings every other week (18 May, 1 Jun, 15 June, 29 June) alternating with Architecture WG  
+Next call 1 Jun 2016, 9am PT (noon ET)  
+Regular meetings every other week (15 June, 29 June) alternating with Architecture WG  
   Join WebEx meeting https://meetings.webex.com/collabs/meetings/join?uuid=M13E85PQ13KWSMVJJLZ1FZ3XNX-9VIB  
   Meeting number: 190 609 401  
   Join by phone 
