@@ -4,11 +4,7 @@
 
 ### Overview of the Business Problem or Opportunity
 
-Assets such as financial securities represent real world assets and liabilities: they can be created, traded and destroyed. These assets are dematerialized as records in a depositary trusted by all stakeholders. The depositary manages the lifecycle of the assets and their ownership. This use case describes the basic functions of such depositary.
-
-Transfer of fiat money in compensation for the transfer of assets lies outside of the distributed ledger's capability and is not covered by this use case. Whenever a transfer of ownership is approved by both parties to the trade it is assumed the seller has been compensated.
-
-Payment of investor premiums such as dividends or coupons is handled differently for different asset classes and is covered by the use cases derived from this one. 
+Assets such as financial securities must be able to be dematerialized on a blockchain network, so that all stakeholders of an asset type will have direct access to each asset, allowing them to initiate trades and acquire information on an asset without going through layers of intermediaries. Trades can be settled in a timeframe agreed between the stakeholders, including near real time if required, and all stakeholders must be able to access asset information in near real time. A stakeholder should be able to add business rules for any given asset type, which further reduces operating costs by implementing automation logic. The creator of the asset must be able to make the asset and any rules associated with the trading of that asset private and confidential, or public as the use case warrants. For example, the creator should be able to create an asset such that the trade history and current balance of a holder of the asset is not available to the other asset holders and perhaps not even available the the creator itself.
 
 ### Current Solution
 
