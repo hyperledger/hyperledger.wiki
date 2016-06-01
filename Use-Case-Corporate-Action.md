@@ -23,7 +23,6 @@ Company A announces its intention to raise 2 Billion USD by way of rights issue.
 
 ## Section 2 - States and Transactions
 
-> In this section, please describe at a high level what data would be stored on a blockchain (state), how that data would be changed (transactions), and who would be submitting those transactions. Once we have this, we can progress to the next section where we focus in more detail on the requirements of the blockchain technology to support this. 
 
 ***
 
@@ -31,7 +30,7 @@ Company A announces its intention to raise 2 Billion USD by way of rights issue.
 
 ### General Requirements
 
-**Straight through communication with asset owners** – ability to allow authorized parties to connect with asset owners without going through third parties.
+**Direct communication with asset owners** – ability to allow authorized parties to connect with asset owners without going through third parties.
 
 _User Story_: E-Fun Inc, a hypothetical gaming company use blockchain to manage its common stock, should be allowed to access the contact information of its investors without going through intermediaries. However, such information must be kept confidential from unauthorized entities monitoring blockchain data and traffics.
 
@@ -50,5 +49,7 @@ _User Story_: Alice decided to vote “Yes” on all proposals made by E-Fun’s
 
 _User Story_: Alice shall be able to vote anonymously in a proxy voting setting, so that she can vote based on the merit of the proposals without influence and pressure from management to her decision (e.g. confidential voting). 
 
+
+**Confidentiality of user information** - Allow users to put confidential information on blockchain (such as their contact information and payment information), and such information can only be read/decrypted by authorized entities 
 
 
