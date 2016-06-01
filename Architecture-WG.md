@@ -10,7 +10,7 @@ Architecture working group members:
 |Renat Khasanshyn         |Altoros                 |
 |Christopher Allen        |Blockstream             |
 |Eric Martindale          |Blockstream             |
-|Noam Hershtig            |Digital Asset Holdings  |
+|Tamas Blummer            |Digital Asset Holdings  |
 |Stan Liberman            |CME Group               |
 |Greg Haskins             |LSE                     |
 |Murali Krishna           |DTCC                    |
