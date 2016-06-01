@@ -1,4 +1,4 @@
-# As of 6-April-2016
+# As of 1-Jun-2016
 
 Architecture working group members:
 
