@@ -13,11 +13,25 @@ Delivery versus payment, or <b>DVP</b>, is a common form of settlement for secur
 
 ## Section 3 - Requirements
 
+### Business Process - Securities Trade Lifecycle
+
+In order to clarify the business process scope of the DvP use case, the following table outlines select stages of the lifecycle of a securities trade. Some or all of the prior stages to Post Trade - Settlement - DvP are assumed to have already taken place in the trade lifecycle ahead of the start of the DvP use case. To be clear, then, this use case does not cover all aspects of Post Trade, of which there are many.
+
+| Process Hierarchy - L1 | L2 | L3 | Notes |
+|---|---|---|---|
+|Pre-trade||||
+|Trade|||This is the step in which the (contra) parties agree to exchange securities for currency. The agreement is known as the trade.|
+|Post-Trade|Clearing|| Aggregating, netting and batching may take place at this stage. If no aggregating, netting and/or batching is occurring ahead of the settlement step, then it is considered Real-Time Gross Settlement (RTGS).|
+||Settlement|DvP|Physical delivery and/or book-keeping transfers of the securities and of the cash agreed to during the trade step occur during the settlement step. Delivery (of the securities) free of payment (DfP) is an alternative settlement mechanism to DvP. Securities are delivered in settlement of a trade without dependency upon the corresponding payment. As such, DfP has a different risk profile for parties to the trade than DvP.|
+
+### Business Requirements
+
+The following are a set of high-level set of requirements:
+
 * Ledger
  * Book-entry ledger that records agreed-upon transfers of ownership of cash and of securities
  * Journal that records book-entry narrative of agreed-upon transfers of amounts / quantities of ownership of typed cash and securities among locations
- * Settlement is final - i.e., transfer is irrevocable - that is, cannot be unwound or revoked
- * Known as Real-Time Gross Settlement (<b>RTGS</b>) in that there is no batching, aggregation or netting taking place
+ * Settlement is final - i.e., transfer is irrevocable - that is, cannot be unwound or revoked; it is not provisional settlement. However, the contra parties may elect to book and settle an additional trade that offsets the original trade - i.e., effectively cancelling it by entirely reversing it. Similarly, they could agree to do the same in order to adjust the first trade - i.e., entirely reverse it through an offsetting trade and then book a corrected replacement trade.
 
 * Transfers
  * Record of conveyance of ownership in an amount of a transferable item
@@ -28,7 +42,6 @@ Delivery versus payment, or <b>DVP</b>, is a common form of settlement for secur
 	 * Type
 	 * Source location
   * Target location
-  * Link to immediately prior transfer
 
 * Transferrable Item
  * Is either a tokenized representation of an item of value for transfer or is the item of value itself
@@ -69,8 +82,8 @@ Delivery versus payment, or <b>DVP</b>, is a common form of settlement for secur
  * Including issuance, assignment of UIDs, money supply management, etc.
  * May or may not exist off-chain
 
-* Scope Clarification
- * In scope phase of trade lifecycle is only Post Trade - Settlement - DvP. Pre-trade, trade, and other phases of post-trade (e.g., clearing) are excluded from this use case's scope. They are assumed to have already taken place and in a manner transparent to this use case.
+* Service-Level Agreements
+ * Alice and Bob (parties to the transfer) must be able to discover and/or be informed with certainty of the state of the processing of their transfer both while it is in-flight and once it is done (or rejected). It is necessary to provide clarity in the face of standard distributed processing challenges (e.g., network timeouts, partial success, partial failure, rollback, DDos, failover, restarts, rogue validator nodes, security breaches, double-spends, possible duplicate messages sent/received). Silent failure of a transfer, for example, is not acceptable. Guarantees of processing once and only once and within defined time periods are needed.
 
 ## External References
 
