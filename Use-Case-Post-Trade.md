@@ -105,8 +105,9 @@ The following are a set of high-level set of requirements:
 
 TBD
 
-## TBD
-The following write-ups were previously in the user stories section above. They are useful examples of securities transactions that are eliegible for settlement using DvP. Further enrichment of the stories from their original authors is requested to make explicit the role of DvP.
+## Open Items (Partial List)
+
+The following write-ups were previously in the user stories section above. They are useful examples of securities transactions that are eligible for settlement using DvP. Further enrichment of the stories from their original authors is requested to make explicit the role of DvP.
 
 * Securities Lending
  * Alice needs to borrow 10,000 ABC shares in order to short sell them immediately, so Alice entered into a security lending contract with Bob. Bob agreed to lend Alice 10,000 ABC ( million market value) contracts for 5 days. Since Alice does not have cash available, she will use her 10 year A rated XYZ bond as her collateral (.1 million market value), and pay Bob a fee of 000 USD. Since these shares are borrowed, Alice must give 10,000 ABC shares back to Bob at the maturity date, and Bob must return her the collateral. If ABC paid any dividend during the contract period, Alice will be obligated to route the payment back to Bob
