@@ -272,7 +272,7 @@ _Note that GitHub's wiki formatting is hiding 1+ of the right-hand columns of th
 
 	<tr>
 		<td> Capital Markets </td>
-		<td> <a href="Use-Case-Client-Onboarding-Of-Institutional-Customers-Into-Investment-Banks"> Client Onboarding Of Institutional Customers Into Investment Banks </a> </td>
+		<td> <a href="Use-Case-Client-Onboarding"> Client Onboarding Of Institutional Customers Into Investment Banks </a> </td>
 		<td> </td>
 		<td> Placeholder </td>
 		<td> </td>
@@ -282,7 +282,7 @@ _Note that GitHub's wiki formatting is hiding 1+ of the right-hand columns of th
 		
 	<tr>
 		<td> Capital Markets </td>
-		<td> <a href="Use-Case-Trade-Matching-Smart-Contracts> Trade Matching Smart Contracts </a> </td>
+		<td> <a href="Use-Case-Trade-Matching-Smart-Contracts"> Trade Matching Smart Contracts </a> </td>
 		<td> </td>
 		<td> Placeholder </td>
 		<td> </td>
