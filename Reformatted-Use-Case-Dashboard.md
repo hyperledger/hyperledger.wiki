@@ -764,7 +764,7 @@ _Note that GitHub's wiki formatting is hiding 1+ of the right-hand columns of th
 </table>
 -------------------------------------------------------------------------------
 
-# Status Definitions
+### Status Definitions
 
 For the use cases above, the status represents the degree of completion as gauged against the use case template:
 
@@ -790,11 +790,11 @@ Use-Case-Template) with the Intro, user stories, States and Transitions being de
 
 -------------------------------------------------------------------------------
 
-# [Propose a new use-case](https://docs.google.com/forms/d/18winVKVH-lUQEohTqt9SYYSCjyRefo2V3yHM8uGOTXM/viewform)
+### [Propose a new use-case](https://docs.google.com/forms/d/18winVKVH-lUQEohTqt9SYYSCjyRefo2V3yHM8uGOTXM/viewform)
 
 -------------------------------------------------------------------------------
 
-# As of 2016-May-26, the status of this current list is:
+### As of 2016-May-26, the status of this current list is:
 	
 * DRAFT and in no way final, complete nor sufficient
 * Not-yet-reconciled with the use case pages within this wiki
@@ -803,7 +803,7 @@ Use-Case-Template) with the Intro, user stories, States and Transitions being de
 
 -------------------------------------------------------------------------------
 
-# References
+### References
 
 Some of the use cases are expected to be relevant to identity management for Hyperledger. The deprecated page that some of them came from is [here.](https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Use-Cases-Inventory/_edit)  That was based, in turn, on notes from the Identity WG meeting held at the DTCC in the NYC area on May 5th, 2016.
 
