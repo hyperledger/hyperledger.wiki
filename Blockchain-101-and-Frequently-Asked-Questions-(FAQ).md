@@ -15,18 +15,28 @@ Links to background materials on blockchain / distributed ledger technologies (D
 ---------------------------------------------------------------------------
 # Frequently Asked Questions (FAQ)
 
-### How to get started?
-`Hey, Enthusiastic physicist and software developer here. Would like to build up knowledge in itsec and blockchain technology and looking for a promising open source project I can contribute to. Any thoughts how to get started?`
+These are derived from conversations on the slack channels.
 
-`Hi, I started, more or less, by reading these`
+### 1. How do I get started as a contributor?
 
- * <https://github.com/hyperledger/fabric>
- * <https://github.com/hyperledger/fabric/blob/master/docs/README.md>
- * <https://github.com/hyperledger/fabric/blob/master/docs/dev-setup/install.md>
- * <https://github.com/hyperledger/fabric/blob/master/CONTRIBUTING.md.
+* Please see the Fabric API's guide to contributing <https://github.com/hyperledger/fabric-api/blob/master/docs/contributing.md>
 
-### Use Cases
-`I'm curious if a review group for use cases?`
+### 2. What are the projects and where do I dive in to learn more?
 
-`Yes, there is. Take a look at the`
-[requirements working group's page](https://github.com/hyperledger/hyperledger/wiki/Requirements-WG)
+* As of 2016-June-07, HyperLedger has two blockchain implementations in incubation.  We want to learn from both implementations (and other contributions yet to be made) eventually getting to a code body of real value to the community. The two implementations are:
+   * <b>Fabric</b>
+        * Incubation proposal <https://goo.gl/RYQZ5N>
+        * <https://github.com/hyperledger/fabric/blob/master/docs/README.md>
+        * Docs published here: <https://github.com/hyperledger/fabric>
+        * <https://github.com/hyperledger/fabric/blob/master/docs/dev-setup/install.md>
+        * <https://github.com/hyperledger/fabric/blob/master/CONTRIBUTING.md>
+   * <b>Sawtooth Lake</b>
+        * <https://github.com/hyperledger/sawtooth-core>
+        * Docs published here: <http://intelledger.github.io/>
+
+### 3. Is there a review group for use cases?
+  * Yes. Take a look at the [requirements working group's page] https://github.com/hyperledger/hyperledger/wiki/Requirements-WG)
+
+### 4. Where is the document of APIs with definitions of methods and their descriptions, which is generated from source code?
+
+* For <b>Fabric</b>, please see <https://godoc.org/github.com/openblockchain/obc-peer>
