@@ -23,14 +23,13 @@ In order to clarify the business process scope of the DvP use case, the followin
 |Pre-trade||||
 |Trade|||This is the step in which the (contra) parties agree to exchange securities for currency. The agreement is known as the trade.|
 |Post-Trade|Clearing|| Aggregating, netting and batching may take place at this stage. If no aggregating, netting and/or batching is occurring ahead of the settlement step, then it is considered Real-Time Gross Settlement (RTGS).|
-||Settlement|DvP|Physical delivery and/or book-keeping transfers of the securities and of the cash agreed to during the trade step occur during the settlement step. Delivery (of the securities) free of payment (DfP) is an alternative settlement mechanism to DvP. Securities are delivered in settlement of a trade without dependency upon the corresponding payment. As such, DfP has a different risk profile for parties to the trade than DvP.|
+||Settlement|DvP| During the settlement step, physical delivery and/or book-keeping transfers of the securities and of the cash agreed to during the trade step. Delivery (of the securities) free of payment (DfP) is an alternative settlement mechanism to DvP. Securities are delivered in settlement of a trade without dependency upon the corresponding payment. As such, DfP has a different risk profile for parties to the trade than DvP.|
 
 ### Business Requirements
 
 The following are a set of high-level set of requirements:
 
 * Ledger
- * Book-entry ledger that records agreed-upon transfers of ownership of cash and of securities
  * Journal that records book-entry narrative of agreed-upon transfers of amounts / quantities of ownership of typed cash and securities among locations
  * Settlement is final - i.e., transfer is irrevocable - that is, cannot be unwound or revoked; it is not provisional settlement. However, the contra parties may elect to book and settle an additional trade that offsets the original trade - i.e., effectively cancelling it by entirely reversing it. Similarly, they could agree to do the same in order to adjust the first trade - i.e., entirely reverse it through an offsetting trade and then book a corrected replacement trade.
 
@@ -62,29 +61,50 @@ The following are a set of high-level set of requirements:
 	 * Control may be delegated to another participant as an agent
 
 * Balance
-	* Typed amount of securities or cash associated with an account / location as of a certain set of point in the ledger
-	* Derived values are computed not stored separately within ledger
-
-* Participants
- * Participants agree to:
-	 1. Recognize conveyance of title for securities and cash (fiat currency) among ledger locations as recorded in a series of transfers on the ledger itself, or
-	 2. Recognize approvals of transactions by parties as representing conveyance of title by off-ledger mechanism, or
-	 3. Combination of the two
- * Bootstrapping of the participant's balances may be required. E.g., initial population of
-	 * Tokenized quantity of securities to Alice's account
-	 * Fiat cash/currency amount to Bob's account
-
-* Securities
- * Use case is concerned only with handling of transferable securities
- * Rest of their lifecycle - issuance, corporate actions, etc. - is out-of-scope but assumed to be handled separately
- * May or may not exist off-chain
-
-* Cash/Currency
- * Including issuance, assignment of UIDs, money supply management, etc.
- * May or may not exist off-chain
+ * Typed amount of securities or cash associated with an account / location as of a certain set of point in the ledger
+ * Derived values are computed not stored separately within ledger
 
 * Service-Level Agreements
  * Alice and Bob (parties to the transfer) must be able to discover and/or be informed with certainty of the state of the processing of their transfer both while it is in-flight and once it is done (or rejected). It is necessary to provide clarity in the face of standard distributed processing challenges (e.g., network timeouts, partial success, partial failure, rollback, DDos, failover, restarts, rogue validator nodes, security breaches, double-spends, possible duplicate messages sent/received). Silent failure of a transfer, for example, is not acceptable. Guarantees of processing once and only once and within defined time periods are needed.
+
+### Assumptions
+
+In order to focus on the core of DvP over blockchain, a number of simplifying assumptions are being made:
+
+* Custodian
+  * Custodian is *not* providing its account holders any of the following:
+       * Credit facilities to borrow or lend securities and/or cash
+	   * Overage facilities to cover failures to deliver securities, cash overdraws
+	   * Interest-bearing cash accounts
+	   * Statements of holdings and balances
+	   * Netting
+	   * Collateral management
+	   * Corporate actions (e.g., dividends, stock splits)
+	   * Asset Depository capabilities as defined in the use case of that same name
+
+* Securities
+ * Use case is concerned only with handling of pre-existing, transferable securities
+ * Rest of their lifecycle--e.g., issuance, corporate actions, retirement--is assumed to occur out-of-scope
+ * Industrial and agricultural commodities (e.g., oil, gas, wheat, orange juice) are assumed to occur out-of-scope
+ 
+* Cash/Currency
+ * Use case is concerned only with handling of pre-existing, fiat currencies
+ * Rest of their lifecycle--e.g., issuance, assignment of UIDs, money supply management--is assumed to occur out-of-scope
+
+* Use Case Asset Depository
+  * There is a separate use case for asset depositories. That use case is assumed to handle:
+	 * Physical delivery of and vaults for safekeeping of physical assets held (e.g., bearer bonds, precious metals, stock certificates, paper currencies)
+	 * On-blockchain book-entry title and title transfer for physical assets held
+	 * On-blockchain book-entry issuance, title and title transfer of never-materialized securities
+
+* Regulators
+ * Assumed to have given blessing to DvP-over-blockchain as defined in this use case
+ * Assumed to have duly authorized use case participants in their respective roles
+ * Buyer, Seller and Custodian are assumed to have performed sufficient 
+ * Assumed to have direct and/or indirect access to 
+
+
+These complexities may be addressed in other use cases at a later date.
 
 ## External References
 
