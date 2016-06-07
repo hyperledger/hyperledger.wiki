@@ -9,7 +9,8 @@ Delivery versus payment, or <b>DVP</b>, is a common form of settlement for secur
 | User | As a . . . | Wants to . . . | Because . . .|
 |---|---|---|---|
 | Alice | Seller of Securities | Sell securities for cash in a contingent all-or-nothing exchange | She wants to minimize the risk that she delivers the agreed-upon securities into Bob's account but he fails to transfer the agreed-upon cash into her account |
-| Bob | Buyer of Securities | Buy securities with cash in a contingent all-or-nothing exchange | He wants to minimize the risk that he pays the agreed-upon cash into Alice's account but she fails to delivery transfer the agreed-upon securities into his account |
+| Bob | Buyer of Securities | Buy securities with cash in a contingent all-or-nothing exchange | He wants to minimize the risk that he pays the agreed-upon cash into Alice's account but she fails to deliver the agreed-upon securities into his account |
+| Trent | Custodian of Cash and Securities | Provide all-or-nothing exchange of securities and cash if and only if matching delivery and payment instructions are received | Alice and Bob need a trusted third party to act as a settlement intermediary to minimize Alice's cash payment risk and Bob's securities delivery risk |
 
 ## Section 3 - Requirements
 
@@ -87,6 +88,8 @@ The following are a set of high-level set of requirements:
 
 ## External References
 
+* Simmons, Michael. Securities Operations - A Guide to Trade and Position Management. John Wiley & Sons, (c) 2002, ISBN 0-471-49758-4.
+
 * ["DELIVERY  VERSUS  PAYMENT IN SECURITIES  SETTLEMENT  SYSTEMS"](http://www.bis.org/cpmi/publ/d06.pdf), Bank for International Settlements (BIS), Report prepared by the Committee on Payment and Settlement Systems of the central banks of the Group of Ten countries, Basle, September 1992. * "The group has developed a broad framework for analysing the types and sources of risk in securities clearance and settlement, including the concept and implications of DVP."
 
 * ["Geneva Securities Convention"](https://en.wikipedia.org/wiki/Geneva_Securities_Convention), Wikipedia, accessed 2016-05-30.
@@ -100,6 +103,8 @@ The following are a set of high-level set of requirements:
 * ["Clearing, settlement and depository issues - Impediments, hedging supervision and clearing"](https://www.bis.org/publ/bppdf/bispap30z.pdf), Francis Braeckevelt, Asian bond markets: issues and prospects, BIS Papers No 30, November 2006, https://www.bis.org/publ/bppdf/bispap30.htm.
 
 * ["Currency codes - ISO 4217"](http://www.iso.org/iso/home/standards/currency_codes.hmt), ISO, accessed 2016-05-31.
+
+* ["Alice and Bob"](https://en.wikipedia.org/wiki/Alice_and_Bob), Wikipedia, accessed 2016-06-06
 
 ## Glossary/Appendices
 
