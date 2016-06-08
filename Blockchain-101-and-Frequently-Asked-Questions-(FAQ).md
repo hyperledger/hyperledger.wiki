@@ -35,7 +35,8 @@ These are derived from conversations on the slack channels.
         * Docs published here: <http://intelledger.github.io/>
 
 ### 3. Is there a review group for use cases?
-  * Yes. Take a look at the [requirements working group's page] https://github.com/hyperledger/hyperledger/wiki/Requirements-WG)
+
+  * Yes. Take a look at the Requirements Working Group's page <https://github.com/hyperledger/hyperledger/wiki/Requirements-WG>
 
 ### 4. Where is the document of APIs with definitions of methods and their descriptions, which is generated from source code?
 
