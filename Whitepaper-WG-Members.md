@@ -8,6 +8,6 @@ Whitepaper working group members:
 |Renat Khasanshyn         |Altoros                 |
 |Hart Montgomery, PhD     |Fujitsu Labs            |
 |Stefan Teis, PhD         |Deutsch Borse Group     |
-|Noam Hershtig            |Digital Asset Holding   |
+|Tamas Blummer            |Digital Asset           |
 |Murali Krishna Katipalli |DTCC                    |
 |Mic Bowman, PhD          |Intel                   |
