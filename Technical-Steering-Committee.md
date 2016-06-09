@@ -9,7 +9,7 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 > You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
 
 **Minutes**  
-* June 9, 2016 minutes (coming shortly) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MWWJ5cVRZOUhCbUU)
+* June 9, 2016 [minutes](https://docs.google.com/document/d/1DqaaVPlUSO8BBta7q7INzP8Ol5WoiQJ9J-9O22sr0uw/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MWWJ5cVRZOUhCbUU)
 * June 7, 2016 [Immersion into Gerrit](https://drive.google.com/open?id=0B42vMkapQi1MSzRjYlhfSkFRSzA)
 * June 2, 2016 no meeting
 * May 26, 2016 [minutes](https://drive.google.com/open?id=1WSr1NVlGfDy6j_X-Anzmh-1EfV3MtXG_Q4DnSkKerrc) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MN0RJZGl4dTVUSFE)
