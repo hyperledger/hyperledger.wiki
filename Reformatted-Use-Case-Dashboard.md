@@ -302,6 +302,16 @@ _Note that GitHub's wiki formatting is hiding 1+ of the right-hand columns of th
 
 	<tr>
 		<td> Financial Services </td>
+		<td> <a href="Use-Case-Credit-Cards"> Credit Cards </td>
+		<td> </td>
+		<td> Placeholder </td>
+		<td> </td>
+		<td> </td>
+		<td> Payments, Retail </td>
+	</tr>
+
+	<tr>
+		<td> Financial Services </td>
 		<td> <a href="Use-Case-Escrow"> Escrow </a> </td>
 		<td> </td>
 		<td> Placeholder </td>
