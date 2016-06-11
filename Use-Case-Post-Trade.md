@@ -71,6 +71,13 @@ The following are a set of high-level set of requirements:
 
 In order to focus on the core of DvP over blockchain, a number of simplifying assumptions are being made:
 
+* Start-up / Bookstrapping / Use Case Prerequisites
+  * Seller Alice and Buyer Bob have established business relationships with each other for purposes of buying and selling securities
+  * Seller Alice and Buyer Bob each have established separate, independent business relationships with Custodian Trent for purposes of post-trade settlement
+  * Custodian Trent created and assigned a cash account and a securities account to each of Alice and Bob
+  * Seller Alice has transferred her securities into Trent's custody via an out-of-chain business process that Trent acknowledged via a receipt published on the blockchain
+  * Buyer Bob has already transferred his cash into Trent's custody via an out-of-chain business process that Trent acknowledged via a receipt published on the blockchain
+
 * Custodian
   * Custodian is *not* providing its account holders any of the following:
        * Credit facilities to borrow or lend securities and/or cash
@@ -84,7 +91,7 @@ In order to focus on the core of DvP over blockchain, a number of simplifying as
 
 * Securities
  * Use case is concerned only with handling of pre-existing, transferable securities
- * Rest of their lifecycle--e.g., issuance, corporate actions, retirement--is assumed to occur out-of-scope
+ * Rest of their lifecycle--e.g., issuance, corporate actions, assignment of UIDs, retirement--is assumed to occur out-of-scope
  * Industrial and agricultural commodities (e.g., oil, gas, wheat, orange juice) are assumed to occur out-of-scope
  
 * Cash/Currency
@@ -100,9 +107,8 @@ In order to focus on the core of DvP over blockchain, a number of simplifying as
 * Regulators
  * Assumed to have given blessing to DvP-over-blockchain as defined in this use case
  * Assumed to have duly authorized use case participants in their respective roles
- * Buyer, Seller and Custodian are assumed to have performed sufficient 
- * Assumed to have direct and/or indirect access to 
-
+ * Assumed to have out-of-band / not-on-chain access to data they need
+ * Buyer, Seller and Custodian are assumed to have performed necessary and sufficient regulatory compliance steps to satisfy regulators (e.g., know your customer, enhanced due diligence, anti-money laundering)
 
 These complexities may be addressed in other use cases at a later date.
 
