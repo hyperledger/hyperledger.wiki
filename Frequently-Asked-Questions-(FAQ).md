@@ -6,21 +6,32 @@ These are derived in part from conversations on the slack channels.
 
 * See the hyperledger.org homepage <https://www.hyperledger.org/>
 
-### 2. What are the projects and where do I learn more? How do I get started as a contributor?
+### 2. How do I connect with the technical community?
+
+* <https://www.hyperledger.org/community>
+
+### 3. What are the projects and where do I learn more? How do I get started as a contributor?
 
 * See the github-hosted README.md <https://github.com/hyperledger/hyperledger>
 
-### 3. Is there a review group for use cases?
+### 4. Is there a review group for use cases?
 
   * Yes. Take a look at the Requirements Working Group's page <https://github.com/hyperledger/hyperledger/wiki/Requirements-WG>
 
-### 4. Where is the document of APIs with definitions of methods and their descriptions, which is generated from source code?
+### 5. Where is the document of APIs with definitions of methods and their descriptions, which is generated from source code?
 
 * For <b>Fabric</b>, please see <https://godoc.org/github.com/openblockchain/obc-peer>
 
-### 5. Where can I get more background?
+### 6. Where can I get more general background?
 
 * General Audience - IBM on [What is Blockchain?](http://www.ibm.com/blockchain/what_is_blockchain.html)
 * Capital Markets Audience - [Bloomberg TV interviews Blythe Masters of DAH](http://www.bloomberg.com/news/videos/2016-01-21/blythe-masters-raises-cash-to-reshape-finance-industry)
 * Identity management perspective - Chris Allen on [Identity and Blockchain](http://www.slideshare.net/ChristopherA/identity-of-the-blockchain-perils-and-promise)
 * While not the same as blockchain / distributed ledger, Bitcoin is a useful point of comparison - Scott Driscoll on [How Bitcoin Works Under the Hood](http://www.imponderablethings.com/2013/07/how-bitcoin-works-under-hood.html)
+
+### 7. How do I provide feedback? How do I make suggestions? How do I log bugs?
+
+* Please do share feedback… if there are specific things you would like to see addressed, please open an issue in the appropriate/relevant repository. There is an issue list for each repository. For example:
+     * fabric's is <https://github.com/hyperledger/fabric/issues>
+     * sawtooth-core's is <https://github.com/hyperledger/sawtooth-core/issues>
+     * hyperledger's is <https://github.com/hyperledger/hyperledger>
