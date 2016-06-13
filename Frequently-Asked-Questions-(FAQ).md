@@ -35,3 +35,9 @@ These are derived in part from conversations on the slack channels.
      * fabric's is <https://github.com/hyperledger/fabric/issues>
      * sawtooth-core's is <https://github.com/hyperledger/sawtooth-core/issues>
      * hyperledger's is <https://github.com/hyperledger/hyperledger>
+
+### 8. "There are currently two incubator projects under the Hyperledger umbrella: Fabric and Sawtooth Lake. They seem to be independent to each other and functionally somewhat overlapping.  Can they be integrated together? Apologize if this is a silly question." 
+
+* Not a silly question. Your observation of overlapping functionality is correct.
+* As for integrating the two, there are some folks looking and interested in seeing what that would entail - for example, could we get POET running on the Fabric, or the PBFT running on STL?. Nothing formal has been proposed as of 2016-06-13.
+* In addition, the business logic layers are also complementary... Fabric uses Chaincode in Dockers and Sawtooth uses Transaction Families deployed to the validators.  Cross-pollinating those layers could also be interesting.
