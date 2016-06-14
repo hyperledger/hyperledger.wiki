@@ -45,10 +45,12 @@ Regular meetings every other week (15 June, 29 June) alternating with Architectu
   +1-866-432-9903 Call-in toll-free number (US/Canada) 
   Access code: 190 609 401  
  
-**Hyperledger Protocol WG  Weekly meeting**
+**Hyperledger Protocol WG  Weekly meeting**    
 Contact: Binh Nguyen
 Every Tuesday, 10:00 am ET | 1 hr  
 Join Google Hangout from slack channel #protocol  
+Working document: https://github.com/hyperledger/hyperledger/wiki/Protocol
+
 
 ## One-off Meetings  
 None  
