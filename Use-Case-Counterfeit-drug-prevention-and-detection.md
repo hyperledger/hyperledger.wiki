@@ -16,7 +16,7 @@ The crux of this use case is about ensuring the quality of drugs in the market p
 
 ### Current Solutions
 
-* Use of EPedigree in the united states to avoid counterfeiting. [It involves](http://www.technavio.com/blog/epedigree-solutions-are-key-to-deterring-counterfeit-drug-production) the track and trace of drug shipments i.e. rfid tagging with all movement logged in an xml description of the life history of the product, signed with certificates and entered in multiple business process systems. 
+* Use of [e-pedigree](https://en.wikipedia.org/wiki/Epedigree) in the united states to avoid counterfeiting. [It involves](http://www.technavio.com/blog/epedigree-solutions-are-key-to-deterring-counterfeit-drug-production) the track and trace of drug shipments i.e. rfid tagging with all movement logged in an xml description of the life history of the product, signed with certificates and entered in multiple business process systems. 
 * mPedigree - mobile phone based pedigree systems in West Africa - the customer scratches the medication package to reveal a code which they send to a free number. They then receive a text back that lets them know if the item is genuine or counterfeit.
 
 ### Why a Blockchain?
