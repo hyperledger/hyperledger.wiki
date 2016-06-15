@@ -41,3 +41,8 @@ These are derived in part from conversations on the slack channels.
 * Not a silly question. Your observation of overlapping functionality is correct.
 * As for integrating the two, there are some folks looking and interested in seeing what that would entail - for example, could we get POET running on the Fabric, or the PBFT running on STL?. Nothing formal has been proposed as of 2016-06-13.
 * In addition, the business logic layers are also complementary... Fabric uses Chaincode in Dockers and Sawtooth uses Transaction Families deployed to the validators.  Cross-pollinating those layers could also be interesting.
+
+### 9. What different purposes do Sawtooth and Fabric serve?
+
+* Sawtooth is a modular blockchain built for scalability and to support pluggable components at each layer, e.g. consensus.  It has a few novel aspects including the default consensus (PoET) and the transaction family concept in the business logic layer (smart contracts if you like that term).
+* Fabric is also modular and includes an experimental consensus (sieve) and transaction logic deployed on chain executed in dockers (chaincode).
