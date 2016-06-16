@@ -5,5 +5,6 @@
   * agreed to replace the term 'fabric' with 'platform' to avoid possible confusion with the 'Fabric' candidate codebase
   * 
 * Agreed to reintroduce a Glossary for the whitepaper, and noted it will be important to be consistent with other glossary's within HLP documentation.
+* Reviewed some of the new Hyperledger Fabric 2.0 deck and content for further whitepaper update inspiration.
 * Agreed the Architecture section requires the most focus at this stage, looking to reflect output from the Architecture working group.
 * Continued clean-up of Draft 1.0 and edits in preparation for Draft v1.1.
