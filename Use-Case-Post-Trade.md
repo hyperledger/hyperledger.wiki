@@ -70,7 +70,7 @@ The following are a set of high-level set of requirements:
     * Alice, Bob and Trent are parties to the DvP transfer.
 	* They must be able to discover and/or be informed with certainty of the state of the processing of the transfer both while it is in-flight and once it is done (or rejected).
    * They require on-ledger certainity in order to
-	   * On-ledger trade settlement failures
+	   * Avoid on-ledger settlement failures
 	   * To keep their interdependent off-ledger business activities in sync
    * On-ledger certainty means an agreed-to, point-in-time record of which securities and which cash are in which locations and in what amounts.
    * That certainty allows them to avoid both on-ledger and dependent off-ledger:
