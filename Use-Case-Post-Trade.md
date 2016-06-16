@@ -64,8 +64,45 @@ The following are a set of high-level set of requirements:
  * Typed amount of securities or cash associated with an account / location as of a certain set of point in the ledger
  * Derived values are computed not stored separately within ledger
 
-* Service-Level Agreements
- * Alice and Bob (parties to the transfer) must be able to discover and/or be informed with certainty of the state of the processing of their transfer both while it is in-flight and once it is done (or rejected). It is necessary to provide clarity in the face of standard distributed processing challenges (e.g., network timeouts, partial success, partial failure, rollback, DDos, failover, restarts, rogue validator nodes, security breaches, double-spends, possible duplicate messages sent/received). Silent failure of a transfer, for example, is not acceptable. Guarantees of processing once and only once and within defined time periods are needed.
+### Service-Level Agreements
+
+* On-ledger Certainty, or Known State of Processing of Transfers
+    * Alice, Bob and Trent are parties to the DvP transfer.
+	* They must be able to discover and/or be informed with certainty of the state of the processing of the transfer both while it is in-flight and once it is done (or rejected).
+   * They require on-ledger certainity in order to
+	   * On-ledger trade settlement failures
+	   * To keep their interdependent off-ledger business activities in sync
+   * On-ledger certainty means an agreed-to, point-in-time record of which securities and which cash are in which locations and in what amounts.
+   * That certainty allows them to avoid both on-ledger and dependent off-ledger:
+	   * Double-spends / overdrafts
+	   * Failures to deliver securities
+	   * Failures to make payments
+	   * Unnecessarily held-idle cash or securities
+
+* Guarantees of processing once and only once
+    * It is necessary to provide on-ledger certainty in the face of standard distributed processing challenges.
+	* For example:
+		* Network timeouts
+        * Partial success
+		* Partial failure
+		* Rollback
+		* DDos
+		* Failover
+		* Restarts
+		* Rogue validator nodes
+		* Security breaches
+		* Possible duplicate messages sent/received
+   * Silent failure of a transfer, for example, is not acceptable.
+
+* Throughtput, Latency and Scalability
+	* To provide Alice, Bob and Trent with the known state of processing of transfers defined above, guarantees of processing times are required.
+	* Acceptable throughput quantities, latency windows and how they respond to variations in scale and types of volumes of transfers vary by line of business, market and security type/asset class.
+	* For example:
+		* TBD
+
+### Data Protection
+
+* TBD
 
 ### Assumptions
 
