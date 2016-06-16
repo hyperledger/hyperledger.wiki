@@ -30,7 +30,7 @@ Discussed
 
 Decisions
 
-* include in use case template:
+* include sections in use case template:
   * Data Protection matrix
-  * include Assumptions 
-  * include SLA 
+  * Assumptions 
+  * SLA 
