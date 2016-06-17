@@ -28,6 +28,8 @@ Definition of a clinical trial by [National Institutes of Health (NIH)](http://g
 
 [Unreported negative data](https://www.ted.com/talks/ben_goldacre_what_doctors_don_t_know_about_the_drugs_they_prescribe) from clinical trials led to another drug coming into market and causing the same issues. 
 
+The Economist talking about using [blockchain](http://www.economist.com/news/science-and-technology/21699099-blockchain-technology-could-improve-reliability-medical-trials-better) for clinical trials
+
 ## Section 2 - States and Transactions
 
 
