@@ -25,6 +25,23 @@ In order to clarify the business process scope of the DvP use case, the followin
 |Post-Trade|Clearing|| Aggregating, netting and batching may take place at this stage. If no aggregating, netting and/or batching is occurring ahead of the settlement step, then it is considered Real-Time Gross Settlement (RTGS).|
 ||Settlement|DvP| During the settlement step, physical delivery and/or book-keeping transfers of the securities and of the cash agreed to during the trade step. Delivery (of the securities) free of payment (DfP) is an alternative settlement mechanism to DvP. Securities are delivered in settlement of a trade without dependency upon the corresponding payment. As such, DfP has a different risk profile for parties to the trade than DvP.|
 
+### Business Process - User Stories
+
+Each DvP has two legs. Each leg is a transfer of a quantity of cash or securities from one location to another.  The two legs of a single DvP are processed as one - a single, indivisible atomic step. If and only if both legs are valid, do they go through. If either is invalid, then neither is applied.
+
+The table below shows a sequence of to support the user stories defined above:
+	* Steps 1,2 - Alice and Bob fund their on-ledger locations through DvPs that Trent attests to.
+	* Step 3 - The all-or-nothing exchange of Alice's on-ledger securities for Bob's on-ledger cash occurs.
+	* Step 4,5 - Alice and Bob withdraw their on-ledger locations through DvPs that Trent attests to.
+
+| Sequence | Leg1_Source_Location | Leg1_Type | Leg1_Quantity | Leg1_Destination_Location | Leg2_Source_Location | Leg2_Type | Leg2_Quantity | Leg2_Destination_Location | Signatories_to_Transfer |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Foreign Key of Bob's Off-Ledger Cash Account with Trent | Foreign Key of Bob's Off-Ledger Funding Transaction with Trent | Foreign Key of Bob's Off-Ledger Quantity | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | USD | 10,000,000.00 | Bob's_On-Ledger_Location | Bob, Trent |
+| 2 | Foreign Key of Alice's Off-Ledger Securities Account with Trent | Foreign Key of Alice's Off-Ledger Funding Transation with Trent | Foreign Key of Alice's Off-Ledger Quantity | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | T-BILL | 10 | Alice's_On-Ledger_Location | Alice, Trent |
+| 3 | Alice's_On-Ledger_Location | T-BILL | 10 | Bob's_On-Ledger_Location | Bob's_On-Ledger_Location | USD | 10,000,000.00 | Alice's_on-ledger_location | Alice, Bob, Trent |
+| 4 | Alice's_On-Ledger_location | USD | 10,000,000.00 | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_TYPE_FLAG | 10,000,000.00 | Foreign Key of Alice's Cash Account with Trent | Alice, Trent |
+| 5 | Bob's_On-Ledger_Location | T-BILL | 10 | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_TYPE_FLAG | 10 | Foreign Key of Bob's Off-Ledger Securities Account with Trent | Bob, Trent |
+
 ### Business Requirements
 
 The following are a set of high-level set of requirements:
@@ -37,7 +54,7 @@ The following are a set of high-level set of requirements:
  * Record of conveyance of ownership in an amount of a transferable item
  * Exists on and only on the ledger
  * Has a
-	 * Unique reference ID
+     * Unique reference ID
 	 * Quantity
 	 * Type
 	 * Source location
@@ -66,39 +83,35 @@ The following are a set of high-level set of requirements:
 
 ### Service-Level Agreements
 
-* On-ledger Certainty, or Known State of Processing of Transfers
-    * Alice, Bob and Trent are parties to the DvP transfer.
-	* They must be able to discover and/or be informed with certainty of the state of the processing of the transfer both while it is in-flight and once it is done (or rejected).
-   * They require on-ledger certainity in order to
-	   * Avoid on-ledger settlement failures
-	   * To keep their interdependent off-ledger business activities in sync
-   * On-ledger certainty means an agreed-to, point-in-time record of which securities and which cash are in which locations and in what amounts.
-   * That certainty allows them to avoid both on-ledger and dependent off-ledger:
-	   * Double-spends / overdrafts
-	   * Failures to deliver securities
-	   * Failures to make payments
-	   * Unnecessarily held-idle cash or securities
+<b> On-ledger Certainty </b>
 
-* Guarantees of processing once and only once
-    * It is necessary to provide on-ledger certainty in the face of standard distributed processing challenges.
-	* For example:
-		* Network timeouts
-        * Partial success
-		* Partial failure
-		* Rollback
-		* DDos
-		* Failover
-		* Restarts
-		* Rogue validator nodes
-		* Security breaches
-		* Possible duplicate messages sent/received
-   * Silent failure of a transfer, for example, is not acceptable.
+On-ledger certainty means an agreed-to, point-in-time record of which securities and cash are in which locations and in what amounts as well as status of in-flight transfers.
 
-* Throughtput, Latency and Scalability
-	* To provide Alice, Bob and Trent with the known state of processing of transfers defined above, guarantees of processing times are required.
-	* Acceptable throughput quantities, latency windows and how they respond to variations in scale and types of volumes of transfers vary by line of business, market and security type/asset class.
-	* For example:
-		* TBD
+Alice, Bob and Trent are users of the ledger. They are parties to the DvP transfers taking place.  They require on-ledger certainity in order to
+ * Avoid on-ledger settlement failures
+ * To keep their interdependent off-ledger business activities in sync with their on-ledger activities
+
+That certainty allows them to avoid both on-ledger and off-ledger:
+ * Double-spends / overdrafts
+ * Failures to deliver securities
+ * Failures to make payments
+ * Unnecessarily held-idle cash or securities
+
+They must be able to discover and/or be informed with certainty of the state of the processing of transfers.  That is the case for both in-flight transfers and completed and/or rejected transfers. Therefore, transfers cannot remain in indeterminant states for unpredicatable amounts of time. Silent failure of a transfer, for example, is also not acceptable.
+
+<b> Guarantees of processing once and only once </b>
+
+It is necessary to provide on-ledger certainty in the face of standard distributed processing challenges (For example: network timeouts, partial success, partial failure, rollback, distributed denial of service (DDOS), failovers, restarts, rogue validator nodes, security breaches, possible duplicate messages sent/received.)
+
+<b> Throughtput, Latency and Scalability </b>
+
+In order to provide on-ledger certainty, guarantees of bounded processing times are required. In addition, clarity is required for what happens to in-flight transfers when these guarantees are breached in general, and what happened to specific in-flight transfers in question.
+
+These SLAs are typically expressed in terms of throughput, latency, volume and scalability.  These SLAs typically vary by line of business, local market practices, and security type/asset class being traded.
+
+| Line of Business | Local Market | Security Type / Asset Class | Throughput | Latency | Volume | Scalability |
+|---|---|---|---|---|---|---|
+|TBD|TBD|TBD|TBD|TBD|TBD|TBD|
 
 ### Data Protection
 
