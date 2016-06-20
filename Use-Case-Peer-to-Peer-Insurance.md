@@ -1,4 +1,4 @@
-# Use Case Peer-to-peer Insurance
+# Use Case Peer-to-Peer Insurance
 
 ## Section 1 - Intro
 
