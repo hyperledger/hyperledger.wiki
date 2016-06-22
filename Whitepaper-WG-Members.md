@@ -3,7 +3,7 @@ Whitepaper working group members:
 |      Name               |  Affiliation           |
 |-------------------------|------------------------|
 |David Voell              |JP Morgan               |
-|Frank Lu                 |IBM                     |
+|Frank Lu->Nick Gaski     |IBM                     |
 |Ram Jagadeesan           |Cisco                   |
 |Renat Khasanshyn         |Altoros                 |
 |Hart Montgomery, PhD     |Fujitsu Labs            |
