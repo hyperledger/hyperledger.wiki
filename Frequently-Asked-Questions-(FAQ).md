@@ -56,3 +56,4 @@ on the Securities Transaction Lifecycle](http://www.swiftinstitute.org/wp-conten
 * DTCC whitepaper on [Embracing Disruption](http://www.dtcc.com/news/2016/january/25/blockchain-white-paper). Will need to provide contact information in order to download.
 * United States Postal Service Office of Inspector General whitepaper on [Blockchain Technology: Possibilities for the U.S. Postal Service](https://www.uspsoig.gov/sites/default/files/document-library-files/2016/RARC-WP-16-001.pdf)
 * R. G. Brown's [blog on "Thoughts on the future of finance"](https://gendal.me/)
+* Marley Grey of Microsoft on ["Introducing Project Bletchley"](https://github.com/Azure/azure-blockchain-projects/blob/master/bletchley/bletchley-whitepaper.md)
