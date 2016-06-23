@@ -46,3 +46,13 @@ These are derived in part from conversations on the slack channels.
 
 * Sawtooth is a modular blockchain built for scalability and to support pluggable components at each layer, e.g. consensus.  It has a few novel aspects including the default consensus (PoET) and the transaction family concept in the business logic layer (smart contracts if you like that term).
 * Fabric is also modular and includes an experimental consensus (sieve) and transaction logic deployed on chain executed in dockers (chaincode).
+
+### 10. Can you point me to some relevant industry whitepapers and blogs?
+
+* Vitalik Buterin's [Ethereum White Paper - A NEXT GENERATION SMART CONTRACT & DECENTRALIZED APPLICATION PLATFORM](https://www.weusecoins.com/assets/pdf/library/Ethereum_white_paper-a_next_generation_smart_contract_and_decentralized_application_platform-vitalik-buterin.pdf).
+* SWIFT [Position Paper on distributed ledger technologies](https://www.swift.com/file/25491/download?token=jO0oQXc5)
+* SWIFT Institute working paper on [The Impact and Potential of Blockchain
+on the Securities Transaction Lifecycle](http://www.swiftinstitute.org/wp-content/uploads/2016/05/The-Impact-and-Potential-of-Blockchain-on-the-Securities-Transaction-Lifecycle_Mainelli-and-Milne-FINAL.pdf)
+* DTCC whitepaper on [Embracing Disruption](http://www.dtcc.com/news/2016/january/25/blockchain-white-paper). Will need to provide contact information in order to download.
+* United States Postal Service Office of Inspector General whitepaper on [Blockchain Technology: Possibilities for the U.S. Postal Service](https://www.uspsoig.gov/sites/default/files/document-library-files/2016/RARC-WP-16-001.pdf)
+* R. G. Brown's [blog on "Thoughts on the future of finance"](https://gendal.me/)
