@@ -30,9 +30,9 @@ In order to clarify the business process scope of the DvP use case, the followin
 Each DvP has two legs. Each leg is a transfer of a quantity of cash or securities from one location to another.  The two legs of a single DvP are processed as one - a single, indivisible atomic step. If and only if both legs are valid, do they go through. If either is invalid, then neither is applied.
 
 The table below shows a sequence of to support the user stories defined above:
-	* Steps 1,2 - Alice and Bob fund their on-ledger locations through DvPs that Trent attests to.
-	* Step 3 - The all-or-nothing exchange of Alice's on-ledger securities for Bob's on-ledger cash occurs.
-	* Step 4,5 - Alice and Bob withdraw their on-ledger locations through DvPs that Trent attests to.
+ * Steps 1,2 - Alice and Bob fund their on-ledger locations through DvPs that Trent attests to.
+ * Step 3 - The all-or-nothing exchange of Alice's on-ledger securities for Bob's on-ledger cash occurs.
+ * Step 4,5 - Alice and Bob withdraw their on-ledger locations through DvPs that Trent attests to.
 
 | Sequence | Leg1_Source_Location | Leg1_Type | Leg1_Quantity | Leg1_Destination_Location | Leg2_Source_Location | Leg2_Type | Leg2_Quantity | Leg2_Destination_Location | Signatories_to_Transfer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
