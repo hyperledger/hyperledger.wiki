@@ -3,7 +3,9 @@ __ This is an on-going work from the Protocol Workgroup __
 ### Blockchain Protocol
 
 #### Abstract
-This document specifies the blockchain protocol for [Hyperledger](https://hyperledger.org) project. The specification outlines the architecture of the protocol and its functionality, including transport, encode, message structures, message flows, message processing instructions, message formats, and semantics.
+This document specifies the proposed blockchain protocol for the Hyperledger project. https://hyperledger.org
+
+The specification outlines the architecture of the protocol and its functionality, including transport, encode, message structures, message flows, message processing instructions, message formats, and semantics.
 
 #### Copyright Notice
 
@@ -15,6 +17,41 @@ This document specifies the blockchain protocol for [Hyperledger](https://hyperl
 #### 1.1. Terminology
 
 #### 1.2. Example of Transaction Flow - Jeremy Sevareid
+
+The following excerpt is taken from the Post-Trade use case being developed by the Requirements Working Group for a type of post-trade settlement in capital markets. The URL is https://github.com/hyperledger/hyperledger/wiki/Use-Case-Post-Trade
+
+Delivery versus payment, or DvP, is a common form of settlement for securities trading. During the settlement process, obligations incurred during the trading process are met. Specifically, the physical delivery and/or book-keeping transfers of securities and of cash agreed to during trading occurs.
+
+In this example, Alice and Bob have previously agreed to trade securities for cash. They have agreed to settle the trade via DvP on the ledger. They have put these items of value--the securities and the cash--onto the ledger through Trent, a mutually-trusted third-party custodian.
+
+----
+User	As a . . .				Wants to . . .																Because . . .
+
+Alice	Seller of Securities			Sell securities for cash in a contingent all-or-nothing exchange									She wants to minimize the risk that she delivers the agreed-upon securities into Bob's account but he fails to transfer the agreed-upon cash into her account
+Bob	Buyer of Securities			Buy securities with cash in a contingent all-or-nothing exchange									He wants to minimize the risk that he pays the agreed-upon cash into Alice's account but she fails to deliver the agreed-upon securities into his account
+Trent	Custodian of Cash and Securities	Provide all-or-nothing exchange of securities and cash if and only if matching delivery and payment instructions are received		Alice and Bob need a trusted third party to act as a settlement intermediary to minimize Alice's cash payment risk and Bob's securities delivery risk
+----
+
+----
+Steps 1,2	Alice and Bob fund their on-ledger locations through DvPs that Trent attests to.
+Step 3		The all-or-nothing exchange of Alice's on-ledger securities for Bob's on-ledger cash occurs.
+Steps 4,5	Alice and Bob withdraw their on-ledger locations through DvPs that Trent attests to.
+----
+
+Each DvP has two legs. Each leg is a transfer of a quantity of cash or securities from one location to another. The two legs of a single DvP are processed as one - a single, indivisible atomic step. If and only if both legs are valid, do they go through. If either is invalid, then neither is applied.
+
+----
+Step	Leg1_Source_Location							Leg1_Type								Leg1_Quantity					Leg1_Destination_Location	Leg2_Source_Location		Leg2_Type		Leg2_Quantity	Leg2_Destination_Location					Signatories_to_Transfer
+
+1	Foreign Key of Bob's Off-Ledger Cash Account with Trent			Foreign Key of Bob's Off-Ledger Funding Transaction with Trent		Foreign Key of Bob's Off-Ledger Quantity	OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_LOCATION_FLAG	USD			10,000,000.00	Bob's_On-Ledger_Location					Bob, Trent
+2	Foreign Key of Alice's Off-Ledger Securities Account with Trent		Foreign Key of Alice's Off-Ledger Funding Transaction with Trent	Foreign Key of Alice's Off-Ledger Quantity	OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_LOCATION_FLAG	T-BILL			10		Alice's_On-Ledger_Location					Alice, Trent
+3	Alice's_On-Ledger_Location						T-BILL									10						Bob's_On-Ledger_Location	Bob's_On-Ledger_Location	USD			10,000,000.00	Alice's_on-ledger_location					Alice, Bob, Trent
+4	Alice's_On-Ledger_location						USD									10,000,000.00					OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_TYPE_FLAG	10,000,000.00	Foreign Key of Alice's Cash Account with Trent			Alice, Trent
+5	Bob's_On-Ledger_Location						T-BILL									10						OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_TYPE_FLAG	10		Foreign Key of Bob's Off-Ledger Securities Account with Trent	Bob, Trent
+----
+
+
+
 
 #### 2. Protocol Architecture
 - Layer: TCP/HTTP2/GRPC/BCP  - Application
