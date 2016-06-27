@@ -1,3 +1,5 @@
+_This is an on-going work on the Requirements Working Group_
+
 # Use Case for Post Trade - Settlement - Delivery vs Payment
 
 ## Section 1 - Introduction
