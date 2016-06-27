@@ -14,7 +14,7 @@ This document specifies the blockchain protocol for [Hyperledger](https://hyperl
 
 #### 1.1. Terminology
 
-#### 1.2. Example of Transaction Flow
+#### 1.2. Example of Transaction Flow - Jeremy Sevareid
 
 #### 2. Protocol Architecture
 - Layer: TCP/HTTP2/GRPC/BCP  - Application
