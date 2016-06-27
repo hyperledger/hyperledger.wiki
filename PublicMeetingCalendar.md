@@ -36,14 +36,15 @@ Numeric meeting password: 86620926
 
 **Hyperledger Identity WG Biweekly meeting**    
 Contact: Christopher Allen, Blockstream  
-Next call 1 Jun 2016, 9am PT (noon ET)  
-Regular meetings every other week (15 June, 29 June) alternating with Architecture WG  
+Next call 29 Jun 2016, 9am PT (noon ET)  
+Regular meetings every other week (13 July, 27 July) alternating with Architecture WG  
   Join WebEx meeting https://meetings.webex.com/collabs/meetings/join?uuid=M13E85PQ13KWSMVJJLZ1FZ3XNX-9VIB  
   Meeting number: 190 609 401  
   Join by phone 
   +1-408-525-6800 Call-in toll number (US/Canada) 
   +1-866-432-9903 Call-in toll-free number (US/Canada) 
   Access code: 190 609 401  
+Google Docs Shared Notes for meetings at: https://docs.google.com/document/d/1nVkjhSlghjc4KFWEYDU2B0ztWCFh1CK8a7VmqwFsnKY/edit?usp=sharing
  
 **Hyperledger Protocol WG  Weekly meeting**    
 Contact: Binh Nguyen
