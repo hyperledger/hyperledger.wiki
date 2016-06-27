@@ -13,9 +13,9 @@ https://en.wikipedia.org/wiki/Peer-to-peer_insurance
 * The insured would like to simplify and automate the process of claiming and getting paid, especially when the insurance event is a matter of public record such as a delayed flight or a weather condition.
 * Insurance companies would like to find new revenue streams covering _long tail_ risks but not take the burden of processing small claims.
 
-#### TBD: Optimization of Insurance Premium
+#### Optimization of Insurance Premium
 
-> In an ideal situation the sum of all premiums paid to the p2p insurance pool should equal the sum of all claim payouts. However, the number of claims is initially unknown and varies from year to year. A simple optimization mechanism is proposed where the premium is adjusted every year depending on the sum of payouts the previous year. If there's not enough money in the pool to pay for all claims the pool's insurer steps in and covers the difference.
+In an ideal situation the sum of all premiums paid to the p2p insurance pool should equal the sum of all claim payouts. However, the number of claims is initially unknown and varies from year to year. A simple optimization mechanism can be employed where the premium is adjusted every year depending on the sum of payouts the previous year. If there's not enough money in the pool to pay for all claims the pool's insurer steps in and covers the difference.
 * if there's money left in the pool at the end of the year
   * the premium for the next year is reduced by a fraction of the remainder
   * the remainder is divided and paid back to the members
@@ -68,7 +68,7 @@ An opportunity exists to replace centralized insurance pools with a distributed 
 *User Story*: an insurance pool is organized by an association of amateur divers. The members elect their _dive masters_ to act as claims processors. In case of a diving accident the masters report the incident to the system and the claim is processed automatically and the member is paid out instantly.
 
 * Reinsurance by insurance companies - allow insurance companies to act as _reinsurers_ of the pool: insure risks that the sum of payouts exceeds current amount in the pool.  
-*User Story*: an insurance company would like to insure _long tail_ risks such as those in sports, but doesn't want to deal with small claims. The insurance company enters the pool in the role of a _reinsurer_, dealing only with large claims originating from catastrophic events which risks are easier to calculate than niche claim events.
+*User Story*: an insurance company would like to insure long tail risks but doesn't want to process small claims. The insurance company enters the pool in the role of a _reinsurer_, dealing only with large claims originating from catastrophic events which risks are easier to calculate.
 
 **Modularity of code** - allow to update parts of the code governing the insurance pool.
 
@@ -87,13 +87,20 @@ An opportunity exists to replace centralized insurance pools with a distributed 
   * _pros_ little friction with familiar payments: users provide their credit cards or bank accounts or PayPal
   * _cons_ requires an account with a payment system and thus needs an operator registered as a legal entity
 
+**Voting mechanism** - allow members to vote on decisions governing the pool based on their roles
 
-**TBD: Voting mechanism**
+*User Story*: at the end of the year there's unpaid money left in the pool. Members would like to vote on whether to refund the money or apply to the next year's premium.
 
-**TBD: Timing mechanism**
+*User Story*: members permissioned to verify claims should be able to vote to approve a claim: a sports instructor and a more experienced one within the same association but perhaps in a separate division to eliminate bias.
+
+**Timing mechanism** - allow actions in the pool based on time
+
+*User Story*: a smart contract is triggered monthly to process payments of premium; triggered yearly to adjust premium amounts and refund members.
 
 ### Privacy Requirements
 
-**TBD: Pseudonymity of members**
+**Pseudonymity of members** - hide members' true identity at the same time preserving traceability
+
+*User Story*: in some cases members would like to keep their insurance events private. However the pool needs to track the events to calculate risk per user properly.
 
 **TBD: Visibility of smart contract code and ledger data**
