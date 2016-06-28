@@ -50,12 +50,24 @@ Step	Leg1_Source_Location							Leg1_Type								Leg1_Quantity					Leg1_Destinat
 5	Bob's_On-Ledger_Location						T-BILL									10						OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_TYPE_FLAG	10		Foreign Key of Bob's Off-Ledger Securities Account with Trent	Bob, Trent
 ----
 
-
-
-
 #### 2. Protocol Architecture
-- Layer: TCP/HTTP2/GRPC/BCP  - Application
-- Encoding: Protobuf
+
+*Layers*
+
+- TCP/HTTP2/GRPC/BCP - Application
+- It is critical to identify separation of duties among layers. This will assist with, for example, evaluating whether or not an alternative transport might be possible such as message queues (MQ), publish-subscribe (pub-sub) or multi-cast over UDP.
+
+*Encoding*
+
+- Protobuf  
+
+*Interface Definition Language*
+
+- Protobuf  
+
+*Types of Errors*
+
+- gprc-style  
 
 #### 2.1. Messaging Model
 - Request/Response
@@ -89,8 +101,16 @@ Step	Leg1_Source_Location							Leg1_Type								Leg1_Quantity					Leg1_Destinat
 - Encode/decode message structures
 - Example for each interaction
 
-#### 4. Privacy for Entities
+#### 4. Data and Identity Protection for Entities
 
 #### 5. Guidelines for Extending
 
 #### 6. References
+
+- "Protocol buffers are a language-neutral, platform-neutral extensible mechanism for serializing structured data." 	https://developers.google.com/protocol-buffers/ Accessed 2016-06-28.
+
+- "Protocol Buffers Version 3 Language Specification." https://developers.google.com/protocol-buffers/docs/reference/proto3-spec/ Accessed 2016-06-28.
+
+- Suggested reference model for semantics and definitions of types of errors - "Error Handling." http://www.grpc.io/docs/guides/error.html Accessed 2016-06-28.
+
+- "IP multicast." From Wikipedia, the free encyclopedia. https://en.wikipedia.org/w/index.php?title=IP_multicast&oldid=721325368  Accessed 2016-06-28.
