@@ -8,6 +8,10 @@ Delivery versus payment, or <b>DVP</b>, is a common form of settlement for secur
 
 ## Section 2 - User Stories
 
+During the settlement process, obligations incurred during the trading process are met. Specifically, the physical delivery and/or book-keeping transfers of securities and of cash agreed to during trading occurs.
+
+In this example, Alice and Bob have previously agreed to trade securities for cash. They have agreed to settle the trade via DvP on the ledger. They have put these items of value—​the securities and the cash—​onto the ledger through Trent, a mutually-trusted third-party custodian
+
 | User | As a . . . | Wants to . . . | Because . . .|
 |---|---|---|---|
 | Alice | Seller of Securities | Sell securities for cash in a contingent all-or-nothing exchange | She wants to minimize the risk that she delivers the agreed-upon securities into Bob's account but he fails to transfer the agreed-upon cash into her account |
@@ -39,7 +43,7 @@ The table below shows a sequence of to support the user stories defined above:
 | Sequence | Leg1_Source_Location | Leg1_Type | Leg1_Quantity | Leg1_Destination_Location | Leg2_Source_Location | Leg2_Type | Leg2_Quantity | Leg2_Destination_Location | Signatories_to_Transfer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Foreign Key of Bob's Off-Ledger Cash Account with Trent | Foreign Key of Bob's Off-Ledger Funding Transaction with Trent | Foreign Key of Bob's Off-Ledger Quantity | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | USD | 10,000,000.00 | Bob's_On-Ledger_Location | Bob, Trent |
-| 2 | Foreign Key of Alice's Off-Ledger Securities Account with Trent | Foreign Key of Alice's Off-Ledger Funding Transation with Trent | Foreign Key of Alice's Off-Ledger Quantity | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | T-BILL | 10 | Alice's_On-Ledger_Location | Alice, Trent |
+| 2 | Foreign Key of Alice's Off-Ledger Securities Account with Trent | Foreign Key of Alice's Off-Ledger Funding Transaction with Trent | Foreign Key of Alice's Off-Ledger Quantity | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | T-BILL | 10 | Alice's_On-Ledger_Location | Alice, Trent |
 | 3 | Alice's_On-Ledger_Location | T-BILL | 10 | Bob's_On-Ledger_Location | Bob's_On-Ledger_Location | USD | 10,000,000.00 | Alice's_on-ledger_location | Alice, Bob, Trent |
 | 4 | Alice's_On-Ledger_location | USD | 10,000,000.00 | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_TYPE_FLAG | 10,000,000.00 | Foreign Key of Alice's Cash Account with Trent | Alice, Trent |
 | 5 | Bob's_On-Ledger_Location | T-BILL | 10 | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_TYPE_FLAG | 10 | Foreign Key of Bob's Off-Ledger Securities Account with Trent | Bob, Trent |
@@ -57,10 +61,10 @@ The following are a set of high-level set of requirements:
  * Exists on and only on the ledger
  * Has a
      * Unique reference ID
-	 * Quantity
-	 * Type
-	 * Source location
-  * Target location
+     * Quantity
+     * Type
+     * Source location
+     * Target location
 
 * Transferrable Item
  * Is either a tokenized representation of an item of value for transfer or is the item of value itself
@@ -89,7 +93,7 @@ The following are a set of high-level set of requirements:
 
 On-ledger certainty means an agreed-to, point-in-time record of which securities and cash are in which locations and in what amounts as well as status of in-flight transfers.
 
-Alice, Bob and Trent are users of the ledger. They are parties to the DvP transfers taking place.  They require on-ledger certainity in order to
+Alice, Bob and Trent are users of the ledger. They are parties to the DvP transfers taking place.  They require on-ledger certainty in order to
  * Avoid on-ledger settlement failures
  * To keep their interdependent off-ledger business activities in sync with their on-ledger activities
 
@@ -99,7 +103,7 @@ That certainty allows them to avoid both on-ledger and off-ledger:
  * Failures to make payments
  * Unnecessarily held-idle cash or securities
 
-They must be able to discover and/or be informed with certainty of the state of the processing of transfers.  That is the case for both in-flight transfers and completed and/or rejected transfers. Therefore, transfers cannot remain in indeterminant states for unpredicatable amounts of time. Silent failure of a transfer, for example, is also not acceptable.
+They must be able to discover and/or be informed with certainty of the state of the processing of transfers.  That is the case for both in-flight transfers and completed and/or rejected transfers. Therefore, transfers cannot remain in in-determinant states for unpredictable amounts of time. Silent failure of a transfer, for example, is also not acceptable.
 
 <b> Guarantees of processing once and only once </b>
 
