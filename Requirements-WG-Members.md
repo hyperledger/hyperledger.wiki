@@ -21,6 +21,7 @@ Requirements WG Members:
 |Ari Mutanen	                      |Altoros                      |
 |Mark Parzygnat                       |IBM                          |
 |Oleg Abdrashitov *                   |Altoros                      |
+|Jeremy Sevareid                      |Independent                  |
 
 \* _Leader_
 
