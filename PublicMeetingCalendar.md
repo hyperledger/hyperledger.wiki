@@ -5,7 +5,7 @@ Please join the meeting from your computer, tablet or smartphone at: https://www
 You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
 
 **Requirements WG**  
-Contact Patrick Holmes, Intel  
+Contact: Oleg Abdrashitov, Altoros  
 Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from here: https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB  
 Meeting number: 196 738 789  
@@ -13,7 +13,7 @@ Audio Connection:  +1-415-655-0001 US TOLL
 Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/support
 
 **Hyperledger Project - Fabric Technical Planning**  
-Contact:  Binh Nguyen  
+Contact: Binh Nguyen, IBM  
 Every Monday, 10:00 am ET | 1 hr  
 https://meetings.webex.com/collabs/meetings/join?uuid=M7ME8OZ0FX8ZY45U79CEWHFSOD-9VIB  
 Meeting number: 195 533 376  
@@ -21,7 +21,6 @@ Audio Connection:  +1-415-655-0001 US TOLL
 Access code: 195 533 376  
 
 **Hyperledger Arch WG Biweekly meeting**    
-
 Contact: Ram Jagadeesan, Cisco  
 Next call 8 June 2016, 9 AM PT (noon ET)  
 Meetings every other week (25 May, 8 June, 22 June) alternating with Identity WG
@@ -47,11 +46,11 @@ Regular meetings every other week (13 July, 27 July) alternating with Architectu
 Google Docs Shared Notes for meetings at: https://docs.google.com/document/d/1nVkjhSlghjc4KFWEYDU2B0ztWCFh1CK8a7VmqwFsnKY/edit?usp=sharing
  
 **Hyperledger Protocol WG  Weekly meeting**    
-Contact: Binh Nguyen
-Every Tuesday, 10:00 am ET | 1 hr  
+Contact: Binh Nguyen, IBM  
+Every Tuesday, 10:00 AM (Eastern Time, UTC-05:00) for 1 hr  
 Join Google Hangout from slack channel #protocol  
-Working document: https://github.com/hyperledger/hyperledger/wiki/Protocol
-
+Or directly via https://hangouts.google.com/hangouts/_/event/c5kp9mr44v81lqghhq02enl1pn8  
+Working document: https://github.com/hyperledger/hyperledger/wiki/Protocol  
 
 ## One-off Meetings  
 None  
