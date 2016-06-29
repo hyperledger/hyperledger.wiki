@@ -35,18 +35,18 @@ In order to clarify the business process scope of the DvP use case, the followin
 
 Each DvP has two legs. Each leg is a transfer of a quantity of cash or securities from one location to another.  The two legs of a single DvP are processed as one - a single, indivisible atomic step. If and only if both legs are valid, do they go through. If either is invalid, then neither is applied.
 
-The table below shows a sequence of to support the user stories defined above:
+The table below shows a sequence of in-order steps to support the user stories defined above. It can be summarized as:
  * Steps 1,2 - Alice and Bob fund their on-ledger locations through DvPs that Trent attests to.
  * Step 3 - The all-or-nothing exchange of Alice's on-ledger securities for Bob's on-ledger cash occurs.
  * Step 4,5 - Alice and Bob withdraw their on-ledger locations through DvPs that Trent attests to.
 
-| Sequence | Leg1_Source_Location | Leg1_Type | Leg1_Quantity | Leg1_Destination_Location | Leg2_Source_Location | Leg2_Type | Leg2_Quantity | Leg2_Destination_Location | Signatories_to_Transfer |
+| # | Leg1 Source Location | Leg1 Type | Leg1 Quantity | Leg1 Destination Location | Leg2 Source Location | Leg2 Type | Leg2 Quantity | Leg2 Destination Location | Signatories to Transfer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Foreign Key of Bob's Off-Ledger Cash Account with Trent | Foreign Key of Bob's Off-Ledger Funding Transaction with Trent | Foreign Key of Bob's Off-Ledger Quantity | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | USD | 10,000,000.00 | Bob's_On-Ledger_Location | Bob, Trent |
-| 2 | Foreign Key of Alice's Off-Ledger Securities Account with Trent | Foreign Key of Alice's Off-Ledger Funding Transaction with Trent | Foreign Key of Alice's Off-Ledger Quantity | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | T-BILL | 10 | Alice's_On-Ledger_Location | Alice, Trent |
-| 3 | Alice's_On-Ledger_Location | T-BILL | 10 | Bob's_On-Ledger_Location | Bob's_On-Ledger_Location | USD | 10,000,000.00 | Alice's_on-ledger_location | Alice, Bob, Trent |
-| 4 | Alice's_On-Ledger_location | USD | 10,000,000.00 | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_TYPE_FLAG | 10,000,000.00 | Foreign Key of Alice's Cash Account with Trent | Alice, Trent |
-| 5 | Bob's_On-Ledger_Location | T-BILL | 10 | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_LOCATION_FLAG | OFF_LEDGER_TYPE_FLAG | 10 | Foreign Key of Bob's Off-Ledger Securities Account with Trent | Bob, Trent |
+| 1 | Foreign Key of Bob's Off-Ledger Cash Account with Trent | Foreign Key of Bob's Off-Ledger Funding Transaction with Trent | Foreign Key of Bob's Off-Ledger Quantity | OFF LEDGER LOCATION FLAG | OFF LEDGER LOCATION FLAG | USD | 10,000,000.00 | Bob's On-Ledger Location | Bob, Trent |
+| 2 | Foreign Key of Alice's Off-Ledger Securities Account with Trent | Foreign Key of Alice's Off-Ledger Funding Transaction with Trent | Foreign Key of Alice's Off-Ledger Quantity | OFF LEDGER LOCATION FLAG | OFF LEDGER LOCATION FLAG | T-BILL | 10 | Alice's On-Ledger_Location | Alice, Trent |
+| 3 | Alice's On-Ledger Location | T-BILL | 10 | Bob's On-Ledger Location | Bob's On-Ledger Location | USD | 10,000,000.00 | Alice's On-ledger location | Alice, Bob, Trent |
+| 4 | Alice's On-Ledger location | USD | 10,000,000.00 | OFF LEDGER LOCATION FLAG | OFF LEDGER LOCATION FLAG | OFF LEDGER TYPE FLAG | 10,000,000.00 | Foreign Key of Alice's Cash Account with Trent | Alice, Trent |
+| 5 | Bob's On-Ledger Location | T-BILL | 10 | OFF LEDGER LOCATION FLAG | OFF LEDGER LOCATION FLAG | OFF LEDGER TYPE FLAG | 10 | Foreign Key of Bob's Off-Ledger Securities Account with Trent | Bob, Trent |
 
 ### Business Requirements
 
@@ -61,9 +61,9 @@ The following are a set of high-level set of requirements:
  * Exists on and only on the ledger
  * Has a
      * Unique reference ID
+     * Source location
      * Quantity
      * Type
-     * Source location
      * Target location
 
 * Transferrable Item
@@ -74,7 +74,7 @@ The following are a set of high-level set of requirements:
 		 * As in type of fiat currency
 			 * e.g., ISO 4217 Currency code such as USD or CHF
 		 * As in type of security / financial instrument
-			 * UID for this is harder, separate challenge
+			 * UID for this is harder, separate out-of-scope-for-now challenge
 
 * Location
  * Is associated with one and only one type of transferrable item
