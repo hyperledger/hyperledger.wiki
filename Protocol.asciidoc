@@ -114,3 +114,10 @@ Step	Leg1_Source_Location							Leg1_Type								Leg1_Quantity					Leg1_Destinat
 - Suggested reference model for semantics and definitions of types of errors - "Error Handling." http://www.grpc.io/docs/guides/error.html Accessed 2016-06-28.
 
 - "IP multicast." From Wikipedia, the free encyclopedia. https://en.wikipedia.org/w/index.php?title=IP_multicast&oldid=721325368  Accessed 2016-06-28.
+
+- "Augmented BNF for Syntax Specifications: ABNF". Crocker & Overell. RFC 5234. https://tools.ietf.org/html/rfc5234  Accessed 2016-07-05. Potentially useful for formal grammar syntax definitions meant to minimize potential for ambiguity.
+
+- "ISO 15022 Data Field Dictionary" International Organization for Standardization. http://www.iso15022.org/  Accessed 2016-07-05.  Potentially useful example for semantic meaning of business layer message fields.
+
+- "Technical Resources / Specifications" FIX Trading Community. http://www.fixtradingcommunity.org/pg/structure/tech-specs/fix-protocol%20  Accessed 2016-07-05.  Potentially useful example for splitting out of protocol layers (e.g., application, presentation, session) and for concerns (e.g., possible duplicates/resends) and for semantic meanings for business layer messages.
+
