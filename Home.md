@@ -25,3 +25,5 @@ Projects
 [Calendar of Public Meetings](https://github.com/hyperledger/hyperledger/wiki/PublicMeetingCalendar)
 
 [Community tools](https://github.com/hyperledger/hyperledger/wiki/CommunityTools)
+
+[Frequently-Asked-Questions, or FAQ](https://github.com/hyperledger/hyperledger/wiki/Frequently-Asked-Questions-(FAQ))
