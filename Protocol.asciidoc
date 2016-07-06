@@ -55,8 +55,10 @@ Step	Leg1_Source_Location							Leg1_Type								Leg1_Quantity					Leg1_Destinat
 This conforms to contract law and will describe any transaction in any from of value, with any number of equilateral participants.
 
 Selling stock:
+----
 I Offer 1000 shares of IBM stock
 My Terms 2000 Great Britain Pounds
+----
 
 Buying stock:
 I Offer 2000 Great Britain Pounds
