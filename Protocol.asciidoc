@@ -56,82 +56,89 @@ This conforms to contract law and will describe any transaction in any from of v
 
 Selling stock:
 ----
-I Offer 1000 shares of IBM stock
-My Terms 2000 Great Britain Pounds
+CommerceID     EventType     Description
+MyID           Offer         1000 shares of IBM stock
+MyID           Terms         2000 Great Britain Pounds
 ----
 
 Buying stock:
-I Offer 2000 Great Britain Pounds
-My Terms 1000 shares of IBM stock
+----
+CommerceID     EventType     Description
+MyID           Offer         2000 Great Britain Pounds
+MyID           Terms         1000 shares of IBM stock
+----
 
 NOTE: the structure of both the Selling and Buying is identical.
 
 The Offer & Terms are separate events in what I term a "transaction stack".  A legal offer does not exist until the Terms event.  Alternative "Terms" are allowed, to accept other forms of value.  
 
-A matching Offer would look like this:
-You Offer 2000 Great Britain Pounds
-Your Terms 1000 shares of IBM stock
+A matching Offer:
+----
+CommerceID     EventType     Description
+YourID         Offer         2000 Great Britain Pounds
+Your           Terms         1000 shares of IBM stock
 OR
-You Accept
-
+YourID         Accept
+----
 That creates a legal binding contract.
 
-I Deliver 1000 shares of IBM stock
-You Deliver 2000 Great Britain Pounds
+----
+CommerceID     EventType     Description
+MyID           Deliver       1000 shares of IBM stock
+YourID         Deliver       2000 Great Britain Pounds
+----
 
-This completes the contract.  Negotiation and settlement.  It's an audit trail and a complete description of the transaction.  The events can easily be rolled up into any accounting structure.
+This completes the contract, including negotiation and settlement.  It's an audit trail and a complete description of the transaction.  The events can easily be rolled up into any accounting structure or displayed as a real-time exchange with Bid/Ask.
 
-Five columns:
-TransactionID
-CommerceID
-EventType
-Description
-EventTime
 
 One UI for this transaction flow could be called a Contract Scripting Language (CSL).  
 
 An example of a 3-party equilateral contract:
 
 Scenario:
+----
 Andrew has Dollars and wants Yen.
 Matthew has British Pounds and wants Dollars.
 Since we have non-matching value, we advertise on Bank of England's settlement book and also market it on Forex.
 Bank of Japan sees the opportunity and translates the value.
+----
 
 Contract script:
-Andrew Offer 2,000 USD
-Andrew Terms 200,000 JPY
-Computer Notice "this is a legal binding offer from Andrew"
+----
+CommerceID     EventType     Description
+Andrew         Offer        2,000 USD
+Andrew         Terms 200,000 JPY
+Computer       Notice       "This is a legal binding offer from Andrew."
 
-Matthew Offer 1,500 GBP
-Matthew Terms 2,000 USD
-Computer Notice "this is a legal binding offer from Matthew"
+Matthew        Offer        1,500 GBP
+Matthew        Terms        2,000 USD
+Computer       Notice       "This is a legal binding offer from Matthew."
 
-Andrew Terms 210,000 JPY
-Andrew Counter
-Computer Notice "Terms-value change from Andrew"
+Andrew         Terms        210,000 JPY
+Andrew         Counter
+Computer       Notice       "Terms-value change from Andrew."
 
-Matthew Terms-Advertise Bank of England
-Matthew Counter
+Matthew        Terms-Advertise Bank of England
+Matthew        Counter
 
-Andrew Terms-Advertise Forex
-Andrew Terms-Advertise Bank of England
-Andrew Counter
+Andrew         Terms-Advertise Forex
+Andrew         Terms-Advertise Bank of England
+Andrew         Counter
 
-Bank of Japan Offer 210,000 JPY
-Bank of Japan Terms 1,500 GBP
-Computer Notice "this is 3-party equilateral contract"
+Bank of Japan  Offer           210,000 JPY
+Bank of Japan  Terms           1,500 GBP
+Computer       Notice          "this is 3-party equilateral contract"
 
-Andrew Deliver 2,000 USD
-Matthew Deliver 1,500 GBP
-Bank of Japan Deliver 210,000 JPY
-Computer Notice "contract complete"
+Andrew         Deliver         2,000 USD
+Matthew        Deliver         1,500 GBP
+Bank of Japan  Deliver         210,000 JPY
+Computer       Notice          "contract complete"
 
-Andrew Complete
-Matthew Complete
-Bank of Japan Complete
-
-Note:  Computer is performing as the lawyer above.  This introduces the idea of Computer as a legal entity.
+Andrew         Complete
+Matthew        Complete
+Bank of Japan  Complete
+----
+Note:  Computer is performing as the lawyer above.  This introduces the idea of Computer as a legal entity.  If one creates a contract creating a currency as above, the Computer enters into a contract with a Human with specific Terms, such as the Human must keep the computer running and the Computer must keep the ledger.
 
 
 #### 2. Protocol Architecture
