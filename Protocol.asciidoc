@@ -50,6 +50,88 @@ Step	Leg1_Source_Location							Leg1_Type								Leg1_Quantity					Leg1_Destinat
 5	Bob's_On-Ledger_Location						T-BILL									10						OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_LOCATION_FLAG	OFF_LEDGER_TYPE_FLAG	10		Foreign Key of Bob's Off-Ledger Securities Account with Trent	Bob, Trent
 ----
 
+#### 1.3 Proposed Transaction Flow - Andrew Bransford Brown
+
+This conforms to contract law and will describe any transaction in any from of value, with any number of equilateral participants.
+
+Selling stock:
+I Offer 1000 shares of IBM stock
+My Terms 2000 Great Britain Pounds
+
+Buying stock:
+I Offer 2000 Great Britain Pounds
+My Terms 1000 shares of IBM stock
+
+NOTE: the structure of both the Selling and Buying is identical.
+
+The Offer & Terms are separate events in what I term a "transaction stack".  A legal offer does not exist until the Terms event.  Alternative "Terms" are allowed, to accept other forms of value.  
+
+A matching Offer would look like this:
+You Offer 2000 Great Britain Pounds
+Your Terms 1000 shares of IBM stock
+OR
+You Accept
+
+That creates a legal binding contract.
+
+I Deliver 1000 shares of IBM stock
+You Deliver 2000 Great Britain Pounds
+
+This completes the contract.  Negotiation and settlement.  It's an audit trail and a complete description of the transaction.  The events can easily be rolled up into any accounting structure.
+
+Five columns:
+TransactionID
+CommerceID
+EventType
+Description
+EventTime
+
+One UI for this transaction flow could be called a Contract Scripting Language (CSL).  
+
+An example of a 3-party equilateral contract:
+
+Scenario:
+Andrew has Dollars and wants Yen.
+Matthew has British Pounds and wants Dollars.
+Since we have non-matching value, we advertise on Bank of England's settlement book and also market it on Forex.
+Bank of Japan sees the opportunity and translates the value.
+
+Contract script:
+Andrew Offer 2,000 USD
+Andrew Terms 200,000 JPY
+Computer Notice "this is a legal binding offer from Andrew"
+
+Matthew Offer 1,500 GBP
+Matthew Terms 2,000 USD
+Computer Notice "this is a legal binding offer from Matthew"
+
+Andrew Terms 210,000 JPY
+Andrew Counter
+Computer Notice "Terms-value change from Andrew"
+
+Matthew Terms-Advertise Bank of England
+Matthew Counter
+
+Andrew Terms-Advertise Forex
+Andrew Terms-Advertise Bank of England
+Andrew Counter
+
+Bank of Japan Offer 210,000 JPY
+Bank of Japan Terms 1,500 GBP
+Computer Notice "this is 3-party equilateral contract"
+
+Andrew Deliver 2,000 USD
+Matthew Deliver 1,500 GBP
+Bank of Japan Deliver 210,000 JPY
+Computer Notice "contract complete"
+
+Andrew Complete
+Matthew Complete
+Bank of Japan Complete
+
+Note:  Computer is performing as the lawyer above.  This introduces the idea of Computer as a legal entity.
+
+
 #### 2. Protocol Architecture
 
 *Layers*
