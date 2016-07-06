@@ -52,7 +52,7 @@ Step	Leg1_Source_Location							Leg1_Type								Leg1_Quantity					Leg1_Destinat
 
 #### 1.3 Proposed Transaction Flow - Andrew Bransford Brown
 
-This conforms to contract law and will describe any transaction in any from of value, with any number of equilateral participants.
+This conforms to contract law and will describe any transaction in any form of value, with any number of equilateral participants.
 
 Selling stock:
 ----
