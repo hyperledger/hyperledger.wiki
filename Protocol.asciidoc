@@ -138,7 +138,8 @@ Andrew         Complete
 Matthew        Complete
 Bank of Japan  Complete
 ----
-Note:  Computer is performing as the lawyer above.  This introduces the idea of Computer as a legal entity.  If one creates a contract creating a currency as above, the Computer enters into a contract with a Human with specific Terms, such as the Human must keep the computer running and the Computer must keep the ledger.
+
+NOTE: Computer is performing as the lawyer above.  This introduces the idea of Computer as a legal entity.  If one creates a contract creating a currency as above, the Computer enters into a contract with a Human with specific Terms, such as the Human must keep the computer running and the Computer must keep the ledger.
 
 
 #### 2. Protocol Architecture
