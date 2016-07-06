@@ -127,12 +127,12 @@ Andrew         Counter
 
 Bank of Japan  Offer           210,000 JPY
 Bank of Japan  Terms           1,500 GBP
-Computer       Notice          "this is 3-party equilateral contract"
+Computer       Notice          "This is a 3-party equilateral contract between Andrew, Matthew, and Bank of Japan."
 
 Andrew         Deliver         2,000 USD
 Matthew        Deliver         1,500 GBP
 Bank of Japan  Deliver         210,000 JPY
-Computer       Notice          "contract complete"
+Computer       Notice          "Contract complete"
 
 Andrew         Complete
 Matthew        Complete
