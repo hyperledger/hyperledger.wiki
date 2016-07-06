@@ -105,18 +105,18 @@ Bank of Japan sees the opportunity and translates the value.
 
 Contract script:
 ----
-CommerceID     EventType     Description
-Andrew         Offer        2,000 USD
-Andrew         Terms 200,000 JPY
-Computer       Notice       "This is a legal binding offer from Andrew."
+CommerceID     EventType       Description
+Andrew         Offer           2,000 USD
+Andrew         Terms           200,000 JPY
+Computer       Notice          "This is a legal binding offer from Andrew."
 
-Matthew        Offer        1,500 GBP
-Matthew        Terms        2,000 USD
-Computer       Notice       "This is a legal binding offer from Matthew."
+Matthew        Offer           1,500 GBP
+Matthew        Terms           2,000 USD
+Computer       Notice          "This is a legal binding offer from Matthew."
 
-Andrew         Terms        210,000 JPY
+Andrew         Terms           210,000 JPY
 Andrew         Counter
-Computer       Notice       "Terms-value change from Andrew."
+Computer       Notice          "Terms-value change from Andrew."
 
 Matthew        Terms-Advertise Bank of England
 Matthew        Counter
