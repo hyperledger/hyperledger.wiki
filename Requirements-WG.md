@@ -1,7 +1,5 @@
 ## Meetings:
 
-Monday July 4 meeting is canceled due to the US holiday.
-
 Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
 Meeting number: 196 738 789  
@@ -130,6 +128,7 @@ The following list of use cases draws upon the Beyond Bitcoin graphic accompanyi
 
 ## Status updates
 
+* [2016-Jun-27](Requirements-WG-Status-2016-Jun-27)
 * [2016-Jun-20](Requirements-WG-Status-2016-Jun-20)
 * [2016-Jun-13](Requirements-WG-Status-2016-Jun-13)
 * [2016-Jun-06](Requirements-WG-Status-2016-Jun-06)
