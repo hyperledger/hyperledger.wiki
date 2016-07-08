@@ -109,7 +109,7 @@ They must be able to discover and/or be informed with certainty of the state of 
 
 It is necessary to provide on-ledger certainty in the face of standard distributed processing challenges (For example: network timeouts, partial success, partial failure, rollback, distributed denial of service (DDOS), failovers, restarts, rogue validator nodes, security breaches, possible duplicate messages sent/received.)
 
-<b> Throughtput, Latency and Scalability </b>
+<b> Throughput, Latency and Scalability </b>
 
 In order to provide on-ledger certainty, guarantees of bounded processing times are required. In addition, clarity is required for what happens to in-flight transfers when these guarantees are breached in general, and what happened to specific in-flight transfers in question.
 
@@ -119,9 +119,50 @@ These SLAs are typically expressed in terms of throughput, latency, volume and s
 |---|---|---|---|---|---|---|
 |TBD|TBD|TBD|TBD|TBD|TBD|TBD|
 
-### Data Protection
+### Data Protection and Record Retention
 
-* TBD
+The user stories above assume an Over-The-Counter (OTC) trade between a pair of broker/dealers and a separate custodian. This is a simplfying assumption, recognizing that variations, complications and caveats exist based upon line of business, local market, security type, actor, role and regulatory jurisdictions.
+
+Likewise, for purposes of data protection and record retention requirements, a simplified proxy is used. This is based upon a reading of the United States' Federal Government's Securities and Exchange Commission's 2003 interpretation of the 1934 Exchange Act law and associated Rules 17a-3, 17a-4 as it applies to electronic record keeping.
+
+To enable regulators to monitor broker/dealers' compliance with laws, a comprehensive record of each individual securities transaction and the securities business in general must be preserved and made available.
+
+* Which business records are stored?
+     * "Trade blotters, asset and liability ledgers, income ledgers, customer account ledgers, securities records, order tickets, trade confirmations, trial balances, and various employment related documents"
+
+* What record types and structures?
+     * Not just the settlement records outlined above, but derived positions and balances as-of points in time
+     * Linkages of those post-trade settlement records out to the broader comprehensive record of each trade being settled and the securities business in general that they take place within. These make take the form of structured data, documents and even emails.
+
+* How long must records be kept around?
+     * Not forever. Records have retention periods that vary (e.g., by type of record, player involved, asset class).
+     * The retention periods themselves can change over time if, for example, a law or rule changes.
+     * The retention period for specific records can change if, for example, a court subpoena is issued.
+     * Individual records have expiry dates. It is "prudent to default to permanent" and then allow for disposal later. To provide the individual expiry dates, a timestamp for the required period of retention the information placed on such electronic storage medium. Note that this suggests an agreed-upon timestamp on each record on the chain.
+
+* Stored in what?
+     * Whether electronic or otherwise, the storage medium/system must protect record integrity.
+
+* What record integrity controls are necessary?
+     * Is it enough to protect record integrity with access controls and tamper-evident controls? No, those controls are not acceptable in and of themselves. This suggests, for example, that permissioned networks are not sufficient.
+     * Instead (although not necessarily in lieu of), the records must be recorded in a "non-rewriteable, non-eraseable format". That is, the records once written cannot be overwritten, erased or altered during their retention period. Furthermore, this protective feature must be irremovable. This may have implications for code forks, chain forks, etc.
+     * In addition, the storage medium/system must perform ongoing integrity self-checks to automatically verify quality and accuracy of the recording process.
+
+* Where should the records be stored?
+     * Onsite and with an offsite duplicate. This suggests, for example, that valditor nodes cannot all be in one physical location.
+
+* Which copies of the records need to be accessible?
+     * Both the onsite and offsite copies need to be accessible.
+
+* In what format?
+     * "Serialize the original and, if applicable, duplicate units of storage media"
+     * Downloadable / exportable records and indices of those records.
+
+* How quickly must records be made accessible to authorized parties?
+     * In some cases, "immediate." In other cases, "non-immediate". For example, the records may need to be immediately accessible online for the first six months and then non-immediately available (e.g., retrieved from cold storage) for the following two years. 
+
+* By whom?
+     * Government regulators, self-regulatory organizations the broker/dealer belongs to, auditors, the broker/dealer themselves and, in some cases, customers (e.g., copy of confirmations).
 
 ### Assumptions
 
@@ -189,6 +230,8 @@ These complexities may be addressed in other use cases at a later date.
 * ["Alice and Bob"](https://en.wikipedia.org/wiki/Alice_and_Bob), Wikipedia, accessed 2016-06-06
 
 * Wikipedia contributors, "Demat account," Wikipedia, The Free Encyclopedia, https://en.wikipedia.org/w/index.php?title=Demat_account&oldid=727219109 (accessed June 29, 2016).
+
+* SECURITIES AND EXCHANGE COMMISSION, "SEC Interpretation: Electronic Storage of Broker-Dealer Records - 17 CFR Part 241 - Release No. 34-47806", https://www.sec.gov/rules/interp/34-47806.htm (accessed 2016-07-08).
 
 ## Glossary/Appendices
 
