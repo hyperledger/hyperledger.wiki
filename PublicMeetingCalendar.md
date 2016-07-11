@@ -13,25 +13,24 @@ You can also dial in using your phone. United States (toll-free): 1 877 309 2070
 
 Requirements WG
 --------------- 
-Contact: Oleg Abdrashitov, Altoros  
 Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from here: https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB  
 Meeting number: 196 738 789  
 Audio Connection:  +1-415-655-0001 US TOLL  
 Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/support
+Contact: Oleg Abdrashitov, Altoros  
 
 Hyperledger Project - Fabric Technical Planning
 -----------------------------------------------  
-Contact: Binh Nguyen, IBM  
 Every Monday, 10:00 am ET | 1 hr  
 https://meetings.webex.com/collabs/meetings/join?uuid=M7ME8OZ0FX8ZY45U79CEWHFSOD-9VIB  
 Meeting number: 195 533 376  
 Audio Connection:  +1-415-655-0001 US TOLL  
 Access code: 195 533 376  
+Contact: Binh Nguyen, IBM  
 
 Hyperledger Arch WG Biweekly meeting
 ------------------------------------   
-Contact: Ram Jagadeesan, Cisco  
 Next call 8 June 2016, 9 AM PT (noon ET)  
 Meetings every other week (25 May, 8 June, 22 June) alternating with Identity WG
 Join WebEx meeting https://cisco.webex.com/ciscosales/j.php?MTID=mf70b3eb75944d925b2967da2244650d2  
@@ -42,6 +41,7 @@ Join by phone
 +1-866-432-9903 Call-in toll-free number (US/Canada)  
 Access code: 208 983 747  
 Numeric meeting password: 86620926  
+Contact: Ram Jagadeesan, Cisco  
 
 Hyperledger Identity WG Biweekly Meeting
 ----------------------------------------   
@@ -73,11 +73,11 @@ Contact: Christopher Allen, Blockstream [<ChristopherA@Blockstream.com>](mailto:
 
 Hyperledger Protocol WG Weekly meeting
 --------------------------------------
-Contact: Binh Nguyen, IBM  
 Every Tuesday, 10:00 AM (Eastern Time, UTC-05:00) for 1 hr  
 Join Google Hangout from slack channel #protocol  
 Or directly via https://hangouts.google.com/hangouts/_/event/c5kp9mr44v81lqghhq02enl1pn8  
 Working document: https://github.com/hyperledger/hyperledger/wiki/Protocol  
+Contact: Binh Nguyen, IBM  
 
 Meeting Proposals
 =================
