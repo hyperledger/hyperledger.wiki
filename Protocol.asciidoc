@@ -144,22 +144,25 @@ NOTE: Computer is performing as the lawyer above.  This introduces the idea of C
 
 #### 2. Protocol Architecture
 
-*Layers*
+##### Layers
 
-- TCP/HTTP2/GRPC/BCP - Application
-- It is critical to identify separation of duties among layers. This will assist with, for example, evaluating whether or not an alternative transport might be possible such as message queues (MQ), publish-subscribe (pub-sub) or multi-cast over UDP.
+It is critical to identify separation of duties among layers. This will assist with, for example, evaluating whether or not an alternative transport might be possible such as message queues (MQ), publish-subscribe (pub-sub) or multi-cast over UDP.
 
-*Encoding*
+###### Messaging
 
-- Protobuf  
+Messaging portion of the specification should include both message flows and message definitions (fields and types). Depending on the definition language we choose, it may also specify encoding (e.g. if protobuf format is used). Eventually, we may consider using a more formal definition language for this, such as ABNF (RFC5234).
 
-*Interface Definition Language*
+###### Encoding
+	
+Message encoding specification should describe unambiguously the types of data used in all messages. It may also define the format of the data on the wire, assuming this format is not dictated by the choice of transport.
 
-- Protobuf  
+###### Transport
 
-*Types of Errors*
+Transport is responsible for communicating encoded messages among the participants. Communication may be over: network, inter-process, inter-thread. Some transports require specific encoding to be used, e.g. gRPC uses protobuf.
 
-- gprc-style  
+##### Types of Errors
+
+- gRPC-style
 
 #### 2.1. Messaging Model
 - Request/Response
