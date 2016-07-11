@@ -1,5 +1,8 @@
 Please post project proposals as Google docs that are visible and commentable by all with link and link here with date.
 
+2016-07-01 - Onchain Antshares Incubation Project [Proposal]
+(https://docs.google.com/document/d/1YREnLFarWpYZnmWAuJrO7PHoy9iK9d3XFWGXVRdFo1c/edit?usp=sharing)
+
 2016-06-22 - Hyperledger Release Taxonomy [v0.1](https://docs.google.com/document/d/1u9pt-bXeOXefYBB1uYE6M-D6CtmkC1lGCjmicSlZgVA/edit)
 
 2016-06-02 - Hyperledger Improvement Project: _**Chaintool**_ [Proposal](https://docs.google.com/document/d/1CeUpHt9tHhwuQtBcmXMHBIQJ6XnkmU733zimvuyXkZo/edit?usp=sharing)
