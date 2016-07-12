@@ -183,7 +183,7 @@ Transport is responsible for communicating encoded messages among the participan
 
 #### 3.2. Message Types
 - Handshake
-- Synch
+- Synchronization
 - Transaction
 ```
 message Transaction {
