@@ -209,19 +209,21 @@ message Hello {
 - Synchronization
 - Transaction
 ```
-message Transaction {
+
+// A transaction proposal
+message Proposal {
 
     // A version for identifying the format of this transaction
     int32 version = 1;
 
     // The ID of the peer that submitted this transaction
-    bytes submittingPeerID = 2;
+    bytes peerID = 2;
 
-    // The ID of the client that sent this transaction to the submitting peer
-    bytes clientID = 3;
+    // An ID indicating the originator of this transaction
+    bytes onBehalfOf = 3;
 
-    // The ID of the contract associated with this transaction
-    bytes contractID = 4;
+    // Indicate delivery address of this transaction, such as a contract or account
+    bytes deliverTo = 4;
 
     // The payload of the transaction
     bytes payload = 5;
@@ -232,12 +234,24 @@ message Transaction {
     // Certificate associated with this transaction
     bytes certificate = 7;
 
-    // Signature associated with this transaction
+    // The signature of the submitter of this transaction
     bytes signature = 8;
 
     // Nonce for this transaction
     bytes nonce = 9;
 
+}
+
+// The transaction to be included in a block
+message Transaction {
+
+    // The original transaction proposal
+    Proposal proposal = 1;
+
+    // Signatures validating this proposal
+    bytes signature = 2;
+
+    // TODO - additional data
 }
 ```
 - Consensus
