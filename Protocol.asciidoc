@@ -185,6 +185,37 @@ Transport is responsible for communicating encoded messages among the participan
 - Handshake
 - Synch
 - Transaction
+```
+message Transaction {
+
+    // A version for identifying the format of this transaction
+    int32 version = 1;
+
+    // The ID of the submitting peer
+    bytes submitingPeerID = 2;
+
+    // The ID of the client
+    bytes clientID = 3;
+
+    // The ID of the contract associated with this transaction
+    bytes contractID = 4;
+
+    // The payload of the transaction
+    bytes payload = 5;
+
+    // Version dependencies of this transaction
+    bytes versionDependencies = 6;
+
+    // Certificate associated with this transaction
+    bytes certificate = 7;
+
+    // Signature associated with this transaction
+    bytes signature = 8;
+
+    // Nonce for this transaction
+    bytes nonce = 9;
+}
+```
 - Consensus
 - Status codes
 
