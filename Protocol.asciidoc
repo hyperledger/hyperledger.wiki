@@ -191,10 +191,10 @@ message Transaction {
     // A version for identifying the format of this transaction
     int32 version = 1;
 
-    // The ID of the submitting peer
-    bytes submitingPeerID = 2;
+    // The ID of the peer that submitted this transaction
+    bytes submittingPeerID = 2;
 
-    // The ID of the client
+    // The ID of the client that sent this transaction to the submitting peer
     bytes clientID = 3;
 
     // The ID of the contract associated with this transaction
@@ -214,6 +214,7 @@ message Transaction {
 
     // Nonce for this transaction
     bytes nonce = 9;
+
 }
 ```
 - Consensus
