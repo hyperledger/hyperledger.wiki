@@ -1,4 +1,4 @@
-__ This is an on-going work from the Protocol Workgroup __
+__ This is an on-going work from the Protocol Workgroup. See https://github.com/hyperledger/hyperledger/wiki/PublicMeetingCalendar#hyperledger-protocol-wg-weekly-meeting for more information. __
 
 ### Blockchain Protocol
 
