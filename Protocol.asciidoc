@@ -183,6 +183,29 @@ Transport is responsible for communicating encoded messages among the participan
 
 #### 3.2. Message Types
 - Handshake
+```
+message Hello {
+    
+    // ID of the peer
+    bytes id
+
+    // Address of the peer
+    bytes address
+
+    // Type of peer
+    bytes type
+
+    // PKI ID of peer
+    bytes pkiID
+
+    // Current block hash
+    bytes currentBlockHash
+
+    // Current chain height
+    bytes chainHeight
+
+}
+```
 - Synchronization
 - Transaction
 ```
