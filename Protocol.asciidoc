@@ -187,22 +187,22 @@ Transport is responsible for communicating encoded messages among the participan
 message Hello {
     
     // ID of the peer
-    bytes id
+    bytes id = 1;
 
     // Address of the peer
-    bytes address
+    bytes address = 2;
 
     // Type of peer
-    bytes type
+    bytes type = 3;
 
     // PKI ID of peer
-    bytes pkiID
+    bytes pkiID = 4;
 
     // Current block hash
-    bytes currentBlockHash
+    bytes currentBlockHash = 5;
 
     // Current chain height
-    bytes chainHeight
+    bytes chainHeight = 6;
 
 }
 ```
