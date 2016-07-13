@@ -45,16 +45,18 @@ Contact: Ram Jagadeesan, Cisco
 
 Hyperledger Identity WG Biweekly Meeting
 ----------------------------------------   
-The Hyperledger Identity WG has a regular meetings biweekly (every other week — 13 Jul, 27 Jul, 10 Aug, 24 Aug) alternating with Architecture WG, at 12pm EDT (9am PDT) using WebEx.
+The Hyperledger Identity WG has a regular meetings biweekly (every other week — 27 Jul, 10 Aug, 24 Aug) alternating with Architecture WG, at 12pm EDT (9am PDT) using WebEx.
 
 ### Next Meeting ###
-Our next meeting will be 13 July, at 12pm EDT (9am PDT). The topic of this meeting is a followup with David Kravitz to the presentation two weeks ago on the IBM’s Membership Services architecture as used by Hyperledger Fabric. 
+Our next meeting will be 27 July, at 12pm EDT (9am PDT). The topic of this meeting is our 3rd discussion with David Kravitz over the course of July on the IBM’s Membership Services architecture as used by Hyperledger Fabric. Please ask questions in advance of our next meeting in Slack's #identity channel.
 
-The recording of the last Identity WG meeting on IBM’s Membership Services architecture as used by Hyperledger Fabric is available at:
+The recording of the 1st Identity WG meeting on IBM’s Membership Services architecture as used by Hyperledger Fabric is available at:
 https://meetings.webex.com/collabs/url/i-271A2F8IRqjuDCoiWed_-ISAS5bOQTOm-1Vi5O_GS00000
 
-The slides for this last meeting are at:
+The slides for this 1st meeting are at:
 https://www.dropbox.com/s/d4geya90fbv3kw2/Hyperledger%20Membership%20Services%20Presentation%20June%2029%202016.pdf?dl=0
+
+The recording for the 2nd meeting is available at: https://meetings.webex.com/collabs/url/Sc3lILQRtXr7MwxQW7UITCPN7EDMsVrJT9Ie4r3VjiG00000
 
 ### Meeting Details ###
 
