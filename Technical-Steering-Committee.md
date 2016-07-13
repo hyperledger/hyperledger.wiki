@@ -10,7 +10,7 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 
 **Minutes**  
 * June 30, 2016 no meeting
-* June 23, 2016 [minutes](https://drive.google.com/open?id=1U--LqHLDfOZGyYaAICbfe-P4967ak0qmEGer-iP7RMI) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MMTBnT1c1SEVkRkU)
+* June 23, 2016 [minutes](https://docs.google.com/document/d/1Daq-TA2WsTaNQBccnwz4WMbYJTRR7QRamQKQpGp6uzc/edit) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MMTBnT1c1SEVkRkU)
 * June 16, 2016 [minutes](https://drive.google.com/open?id=1U--LqHLDfOZGyYaAICbfe-P4967ak0qmEGer-iP7RMI) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MZG0yQldpM1pIbjA)
 * June 9, 2016 [minutes](https://docs.google.com/document/d/1DqaaVPlUSO8BBta7q7INzP8Ol5WoiQJ9J-9O22sr0uw/edit?usp=sharing) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MWWJ5cVRZOUhCbUU)
 * June 7, 2016 [Immersion into Gerrit](https://drive.google.com/open?id=0B42vMkapQi1MSzRjYlhfSkFRSzA)
