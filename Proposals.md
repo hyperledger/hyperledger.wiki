@@ -1,4 +1,6 @@
 Please post project proposals as Google docs that are visible and commentable by all with link and link here with date.
+2016-07-13 - Hyperledger Explorer [Proposal]
+(https://docs.google.com/document/d/1AqDmhfmAAOsQJm923xe8iPHNt0TIF79WERPiIEFGJCI/edit)
 
 2016-07-01 - Onchain Antshares Incubation Project [Proposal]
 (https://docs.google.com/document/d/1YREnLFarWpYZnmWAuJrO7PHoy9iK9d3XFWGXVRdFo1c/edit?usp=sharing)
