@@ -58,6 +58,9 @@ https://www.dropbox.com/s/d4geya90fbv3kw2/Hyperledger%20Membership%20Services%20
 
 The recording for the 2nd meeting is available at: https://meetings.webex.com/collabs/url/Sc3lILQRtXr7MwxQW7UITCPN7EDMsVrJT9Ie4r3VjiG00000
 
+The slides for the 2nd meeting are available at:
+https://www.dropbox.com/s/4my9v4uo9ynn8kf/2016-07-13_MembershipServicesInHyperledgerFabric_Part2.pdf?dl=0
+
 ### Meeting Details ###
 
 You can join the WebEx at https://meetings.webex.com/collabs/meetings/join?uuid=M13E85PQ13KWSMVJJLZ1FZ3XNX-9VIB
