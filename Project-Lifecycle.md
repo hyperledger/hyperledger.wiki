@@ -7,7 +7,7 @@ Therefore the Hyperledger Project has adopted a similar lifecycle process as fol
 Projects are in one of five possible states:
 * _Proposal_
 * _Incubation_
-* _Mature_
+* _Active_
 * _Deprecated_
 * _End of Life_
 
@@ -28,18 +28,18 @@ Approved project proposals enter into _Incubation_. For new components/modules, 
 
 Projects in _Incubation_ may overlap with one another. Entering _Incubation_ is meant to be fairly easy to allow for community exploration of different ideas.
 
-Once a project reaches a mature state, the project’s maintainers can then vote to request a graduation review by the TSC to be declared _Mature_.
+Once a project qualifies to be declared _Active_, the project’s maintainers can then vote to request a graduation review by the TSC.
 
 Projects seeking to graduate from _Incubation_ must:
 * have fully functional code base 
-* have test coverage commensurate with other mature projects
+* have test coverage commensurate with other active projects
 * have an active and diverse community of developers 
-* have a history of releases that follow the mature release process
+* have a history of releases that follow the active release process
 
-Entering _Incubation_ does not guarantee that the project will eventually get to _Mature_ state. Projects may never get to _Mature_ state. 
+Entering _Incubation_ does not guarantee that the project will eventually get to _Active_ state. Projects may never get to _Active_ state. 
 
-## Mature
-Projects that have successfully exited the _Incubation_ phase are in the _Mature_ phase.
+## Active
+Projects that have successfully exited the _Incubation_ phase are in the _Active_ phase.
 
 Anyone may propose that a project be deprecated, by submitting a rationale and identifying a substitute project/component (if any). The maintainers of  the project shall vote on such a request and if it passes, make that recommendation to the TSC. Members of the community that disagree with the request shall make their case before the TSC. The TSC shall consider all points of view and render a final decision to deprecate or not.
 
