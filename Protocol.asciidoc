@@ -234,8 +234,8 @@ message Proposal {
     // Script that is associated with the proposal
     bytes script = 7;
 
-    // Version dependencies of this proposal
-    bytes versionDependencies = 8;
+    // Simulation results of this proposal
+    bytes simulationResults = 8;
 
     // Certificate associated with this proposal
     bytes certificate = 9;
