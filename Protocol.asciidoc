@@ -213,7 +213,7 @@ message Hello {
 // A proposal for a Transaction
 message Proposal {
 
-    // The signed hash of all other properties in the message
+    // Signing of hash of all other properties in the message
     bytes signature = 1;
 
     // A version for identifying the format of this transaction
@@ -248,7 +248,7 @@ message Proposal {
 // An endorsement of a Proposal
 message Endorsement {
 
-    // A signed hash of the Proposal
+    // Signing of the Proposal hash
     bytes signature = 1;
 
 }
@@ -256,11 +256,14 @@ message Endorsement {
 // The transaction to be sent to consensus
 message Transaction {
 
+    // Signing of hash of all other properties in the message
+    bytes signature = 1;
+
     // Proposal
-    Proposal proposal = 1;
+    Proposal proposal = 2;
 
     // The endorsed proposals
-    repeated Endorsement endorsements = 2;
+    repeated Endorsement endorsements = 3;
 
 }
 ```
