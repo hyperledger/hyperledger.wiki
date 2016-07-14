@@ -210,48 +210,58 @@ message Hello {
 - Transaction
 ```
 
-// A transaction proposal
+// A proposal for a Transaction
 message Proposal {
 
+    // The signed hash of all other properties in the message
+    bytes signature = 1;
+
     // A version for identifying the format of this transaction
-    int32 version = 1;
+    int32 version = 2;
 
-    // The ID of the peer that submitted this transaction
-    bytes peerID = 2;
+    // The ID of the peer that submitted this proposal
+    bytes peerID = 3;
 
-    // An ID indicating the originator of this transaction
-    bytes onBehalfOf = 3;
+    // An ID indicating the originator of this proposal
+    bytes onBehalfOf = 4;
 
-    // Indicate delivery address of this transaction, such as a contract or account
-    bytes deliverTo = 4;
+    // Indicate delivery address of this transaction, such as a contract, account, endorser, etc.
+    bytes deliverTo = 5;
 
-    // The payload of the transaction
-    bytes payload = 5;
+    // The payload of the proposal
+    bytes payload = 6;
 
-    // Version dependencies of this transaction
-    bytes versionDependencies = 6;
+    // Script that is associated with the proposal
+    bytes script = 7;
 
-    // Certificate associated with this transaction
-    bytes certificate = 7;
+    // Version dependencies of this proposal
+    bytes versionDependencies = 8;
 
-    // The signature of the submitter of this transaction
-    bytes signature = 8;
+    // Certificate associated with this proposal
+    bytes certificate = 9;
 
-    // Nonce for this transaction
-    bytes nonce = 9;
+    // Nonce for this proposal
+    bytes nonce = 10;
 
 }
 
-// The transaction to be included in a block
+// An endorsement of a Proposal
+message Endorsement {
+
+    // A signed hash of the Proposal
+    bytes signature = 1;
+
+}
+
+// The transaction to be sent to consensus
 message Transaction {
 
-    // The original transaction proposal
+    // Proposal
     Proposal proposal = 1;
 
-    // Signatures validating this proposal
-    bytes signature = 2;
+    // The endorsed proposals
+    repeated Endorsement endorsements = 2;
 
-    // TODO - additional data
 }
 ```
 - Consensus
