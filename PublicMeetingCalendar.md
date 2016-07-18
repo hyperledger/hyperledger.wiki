@@ -31,16 +31,15 @@ Contact: Binh Nguyen, IBM
 
 Hyperledger Arch WG Biweekly meeting
 ------------------------------------   
-Next call 8 June 2016, 9 AM PT (noon ET)  
+Next call 20 July 2016, 9 AM PT (noon ET)  
 Meetings every other week (25 May, 8 June, 22 June) alternating with Identity WG
-Join WebEx meeting https://cisco.webex.com/ciscosales/j.php?MTID=mf70b3eb75944d925b2967da2244650d2  
-Meeting number: 208 983 747  
-Meeting password: EJP23Ui2  
+Join WebEx meeting https://cisco.webex.com/ciscosales/j.php?MTID=me65bf13b5db39e5d28f675071d8e2ef1  
+Meeting number: 206 807 875   
+Meeting password: EJP23Ui2 (35723842 from phones) 
 Join by phone  
 +1-408-525-6800 Call-in toll number (US/Canada)  
 +1-866-432-9903 Call-in toll-free number (US/Canada)  
-Access code: 208 983 747  
-Numeric meeting password: 86620926  
+Access code: 206 807 875   
 Contact: Ram Jagadeesan, Cisco  
 
 Hyperledger Identity WG Biweekly Meeting
