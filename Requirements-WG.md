@@ -128,6 +128,8 @@ The following list of use cases draws upon the Beyond Bitcoin graphic accompanyi
 
 ## Status updates
 
+* [2016-Jul-18](Requirements-WG-Status-2016-Jul-18)
+* [2016-Jul-11](Requirements-WG-Status-2016-Jul-11)
 * [2016-Jun-27](Requirements-WG-Status-2016-Jun-27)
 * [2016-Jun-20](Requirements-WG-Status-2016-Jun-20)
 * [2016-Jun-13](Requirements-WG-Status-2016-Jun-13)
