@@ -1,13 +1,13 @@
 ##Introduction
 
-The Hyperledger Project has defined a [lifecycle](https://github.com/hyperledger/hyperledger/wiki/Project-Lifecycle) for its projects but this definition does not specify in any detail what it takes for a project to be able to transition from the Incubation phase to the Active phase.
+The Hyperledger Project has defined a [lifecycle](https://github.com/hyperledger/hyperledger/wiki/Project-Lifecycle) for its projects but this definition does not specify in any detail what it takes for a project to be able to transition from the _Incubation_ phase to the _Active_ phase.
 
-This document is meant to fill this gap by defining a set of criteria to be considered before moving a project from Incubation to Active.
+This document is meant to fill this gap by defining a set of criteria to be considered before moving a project from _Incubation_ to _Active_.
 
-It is important to note that Active in this case refers to the project itself rather than its product and it is therefore more about the maturity of process than the maturity of the product or General Availability (GA).
+It is important to note that _Active_ in this case refers to the project itself rather than its product and it is therefore more about the maturity of process than the maturity of the product or General Availability (GA).
 
-For this reason this document defines two sets of exit criteria. The first one is made of requirements expected to be met by all projects before moving to Active. The second set lists examples of additional requirements typically defined at the onset of the project as goals to be met to exit incubation. There are expected to be documented in the [Proposal for a Hyperledger Improvement Project (HIP)](https://github.com/hyperledger/hyperledger/wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-%28HIP%29). Because not all projects have the same goals, the importance of each criteria and the exact definition of this second set of criteria may vary from one project to another.
-Ultimately the TSC is responsible for determining whether a project deserves to move to Active or not and this decision does not need to be solely based on these exit criteria. The purpose of these exit criteria is to help the TSC in its decision process by informing its members of key aspects of the project.
+For this reason this document defines two sets of exit criteria. The first one is made of requirements expected to be met by all projects before moving to _Active_. The second set lists examples of additional requirements typically defined at the onset of the project as goals to be met to exit incubation. There are expected to be documented in the [Proposal for a Hyperledger Improvement Project (HIP)](https://github.com/hyperledger/hyperledger/wiki/Proposal-Template-for-a-Hyperledger-Improvement-Project-%28HIP%29). Because not all projects have the same goals, the importance of each criteria and the exact definition of this second set of criteria may vary from one project to another.
+Ultimately the TSC is responsible for determining whether a project deserves to move to _Active_ or not and this decision does not need to be solely based on these exit criteria. The purpose of these exit criteria is to help the TSC in its decision process by informing its members of key aspects of the project.
 
 ##Minimum requirements
 
