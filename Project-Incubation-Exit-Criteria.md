@@ -1,6 +1,6 @@
 ##Introduction
 
-The Hyperledger Project has defined a [lifecycle](https://github.com/hyperledger/hyperledger/wiki/Project-Lifecycle)for its projects but this definition does not specify in any detail what it takes for a project to be able to transition from the Incubation phase to the Active phase.
+The Hyperledger Project has defined a [lifecycle](https://github.com/hyperledger/hyperledger/wiki/Project-Lifecycle) for its projects but this definition does not specify in any detail what it takes for a project to be able to transition from the Incubation phase to the Active phase.
 
 This document is meant to fill this gap by defining a set of criteria to be considered before moving a project from Incubation to Active.
 
