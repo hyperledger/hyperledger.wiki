@@ -24,6 +24,7 @@
 
 # Non-Financial
 
+* [Auctions in Art and Antiques](https://github.com/ITPeople-Blockchain/auction)
 * [Charity TBD](Use-Case-Charity)
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
