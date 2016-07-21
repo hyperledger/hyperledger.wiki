@@ -38,6 +38,8 @@ Projects seeking to graduate from _Incubation_ must:
 
 Entering _Incubation_ does not guarantee that the project will eventually get to _Active_ state. Projects may never get to _Active_ state. 
 
+The criteria to exit _Incubation_ are defined in the [Incubation Exit Criteria document](https://github.com/hyperledger/hyperledger/wiki/Project-Incubation-Exit-Criteria).
+
 ## Active
 Projects that have successfully exited the _Incubation_ phase are in the _Active_ phase.
 
