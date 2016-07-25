@@ -8,6 +8,8 @@ Welcome to the Hyperledger Project wiki.
 
 Projects
 
+* [README](https://github.com/hyperledger/hyperledger)
+
 * [Project Lifecycle](https://github.com/hyperledger/hyperledger/wiki/Project-Lifecycle)
 
 * [Project Incubation Exit Criteria](https://github.com/hyperledger/hyperledger/wiki/Project-Incubation-Exit-Criteria)
