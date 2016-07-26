@@ -2,6 +2,14 @@
 
 These are derived in part from conversations on the slack channels.
 
+### 0. The search boxes do not seem to look at Wiki page contents. How do I find something?
+
+* The github repository search functions (at the top of this page as well as the advanced search) do not appear to search the content of the Wiki pages. Neither does find-a-page search function on the Wiki itself, which appears to only search page titles.
+
+* Easiest alternative is a [site-specific external web search of the wiki](https://www.google.com/#q=site:https:%2F%2Fgithub.com%2Fhyperledger%2Fhyperledger%2Fwiki)
+
+* Easiest way to search across wiki, code, issues is to a [site-specific external web search of the entire Hyperledger github-hosted site](https://www.google.com/#q=site:https:%2F%2Fgithub.com%2Fhyperledger)
+
 ### 1. What is the Hyperledger project? Why was it created?
 
 * See the hyperledger.org homepage <https://www.hyperledger.org/>
