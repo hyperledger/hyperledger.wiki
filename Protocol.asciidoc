@@ -148,9 +148,17 @@ NOTE: Computer is performing as the lawyer above.  This introduces the idea of C
 
 It is critical to identify separation of duties among layers. This will assist with, for example, evaluating whether or not an alternative transport might be possible such as message queues (MQ), publish-subscribe (pub-sub) or multi-cast over UDP.
 
+###### Application
+
+Application layer is responsible for defining business level interactions required to implement a particular use case. It would, generally, describe protocols for multiple parties to leverage the blockchain without explicitly talking about the communication and storage needs. Term `transaction` is this context refers to business transactions between the specified participants.
+
+These protocols will vary depending on a use case and are out of scope for this document.
+
 ###### Messaging
 
-Messaging portion of the specification should include both message flows and message definitions (fields and types). Depending on the definition language we choose, it may also specify encoding (e.g. if protobuf format is used). Eventually, we may consider using a more formal definition language for this, such as ABNF (RFC5234).
+Messaging portion of the specification should include both message flows and message definitions (fields and types). These are the messages required to enable application level transactions within the blockchain. Term `transaction` is traditionally used in this context to describe an entry on a ledger or a state machine transition.
+
+Depending on the definition language we choose, it may also specify encoding (e.g. if protobuf format is used). Eventually, we may consider using a more formal definition language for this, such as ABNF (RFC5234).
 
 ###### Encoding
 	
