@@ -8,7 +8,7 @@ These are derived in part from conversations on the slack channels.
 
 * Easiest alternative is a [site-specific external web search of the wiki](https://www.google.com/#q=site:https:%2F%2Fgithub.com%2Fhyperledger%2Fhyperledger%2Fwiki)
 
-* Easiest way to search across wiki, code, issues is to a [site-specific external web search of the entire Hyperledger github-hosted site](https://www.google.com/#q=site:https:%2F%2Fgithub.com%2Fhyperledger)
+* Easiest way to search across wiki, code, issues is a [site-specific external web search of the entire Hyperledger github-hosted site](https://www.google.com/#q=site:https:%2F%2Fgithub.com%2Fhyperledger)
 
 ### 1. What is the Hyperledger project? Why was it created?
 
