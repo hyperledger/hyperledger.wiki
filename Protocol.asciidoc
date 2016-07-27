@@ -291,7 +291,16 @@ message Transaction {
 #### 5. Guidelines for Extending
 
 #### 6. REST API
+
+A basic common REST API between Hyperledger projects will help to facilitate the ability to build common tools and user interfaces.
+
+TODO - define responses
+
+- /chain
 - /block/<number>
+- /transaction/<id>
+- /statistics
+- /network
 
 #### 7. References
 
