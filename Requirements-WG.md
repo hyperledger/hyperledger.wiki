@@ -62,7 +62,7 @@ For the use-cases below, the status represents the following:
 
 ### Other use-cases
 
-* [Auctions in Art and Antiques](https://github.com/ITPeople-Blockchain/auction) - v0.23 Hyperledger/Fabric Code
+* [Auctions in Art and Antiques](https://github.com/hyperledger/hyperledger/wiki/Use-Case-%E2%80%93-Auctions-in-Art-and-Antiques) - v0.23 Hyperledger/Fabric Code
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking) - Raw
 * [Music Publishing](Use-Case-Music-Publishing) - In development
 * [Sensitive Record Tracking](Use-Case-Sensitive-Record-Tracking) - Raw
