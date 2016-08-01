@@ -6,16 +6,6 @@
 
 [Wikipedia](https://en.wikipedia.org/wiki/Know_your_customer)
 
-### Overview of the Business Problem or Opportunity
-
-* Demand for transparency to prevent environmental, social and health and safety problems
-* Control quality of a finished product as sum of qualities of components
-* Certifications: quality standard, fair trade, organic, ethical
-
-### Current Solution
-
-Certifiers assign labels such as _organic_ or _fair trade_ to a finished product. The consumers are asked to trust the label and have no means to verify the KYC of materials in the finished product. NGOs as centralized certifiers create an inherent bias and weakness in the system.
-
 ### Why Distributed Ledger technology?
 
 Blockchain removes the need to trust a third party by trusting the network-agreed data set.
