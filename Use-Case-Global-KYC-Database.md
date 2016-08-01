@@ -10,15 +10,15 @@
 
 There are several parts to the KYC process:
 
-* Acquiring personal information
+* Acquiring personal information  
 tell me your name and address and source of wealth
-* Acquiring proofs of personal information
+* Acquiring proofs of personal information  
 prove your name and address and source of wealth by showing me documents
-* Storage of personal information
+* Storage of personal information  
 so we can prove to regulators that we know you and have followed this process
-* Background checks, sometimes called CDD or Client Due Diligence
+* Background checks, sometimes called CDD or Client Due Diligence  
 so we can find out a little more about you and your background
-* Ongoing monitoring of changes to clients
+* Ongoing monitoring of changes to clients  
 so if you become a criminal, we can react appropriately
 
 ### Why Distributed Ledger technology?
