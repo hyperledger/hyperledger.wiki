@@ -1,5 +1,3 @@
-# Use Case – Auctions in Art and Antiques
-
 ## **Section 1 - Introduction**
 
 This is a Draft and will be updated
