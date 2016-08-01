@@ -1,7 +1,8 @@
 ## **Section 1 - Introduction**
 
 This is a Draft and will be updated
-Source code is available here: [Auctions in Art and Antiques](https://github.com/ITPeople-Blockchain/auction)
+
+*Source code* is available here: [Auctions in Art and Antiques](https://github.com/ITPeople-Blockchain/auction)
 
 ### **Overview of the Business Problem or Opportunity**
 
