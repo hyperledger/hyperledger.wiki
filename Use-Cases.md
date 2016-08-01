@@ -24,7 +24,7 @@
 
 # Non-Financial
 
-* [Auctions in Art and Antiques](https://github.com/ITPeople-Blockchain/auction)
+* [Auctions in Art and Antiques](https://github.com/hyperledger/hyperledger/wiki/Use-Case-%E2%80%93-Auctions-in-Art-and-Antiques)
 * [Charity TBD](Use-Case-Charity)
 * [Citizen ID Tracking](Use-Case-Citizen-ID-Tracking)
 * [Clinical Trial Results](Use-Case-Clinical-Trial-Results)
