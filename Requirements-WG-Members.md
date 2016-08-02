@@ -22,6 +22,9 @@ Requirements WG Members:
 |Mark Parzygnat                       |IBM                          |
 |Oleg Abdrashitov *                   |Altoros                      |
 |Jeremy Sevareid                      |Independent                  |
+|Ajit Krishnamohan                      |Airbus                  |
+|Thierry Chevalier                     |Airbus                  |
+|Nagesh Avusingi | Independent |
 
 \* _Leader_
 
