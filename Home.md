@@ -6,6 +6,7 @@
 ### Community Groups
 * [Connecting with the Hyperledger Project Community](https://www.hyperledger.org/community)
 * [Technical Steering Committee (TSC)](https://github.com/hyperledger/hyperledger/wiki/Technical-Steering-Committee)
+* [Architecture Working Group](https://github.com/hyperledger/hyperledger/wiki/Architecture-WG)
 * [Requirements Working Group](https://github.com/hyperledger/hyperledger/wiki/Requirements-WG)
 * [Fabric Technical Planning](https://github.com/hyperledger/hyperledger/wiki/PublicMeetingCalendar#hyperledger-project---fabric-technical-planning)
 * [Whitepaper Working Group](https://github.com/hyperledger/hyperledger/wiki/Whitepaper-WG)
