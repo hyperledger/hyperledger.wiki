@@ -1,7 +1,3 @@
-One-off Meetings 
-================
-None  
-
 Recurring meetings
 ==================
  
@@ -41,6 +37,11 @@ Join by phone
 +1-866-432-9903 Call-in toll-free number (US/Canada)  
 Access code: 206 807 875   
 Contact: Ram Jagadeesan, Cisco  
+
+[Google doc version of Arch WG meeting minutes](https://docs.google.com/document/d/139zLiMCJBLYVFR4dQd_2UqJOyJVEBjAB8PwxIwV6Wf0/edit)
+
+[hyperledger-arch-wg mailing list](mailto:hyperledger-arch-wg@lists.hyperledger.org)
+
 
 Hyperledger Identity WG Biweekly Meeting
 ----------------------------------------   
