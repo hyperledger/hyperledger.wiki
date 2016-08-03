@@ -17,12 +17,9 @@ Can't access your meeting? Get help:  https://meetings.webex.com/collabs/#/suppo
 Contact: Oleg Abdrashitov, Altoros  
 
 Hyperledger Project - Fabric Technical Planning
------------------------------------------------  
-Every Monday, 10:00 am ET | 1 hr  
-https://meetings.webex.com/collabs/meetings/join?uuid=M7ME8OZ0FX8ZY45U79CEWHFSOD-9VIB  
-Meeting number: 195 533 376  
-Audio Connection:  +1-415-655-0001 US TOLL  
-Access code: 195 533 376  
+-----------------------------------------------
+This meeting has been replaced by the mailing list at  http://lists.hyperledger.org/mailman/listinfo/hyperledger-fabric  
+See http://lists.hyperledger.org/pipermail/hyperledger-fabric/2016-August/000183.html for more details  
 Contact: Binh Nguyen, IBM  
 
 Hyperledger Arch WG Biweekly meeting
@@ -78,9 +75,8 @@ Contact: Christopher Allen, Blockstream [<ChristopherA@Blockstream.com>](mailto:
 
 Hyperledger Protocol WG Weekly meeting
 --------------------------------------
-Every Tuesday, 10:00 AM (Eastern Time, UTC-05:00) for 1 hr  
-Join Google Hangout from slack channel #protocol  
-Or directly via https://hangouts.google.com/hangouts/_/event/c5kp9mr44v81lqghhq02enl1pn8  
+This meeting has been replaced by the mailing list at  http://lists.hyperledger.org/mailman/listinfo/hyperledger-technical-discuss  
+See http://lists.hyperledger.org/pipermail/hyperledger-fabric/2016-August/000183.html for more details  
 Working document: https://github.com/hyperledger/hyperledger/wiki/Protocol  
 Contact: Binh Nguyen, IBM  
 
