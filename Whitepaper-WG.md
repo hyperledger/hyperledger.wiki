@@ -1,5 +1,5 @@
 ***
-Whitepaper [Draft v1.0.1] (https://docs.google.com/document/d/1Z4M_qwILLRehPbVRUsJ3OF8Iir-gqS-ZYe7W-LE9gnE/pub) (published June 22, 2016)
+Whitepaper [Draft v2.0.0] (https://docs.google.com/document/d/1Z4M_qwILLRehPbVRUsJ3OF8Iir-gqS-ZYe7W-LE9gnE/pub) (published August 3, 2016)
 
 Please provide feedback to the Whitepaper working group through our [Feedback Form] (https://docs.google.com/forms/d/1giX0cCgW8xQxOHDNoDsCt4-2cI_rjJL00QQ2dJOvEYg/viewform)
 
@@ -11,6 +11,7 @@ Feedback submissions are available for view [here]
 * [Members](Whitepaper-WG-Members)
 
 * Status updates
+  * [2016-Aug-03](Whitepaper-WG-Status-2016-Aug-03)  
   * [2016-Jul-20](Whitepaper-WG-Status-2016-Jul-20)  
   * [2016-Jul-06](Whitepaper-WG-Status-2016-Jul-06)
   * [2016-Jun-22](Whitepaper-WG-Status-2016-Jun-22)
