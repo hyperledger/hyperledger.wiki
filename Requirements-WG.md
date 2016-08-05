@@ -1,4 +1,6 @@
-## Meetings:
+# Requirements Working Group
+
+## Meetings
 
 Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
@@ -12,13 +14,12 @@ Please add yourself to the list of attendees: [Live Meeting Notes Google Doc](ht
 ## WG Working documents
 
 * [Members](Requirements-WG-Members)
-* [Use Case Development Dashboard](Use-Case-Development-Dashboard)
-  * _We may want to consider [reformatting the inventory of use cases, their status and active editors](Reformatted-Use-Case-Dashboard) {JCMS}_
 * [Use Case Template](Use-Case-Template)
 * [Challenges facing the Requirements WG](https://docs.google.com/document/d/1BlWWgtGArBb7v_cJsaJ9SsMclRHNfEdaJ623CrDHez8/edit)
 * [OBC / Fabric Use Cases](https://github.com/hyperledger/fabric/blob/master/docs/biz/usecases.md)
 * Risk and Mitigation Framework 
     * [Presentation - "Fit for What Purpose? Managing Hyperledger Community Expectations"](https://docs.google.com/presentation/d/1a1y4DQEQh9AUrUkSBZAYUNE_l4TQe-yxRo9Ri8IPBao/edit?usp=sharing)
+* [Draft Use Case Inventory Spreadsheet](https://docs.google.com/spreadsheets/d/1w0l1-fDCPN8b1TYoE2vi59gWoG3WQLVAfdxrtT103LM/edit?usp=sharing)
 
 ## Active use-cases
 
