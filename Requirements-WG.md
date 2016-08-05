@@ -17,6 +17,8 @@ Please add yourself to the list of attendees: [Live Meeting Notes Google Doc](ht
 * [Use Case Template](Use-Case-Template)
 * [Challenges facing the Requirements WG](https://docs.google.com/document/d/1BlWWgtGArBb7v_cJsaJ9SsMclRHNfEdaJ623CrDHez8/edit)
 * [OBC / Fabric Use Cases](https://github.com/hyperledger/fabric/blob/master/docs/biz/usecases.md)
+* Risk and Mitigation Framework 
+    * [Presentation - "Fit for What Purpose? Managing Hyperledger Community Expectations"](https://docs.google.com/presentation/d/1a1y4DQEQh9AUrUkSBZAYUNE_l4TQe-yxRo9Ri8IPBao/edit?usp=sharing)
 
 ## Active use-cases
 
