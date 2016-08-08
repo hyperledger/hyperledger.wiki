@@ -44,15 +44,17 @@ Roles:
 * Regulators
 * Government Authorities
 
-*User Story* Consumer wants to open a bank account and brings the documents needed for KYC procedure to the branch. The documents are verified, originals sighted and scanned. As there is no record for the consumer in the global KYC database the data and images are uploaded, the record is created and the consumer is given a key to his record. Retail bank now has read only access to the identity record and write access to update consumer's risk profile.
+*User Story* Consumer wants to open a bank account and brings the documents needed for KYC procedure to the branch. The documents are verified, originals sighted and scanned. As there is no record for the consumer in the global KYC database the data and images are uploaded, the record is created and the consumer is given a key to his record. Retail Bank now has read only access to the identity record and write access to update consumer's risk profile.
 
-*User Story* Consumer wants to apply for a mortgage and the mortgage bank requires a subset of identity data the consumer already has in the global KYC database. Consumer fills out an application on the mortgage bank's website and invokes a procedure similar to third pary _login with_ which opens a window hosted by the KYC server prompting consumer which attributes of his record to share with the mortgage bank. Consumer inputs his key and selects only the ones needed for his mortgage application and allows to share the data. Mortgage bank now has read only access to the record.
+*User Story* Consumer wants to apply for a mortgage and Mortgage Bank requires a subset of identity data the consumer already has in the global KYC database. Consumer fills out an application on Mortgage Bank's website and invokes a procedure similar to third pary _login with_ which opens a window hosted by the KYC server prompting consumer which attributes of his record to share with Mortgage Bank. Consumer inputs his key and selects only the ones needed for his mortgage application and allows to share the data. Mortgage Bank now has read only access to the record; this fact is recorded on the ledger.
+
+*User Story* Regulator queries the ledger to check if Mortgage Bank followed KYC procedures for Consumer.
 
 *User Story* Retail bank sees unusual activity in consumer's account and updates consumer's record in the KYC database with a risk flag.
 
-*User Story* Consumer refinances his mortgage: he applies on another mortgage bank's website, allows to share his identity data and at the same time revokes the access by the original mortgage bank.
+*User Story* Consumer refinances his mortgage: he applies on another mortgage bank's website, allows to share his identity data and at the same time revokes the access by the original Mortgage Bank.
 
-*User Story* Consumer asks a Government Authority to verify and _stamp_ an individual document uploaded to the KYC database as valid. Authority has write access to add an attribute marking this particular document as valid. Authority verifies the document against their own database.
+*User Story* Consumer asks Government Authority to verify and _stamp_ an individual document uploaded to the KYC database as valid. Authority has write access to add an attribute marking this particular document as valid. Authority verifies the document against their own database.
 
 *User Story* Regulator creates requirements for an identity record to bear a stamp of approval: a certain number of documents need to be stamped by Authorities. Consumers can build up reputation by having their KYC record endorsed by trusted parties.
 
@@ -63,4 +65,17 @@ Roles:
 ### Privacy Requirements
 
 **Selective visibility**
+
+Data: customer documents such as SSN, tax returns, scans of ids, property titles.
+
+  * only store commitments -- hashes of documents on blockchain -- while documents themselves are stored in ipfs, S3, Google Drive
+
+    * blockchain only records the fact that some parties decrypted, examined and verified
+    * how is it then different from tlsnotary.org?
+    * in order to decrypt docs stored outside the customer needs to give out keys to each bank that needs to see them. Do we pass these keys via blockchain? Store them on blockchain?
+
+  * store customer data on blockchain
+    * what are validating nodes, are they permitted to see the data? if so we're increasing risk by multiplying points of access
+    * zero knowledge proof
+    * are validating nodes the ones permitted by the customer to see the data? Is it possible to designate validators like this? perhaps per chaincode (then each customer data becomes a separate chaincode)? 
 
