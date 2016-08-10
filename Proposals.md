@@ -1,5 +1,7 @@
 Please post project proposals as Google docs that are visible and commentable by all with link and link here with date.
 
+2016-08-09 - Hyperledger Improvement Project: _**Hyperledger-py**_ [Proposal](https://docs.google.com/document/d/1N-KbwlFb7Oo_pTG2NjjLTqwlhqp_kjyv5fco7VH8WrE/edit)
+
 2016-07-13 - Hyperledger Explorer [Proposal]
 (https://docs.google.com/document/d/1AqDmhfmAAOsQJm923xe8iPHNt0TIF79WERPiIEFGJCI/edit)
 
