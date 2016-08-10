@@ -5,6 +5,7 @@
    * We'll start with creating an outline of the paper
    * We'll write some descriptive text on our whitepaper wiki explaining our Latex strategy
 * Reviewed and resolved remaining (internal) comments on the whitepaper
+* Discussed additions to the Glossary... Mic and Hart to work on "Blockchain" and "Distributed Ledger" glossary definitions.
 * Discussed next steps, strategy for getting additional input/feedback
    * Add this topic to the HLP TSC agenda
    * Request explicit feedback from TSC members on distributing to HLP Board for review and approval
