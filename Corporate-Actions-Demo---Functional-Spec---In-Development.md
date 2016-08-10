@@ -1,0 +1,56 @@
+# Overview
+
+The corporate actions demo will demonstrate how a blockchain based corporate actions hub will greatly reduce the complexity of corporate actions life cycle.
+
+## Scenarios
+
+The corporate actions demo will demonstrate three key functions of corporate actions processing.
+
+Scenario 1:  Announcement of a mandatory corporate action  
+
+Scenario 2: Announcement of a voluntary corporate action and processing shareholder elections  
+
+Scenario 3: Proxy voting
+
+## Current state issues and benefits demonstrated
+
+TBD - describe the current state issues and benefits using blockchain enabled solution. Key benefits include
+- avoiding the inefficient hierarchical dissemination of information
+- standardized formats for announcing CA
+- realtime dissemination of information to interested parties
+- avoiding repeated data scrubbing
+- avoiding isolated and repetitive solutions by different parties to communicate CA and capture shareholder elections
+- efficient and trusted communication channel to collect proxy voting
+- more..
+
+
+# Initial Setup
+
+TBD - we need to describe setting up the initial state for all actors. Actors to include - Issuer, Registrar, CSD, Fund Manager, Custodian and Investor
+
+TBD- Add diagram to show the corporate actions solution overview. This includes a CA Hub and all actors interacting with the hub.
+
+# Scenario 1: Announcement of a mandatory corporate action
+
+TBD
+
+# Scenario 2: Announcement of a voluntary corporate action and processing shareholder elections  
+
+- E-Fun Inc. decides to raise additional capital by means of a rights issue. After finalizing the CA details internally, the company uses the Announcements feature of the corporate actions hub to announce the rights issue, a voluntary CA. The company representative creates the CA details using a 'Announce a CA' web page and saves for publication along with the prospectus and other required documents.  
+
+- The CA Hub will capture the Rights issue announcement in a pre-defined standard format and publishes the CA  
+- All the interested parties that subscribed to the firm E-Fun are alerted regarding the new CA  
+- All the shareholders of the company receive notification of the rights issue along with the supporting documentation.  
+- Shareholders access the web page to make elections. Each shareholder selects one of the following options, Exercise rights, Expire rights [todo: add correct options]  
+- Shareholder elections are recorded
+
+
+# Scenario 3: Proxy voting
+
+TBD
+
+# Mock screens
+
+# Conclusion
+
+
