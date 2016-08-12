@@ -57,9 +57,11 @@ TBD
 ## Screen 1 - Announce a Corporate Action![Announce Cash Dividend](https://github.com/nageshavusingi/hyperledger/blob/master/Announce%20Cash%20Dividend.png)
 
 ## Screen 2 - View Corporate Action Announcements
-![View CA Annoucements](https://github.com/nageshavusingi/hyperledger/blob/master/View%20CA%20List.png)
+![View CA Announcements](https://github.com/nageshavusingi/hyperledger/blob/master/View%20CA%20List.png)
 
-## Screen 3 - 
+## Screen 3 - View CA Details
+Same as Screen 1 but readonly.
+
 ## Interface 1 - Announcement
 
 # Conclusion
