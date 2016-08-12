@@ -21,6 +21,7 @@ TBD - describe the current state issues and benefits using blockchain enabled so
 - avoiding repeated data scrubbing
 - avoiding isolated and repetitive solutions by different parties to communicate CA and capture shareholder elections
 - efficient and trusted communication channel to collect proxy voting
+- cut down the time from announcement to closing of proxy vote   
 - more..
 
 
