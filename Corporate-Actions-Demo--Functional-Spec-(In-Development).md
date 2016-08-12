@@ -32,11 +32,12 @@ TBD- Add diagram to show the corporate actions solution overview. This includes 
 
 # Scenario 1: Announcement of a mandatory corporate action
 
-TBD
+- E-Fun Inc. decides to a cash dividend. After finalizing the CA details internally, the company representative creates the CA announcement using the 'Announce a CA' webpage and saves for publishing.
+- The dividend issue announcement is published to all interested parties who subscribed for E-Fun events. Each of the individual parties receive alerts. They can view the announcement details and also programmatically integrate for downstream processing.
 
 # Scenario 2: Announcement of a voluntary corporate action and processing shareholder elections  
 
-- E-Fun Inc. decides to raise additional capital by means of a rights issue. After finalizing the CA details internally, the company uses the Announcements feature of the corporate actions hub to announce the rights issue, a voluntary CA. The company representative creates the CA details using a 'Announce a CA' web page and saves for publication along with the prospectus and other required documents.  
+- E-Fun Inc. decides to raise additional capital by means of a rights issue. After finalizing the CA details internally, the company uses the Announcements feature of the corporate actions hub to announce the rights issue, a voluntary CA. The company representative creates the CA details using the 'Announce a CA' web page and saves for publication along with the prospectus and other required documents.  
 
 - The CA Hub will capture the Rights issue announcement in a pre-defined standard format and publishes the CA  
 - All the interested parties that subscribed to the firm E-Fun are alerted regarding the new CA  
@@ -49,7 +50,12 @@ TBD
 
 TBD
 
-# Mock screens
+# Mock screens/Interfaces
+
+## Screen 1 - Announce a Corporate Action
+## Screen 2 - View CA Details
+## Screen 3 - 
+## Interface 1 - Announcement
 
 # Conclusion
 
