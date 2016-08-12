@@ -32,7 +32,7 @@ TBD- Add diagram to show the corporate actions solution overview. This includes 
 
 # Scenario 1: Announcement of a mandatory corporate action
 
-- E-Fun Inc. decides to a cash dividend. After finalizing the CA details internally, the company representative creates the CA announcement using the 'Announce a CA' webpage and saves for publishing.
+- E-Fun Inc. decides to issue a cash dividend. After finalizing the CA details internally, the company representative creates the CA announcement using the 'Announce a CA' webpage and saves for publishing.
 - The dividend issue announcement is published to all interested parties who subscribed for E-Fun events. Each of the individual parties receive alerts. They can view the announcement details and also programmatically integrate for downstream processing.
 
 # Scenario 2: Announcement of a voluntary corporate action and processing shareholder elections  
