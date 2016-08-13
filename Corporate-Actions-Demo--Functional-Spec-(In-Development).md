@@ -29,8 +29,7 @@ TBD - describe the current state issues and benefits using blockchain enabled so
 
 TBD - we need to describe setting up the initial state for all actors. Actors to include - Issuer, Registrar, CSD, Fund Manager, Custodian and Investor
 
-TBD- Add diagram to show the corporate actions solution overview. This includes a CA Hub and all actors interacting with the hub.
-![CA Hub Business Capabilities](https://github.com/nageshavusingi/hyperledger/blob/master/CA%20Hub%20Business%20Capabilities.png)
+Corporate actions lifecycle involves multiple functions from announcements to settlements and reconciliation. The following diagram identifies the CA lifecycle functions that are supported by the CA Hub. Rest of the functions (ex: Calculation of holdings, Income processing etc.) are done outside the hub solution. These functionalities may also be developed using a blockchain solution, but this demo focusses on the identified functions that involve information flows across the participants. ![CA Hub Business Capabilities](https://github.com/nageshavusingi/hyperledger/blob/master/CA%20Hub%20Business%20Capabilities.png)
 
 # Scenario 1: Announcement of a mandatory corporate action
 
