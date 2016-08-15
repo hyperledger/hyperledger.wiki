@@ -2,6 +2,15 @@
 
 ## Meetings
 
+The weekly call is cancelled in order to accommodate many timezones.
+If you disagree and would like to continue the call please reply to the thread on the mailing list.
+Please use the mailing list to continue the discussions.
+
+General information about the mailing list is at:
+
+  https://lists.hyperledger.org/mailman/listinfo/hyperledger-requirements-wg
+
+
 Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
 Meeting number: 196 738 789  
