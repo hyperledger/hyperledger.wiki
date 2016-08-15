@@ -2,6 +2,16 @@
 
 The corporate actions demo will demonstrate how a blockchain based corporate actions hub will greatly reduce the complexity of corporate actions life cycle.
 
+Corporate actions lifecycle involves multiple functions from announcements to settlements and reconciliation. So the blockchain solution for corporate actions may be take different forms based on which functions of the lifecycle are implemented on the blockchain. Following are couple of possible options:
+
+Option 1: An asset servicer may implement blockchain based solutions to process corporate actions internally to support functionality such as event capture, validation, entitlements processing, income processing, payments etc.
+
+Option 2: An exchange, industry consortium or a CSD (ex: DTCC) can implement a corporate actions hub that focusses only on announcements and information flows among participants. The functions such as entitlements calculation, income processing and payments etc may be implemented by the asset services/custodians using internal solutions which may or may not use blockchain. 
+
+This demo is focused on option 2 - how an exchange, industry consortium or a CSD can implement a corporate actions hub for use of all participants of the CA lifecycle. The following model shows the capabilities supported by the CA Hub.
+
+![CA Hub Business Capabilities](https://github.com/nageshavusingi/hyperledger/blob/master/CA%20Hub%20Business%20Capabilities.png)
+
 ## Scenarios
 
 The corporate actions demo will demonstrate three key functions of corporate actions processing.
@@ -28,8 +38,6 @@ TBD - describe the current state issues and benefits using blockchain enabled so
 # Initial Setup
 
 TBD - we need to describe setting up the initial state for all actors. Actors to include - Issuer, Registrar, CSD, Fund Manager, Custodian and Investor
-
-Corporate actions lifecycle involves multiple functions from announcements to settlements and reconciliation. The following diagram identifies the CA lifecycle functions that are supported by the CA Hub. Rest of the functions (ex: Calculation of holdings, Income processing etc.) are done outside the hub solution. These functionalities may also be developed using a blockchain solution, but this demo focusses on the identified functions that involve information flows across the participants. ![CA Hub Business Capabilities](https://github.com/nageshavusingi/hyperledger/blob/master/CA%20Hub%20Business%20Capabilities.png)
 
 # Scenario 1: Announcement of a mandatory corporate action
 
