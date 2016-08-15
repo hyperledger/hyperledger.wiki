@@ -37,7 +37,7 @@ TBD - describe the current state issues and benefits using blockchain enabled so
 
 # Initial Setup
 
-TBD - we need to describe setting up the initial state for all actors. Actors to include - Issuer, Registrar, CSD, Fund Manager, Custodian and Investor
+![Demo initial setup](https://github.com/nageshavusingi/hyperledger/blob/master/Demo%20Initial%20Setup.png)
 
 # Scenario 1: Announcement of a mandatory corporate action
 
