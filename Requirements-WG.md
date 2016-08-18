@@ -2,16 +2,10 @@
 
 ## Meetings
 
-The weekly call is cancelled in order to accommodate many timezones.
-If you disagree and would like to continue the call please reply to the thread on the mailing list.
-Please use the mailing list to continue the discussions.
+Bi-Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 
-General information about the mailing list is at:
+Next calls are: Aug 29, Sep 12, Sep 26, Oct 10, Oct 24...
 
-  https://lists.hyperledger.org/mailman/listinfo/hyperledger-requirements-wg
-
-
-Weekly on Mondays, 1 hour starting at 8:00 am PT San Francisco (Pacific Daylight Time, GMT-07:00)  
 When it's time, start the meeting from [here](https://meetings.webex.com/collabs/meetings/join?uuid=M89ZLZTITWEHMAFOP31X0UVN81-9VIB)  
 Meeting number: 196 738 789  
 Audio Connection:  +1-415-655-0001 US TOLL  
@@ -19,6 +13,11 @@ Can't access your meeting? Get [help](https://meetings.webex.com/collabs/#/suppo
 
 Please add yourself to the list of attendees: [Live Meeting Notes Google Doc](https://docs.google.com/document/d/1PMYUk5Q9nNvvj1TVQARHbbKYXshqX1iy-QlmrF5LheE/edit). 
 
+## Mailing List
+
+Please use the mailing list to continue the discussions.
+
+[General information about the mailing list](https://lists.hyperledger.org/mailman/listinfo/hyperledger-requirements-wg)
 
 ## WG Working documents
 
