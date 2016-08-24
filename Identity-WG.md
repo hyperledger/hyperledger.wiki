@@ -6,19 +6,29 @@ Bi-weekly Meetings
 
 The Hyperledger Identity WG has a regular meetings bi-weekly (every other week) alternating with Architecture WG, at 12pm EDT (9am PDT) using WebEx. For information on upcoming meetings, see the [Public Meeting Calendar](https://github.com/hyperledger/hyperledger/wiki/PublicMeetingCalendar).
 
-Notes & Recordings from Meetings
---------------------------------
+Notes from Meetings
+-------------------
 
 Notes for all meetings are shared in a single document, a shared Google Docs file: https://docs.google.com/document/d/1nVkjhSlghjc4KFWEYDU2B0ztWCFh1CK8a7VmqwFsnKY/edit?usp=sharing
 
-The Identity Working Group (WG) held a meeting as part of the face-to-face technical session hosted by the DTCC on May 5, 2016.
+Recordings & Slides from Meetings
+---------------------------------
 
-The raw notes from the session are on the following pages:
-* https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Potential-Substreams
-* https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Work-Items
-* https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Use-Cases-Inventory
+### Ethereum & uPort
 
-In August 2016 we held 3 meetings on the topic of IBM’s Membership Services architecture as used by Hyperledger Fabric. 
+On August 10, 2016 [Christian Lundquist](mailto:christian.lundkvist@consensys.net) shared with the Hyperledger Identity WG how identity works with Ethereum and how the uPort smart contract architecture extends that model.
+
+The recording for this session is at:
+
+https://meetings.webex.com/collabs/url/4fOxESiQ1vKyF2kMBDfdppKXDPJdqE_2hzAvrDz3Ff000000
+
+The slides are at:
+
+?
+
+### Membership Services Architecture
+
+In July 2016 we held 3 meetings on the topic of IBM’s Membership Services architecture as used by Hyperledger Fabric. 
 
 The recording of the 1st Identity WG meeting is available at:
 https://meetings.webex.com/collabs/url/i-271A2F8IRqjuDCoiWed_-ISAS5bOQTOm-1Vi5O_GS00000
@@ -31,6 +41,15 @@ The recording for the 2nd meeting is available at: https://meetings.webex.com/co
 The slides for the 2nd meeting are available at:
 https://www.dropbox.com/s/4my9v4uo9ynn8kf/2016-07-13_MembershipServicesInHyperledgerFabric_Part2.pdf?dl=0
 
-The recording for the 3rd meeting is available at: 
+The recording for the 3rd meeting (no new slides) is available at: 
 
-https://meetings.webex.com/collabs/url/4fOxESiQ1vKyF2kMBDfdppKXDPJdqE_2hzAvrDz3Ff000000
+https://meetings.webex.com/collabs/url/DuOi6XgjLT8s3WRp8MYPfR3n7iQHy7mggC_rfAsA5M400000
+
+### Identity WG May 2016 F2F
+
+The Identity Working Group (WG) held a meeting as part of the face-to-face technical session hosted by the DTCC on May 5, 2016.
+
+The raw notes from the session are on the following pages:
+* https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Potential-Substreams
+* https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Work-Items
+* https://github.com/hyperledger/hyperledger/wiki/Identity-WG---Use-Cases-Inventory
