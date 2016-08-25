@@ -24,7 +24,7 @@ https://meetings.webex.com/collabs/url/4fOxESiQ1vKyF2kMBDfdppKXDPJdqE_2hzAvrDz3F
 
 The slides are at:
 
-[https://www.dropbox.com/s/8ljfcu22clqgj5k/hyperledger_uport.pdf?dl=0]()
+https://www.dropbox.com/s/8ljfcu22clqgj5k/hyperledger_uport.pdf?dl=0
 
 ### Membership Services Architecture
 
