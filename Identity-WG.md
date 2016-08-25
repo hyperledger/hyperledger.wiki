@@ -16,7 +16,7 @@ Recordings & Slides from Meetings
 
 ### Ethereum & uPort
 
-On August 10, 2016 [Christian Lundquist](mailto:christian.lundkvist@consensys.net) shared with the Hyperledger Identity WG how identity works with Ethereum and how the uPort smart contract architecture extends that model.
+On August 10, 2016 [Christian Lundkvist](mailto:christian.lundkvist@consensys.net) shared with the Hyperledger Identity WG how identity works with Ethereum and how the uPort smart contract architecture extends that model.
 
 The recording for this session is at:
 
