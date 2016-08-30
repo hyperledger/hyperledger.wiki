@@ -64,7 +64,7 @@ Members should be able to specify at run time who has access to their ledger.
 #### pseudonymity of members
 Members should be able to invoke smart contracts without disclosing 
 their identity. Yet there must be a mechanism to trace back the invoker to the member for audit or within a smart contract.
-> Example?
+> Example: HIPAA the health information privacy rule has covers the case where patients join a research study for a new drug. Doctors conducting the study keep a paper record in their own files of patients receiving the drug and those getting a placebo. Studies often cover multiple universities and institutions and HIPPA requires patients are identified by pseudonym for means of contacting patients to collect and report efficacy findings to FDA.        
 
 #### identity based access
 Smart contracts should be able to determine identities of invoking members.
