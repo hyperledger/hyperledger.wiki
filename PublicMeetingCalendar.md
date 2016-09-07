@@ -43,7 +43,7 @@ Contact: Ram Jagadeesan, Cisco
 Hyperledger Identity WG Biweekly Meeting
 ----------------------------------------
 
-The Hyperledger Identity WG has a regular meetings biweekly (every other week — 7 Sep, 21 Sep, 5 Oct) alternating with Architecture WG, at 12pm EDT (9am PDT) using WebEx.
+The Hyperledger Identity WG has a regular meetings biweekly (every other week — 21 Sep, 5 Oct, 19 Oct) alternating with Architecture WG, at 12pm EDT (9am PDT) using WebEx.
 
 ### Next Meeting ###
 NO MEETING AUGUST 24th OR SEPTEMBER 7th.
