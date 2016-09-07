@@ -46,9 +46,9 @@ Hyperledger Identity WG Biweekly Meeting
 The Hyperledger Identity WG has a regular meetings biweekly (every other week — 7 Sep, 21 Sep, 5 Oct) alternating with Architecture WG, at 12pm EDT (9am PDT) using WebEx.
 
 ### Next Meeting ###
-NO MEETING AUGUST 24th
+NO MEETING AUGUST 24th OR SEPTEMBER 7th.
 
-Our next meeting will be September 7th, at 12pm EDT (9am PDT).
+Our next meeting will be September 21st, at 12pm EDT (9am PDT). Mic Bowman of Intel will be discussing the architecture of Hyperledger Sawtooth’s EPR (End Point Registry).
 
 ### Meeting Details ###
 
