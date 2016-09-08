@@ -3,10 +3,11 @@
 * Whitepaper Walkthrough Planning: Agreed to schedule for Wednesday, Sept 14. Dave to reach out to Todd to help with the webconference, audio conference, promotion, etc.
 * Discussed state of visuals in the whitepaper... Renat volunteered to propose enhanced diagrams.
 * Reviewed the structure of the whitepaper walkthrough
+
 Section	Name	Pages	Duration (min)	Time	Who
-___
+_______________________________________________________
  	Introductions	 	4	13:00	Dave
----
+-----------------------------------------------------------
 1	Abstract	1	5	13:04	Murali
 ---
 2	Background	2-3	5	13:09	Murali
