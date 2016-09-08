@@ -4,6 +4,7 @@
 * Discussed state of visuals in the whitepaper... Renat volunteered to propose enhanced diagrams.
 * Reviewed the structure of the whitepaper walkthrough
 
+_________________________________________________________
 Section	Name	Pages	Duration (min)	Time	Who
 _______________________________________________________
  	Introductions	 	4	13:00	Dave
