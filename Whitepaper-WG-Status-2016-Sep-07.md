@@ -4,9 +4,13 @@
 * Discussed state of visuals in the whitepaper... Renat volunteered to propose enhanced diagrams.
 * Reviewed the structure of the whitepaper walkthrough
 Section	Name	Pages	Duration (min)	Time	Who
+___
  	Introductions	 	4	13:00	Dave
+---
 1	Abstract	1	5	13:04	Murali
+---
 2	Background	2-3	5	13:09	Murali
+---
 3	Why a new Blockchain	4	5	13:14	Hart
 4	Our Vision	4-8	7	13:19	Hart
 5	Industry Use Cases	8-11	7	13:26	Stefan
