@@ -9,6 +9,7 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 > You can also dial in using your phone. United States (toll-free): 1 877 309 2070 United States: +1 (312) 757-3119 Access Code: 613-310-429
 
 **Minutes**  
+* September 15, 2016 minutes (coming shortly) / [recording](https://drive.google.com/open?id=0Bz1YdkaP6DJtcWMyRDdQOWVvb2M)
 * September 8, 2016 [minutes](https://drive.google.com/open?id=1KDRLMR5vQMzsvW-9UM7nreFkW6gdtu7CXcv9kSnTafs) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MMHloWVJpeFpZRWc)
 * September 1, 2016 [minutes](https://drive.google.com/open?id=1oY-ZSv58dw6k7nCPZKPj5h_ROwH-yjTOawdqKbGUcBE) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MX1FTcjEweTFfWEU)
 * August 25, 2016 no meeting
