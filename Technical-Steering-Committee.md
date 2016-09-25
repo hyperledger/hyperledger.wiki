@@ -10,7 +10,7 @@ Mailing list: [https://lists.hyperledger.org/mailman/listinfo/hyperledger-tsc](h
 
 **Minutes**  
 * September 29, 2016 no meeting
-* September 22, 2016 minutes (coming soon) / recording (coming soon) / [JPM Quorum Intro Deck](https://drive.google.com/open?id=0B42vMkapQi1MSEVaa2tuVEtXZXM)
+* September 22, 2016 minutes (coming soon) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MXy1SRU5UVnV0YkU) / [JPM Quorum Intro Deck](https://drive.google.com/open?id=0B42vMkapQi1MSEVaa2tuVEtXZXM)
 * September 15, 2016 [minutes](https://drive.google.com/open?id=1fnonb-SYdHCHmpQmzJEeLpHLWPzb1T7Z2irHtPnRxT8) / [recording](https://drive.google.com/open?id=0Bz1YdkaP6DJtcWMyRDdQOWVvb2M)
 * September 8, 2016 [minutes](https://drive.google.com/open?id=1KDRLMR5vQMzsvW-9UM7nreFkW6gdtu7CXcv9kSnTafs) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MMHloWVJpeFpZRWc)
 * September 1, 2016 [minutes](https://drive.google.com/open?id=1oY-ZSv58dw6k7nCPZKPj5h_ROwH-yjTOawdqKbGUcBE) / [recording](https://drive.google.com/open?id=0B42vMkapQi1MX1FTcjEweTFfWEU)
