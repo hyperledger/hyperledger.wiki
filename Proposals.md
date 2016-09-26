@@ -1,5 +1,8 @@
 Please post project proposals as Google docs that are visible and commentable by all with link and link here with date.
 
+2016-09-26 - Hyperledger Improvement Project: _**Iroha**_ 0.1 [Proposal]
+(https://docs.google.com/a/soramitsu.co.jp/document/d/1sN-6mv-m85NlbI3ZjwFkDT0izTcxbUaZN9LjLEe045Y/edit?usp=sharing)
+
 2016-08-31 - Hyperledger Release Taxonomy 0.3 [Proposal](https://docs.google.com/document/d/19hZBOj4QklSJa2Fj3kHEwx1_R1T1rdRTXBseF6mzCN0/edit?usp=sharing)
 
 2016-08-10 - Hyperledger Improvement Project: _**Hyperledger Explorer**_ [Proposal](https://docs.google.com/document/d/11VfetBwc-AhFwihJU9cT37lShkkAVkUCvb8RCnS85Fw/edit?usp=sharing)
