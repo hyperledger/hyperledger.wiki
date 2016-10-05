@@ -11,6 +11,7 @@ Feedback submissions are available for view [here]
 * [Members](Whitepaper-WG-Members)
 
 * Status updates
+  * [2016-Oct-05](Whitepaper-WG-Status-2016-Oct-05)  
   * [2016-Sep-28](Whitepaper-WG-Status-2016-Sep-28)  
   * [2016-Sep-21](Whitepaper-WG-Status-2016-Sep-21)  
   * [2016-Sep-07](Whitepaper-WG-Status-2016-Sep-07)  
