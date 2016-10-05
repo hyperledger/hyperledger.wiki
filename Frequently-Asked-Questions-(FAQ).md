@@ -27,6 +27,7 @@ These are derived in part from conversations on the slack channels.
 ### 4. Is there a review group for use cases?
 
   * Yes. Take a look at the Requirements Working Group's page <https://github.com/hyperledger/hyperledger/wiki/Requirements-WG>
+<https://hyperledgerproject.slack.com/messages/requirements/> Slack discussion channel for requirements
 
 ### 5. Where is the document of APIs with definitions of methods and their descriptions, which is generated from source code?
 
@@ -42,7 +43,7 @@ These are derived in part from conversations on the slack channels.
 ### 7. How do I provide feedback? How do I make suggestions? How do I log bugs?
 
 * Please do share feedback… if there are specific things you would like to see addressed, please open an issue in the appropriate/relevant repository. There is an issue list for each repository. For example:
-     * fabric's is <https://github.com/hyperledger/fabric/issues>
+     * fabric's is <https://jira.hyperledger.org/projects/FAB/issues/FAB-192?filter=allopenissues>
      * sawtooth-core's is <https://github.com/hyperledger/sawtooth-core/issues>
      * hyperledger's is <https://github.com/hyperledger/hyperledger>
 
