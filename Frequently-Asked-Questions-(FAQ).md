@@ -17,6 +17,8 @@ These are derived in part from conversations on the slack channels.
 ### 2. How do I connect with the technical community?
 
 * <https://www.hyperledger.org/community>
+* <http://hyperledgerproject.slack.com> - Channel based instant messaging system 
+* <http://stackoverflow.com/questions/tagged/hyperledger> - Technical questions
 
 ### 3. What are the projects and where do I learn more? How do I get started as a contributor?
 
