@@ -1,5 +1,5 @@
 * In attendance: Hart, Mic, Ram, David. Regrets: Tamas, Murali, Renat, Nic, Stefan
-* Reviewed and agreed last weeks minutes
+* Reviewed and agreed last week's minutes
 * Reflecting on the broad range of feedback received during the TSC whitepaper walk through we explored the following questions:
    * Who is the audience we are writing to?
    * What are the objectives of the whitepaper?
@@ -10,5 +10,5 @@
    * Capture the concepts of the 'Umbrella organization' and clarify 
    * Establish a common vocabulary for discussing technology and usages
    * Establish a future vision of HLP... where do we see HLP 1, 2, 4 years from now
-* Lets get Brian and Richard to attend our next working group in preparation for soliciting additional feedback from the TSC on moving the paper forward.
+* Let's get Brian and Richard to attend our next working group in preparation for soliciting additional feedback from the TSC on moving the paper forward.
  
