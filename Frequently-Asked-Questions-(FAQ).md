@@ -79,3 +79,5 @@ on the Securities Transaction Lifecycle](http://www.swiftinstitute.org/wp-conten
 ### 12. Where can I learn more about membership services?
 
 * [Membership services presentation by Jonathan Levi to the Identity Working Group on 2016-06-23](https://github.com/hyperledger/hyperledger/blob/master/2016-06-23_Hyperledger%20Membership%20Services%20Presentation.pdf)
+
+* Design doc, changes often - https://docs.google.com/document/d/1TRYHcaT8yMn8MZlDtreqzkDcXx0WI50AV2JpAcvAM5w/edit
