@@ -4,7 +4,7 @@
    * Who is the audience we are writing to?
    * What are the objectives of the whitepaper?
    * Is the whitepaper the medium for detailing and solidifying our new vision of the HLP as an umbrella organization for multiple blockchain projects?
-   * How do we best reconcile the new umbrella organization vision with the original objective of establishing standards that enable distributed application developers to develop their applications for the broadest customer base?
+   * How do we best reconcile the new umbrella organization vision with the original objective of establishing standards that enable distributed application developers to develop their applications for the broadest customer base? Are we trying to prevent fragmentation or are we embracing it?
    * What are the next steps we need to take to move this paper forward?
 * Proposal: allocate time during the next TSC to propose and vote on acceptance on a short list of objectives for the whitepaper:
    * Call for action to back and drive the HLP as the preeminent means for advancing distributed ledger technologies
