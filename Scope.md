@@ -1,1 +1,1 @@
-Presentation with [scope](https://docs.google.com/presentation/d/1B4ix-7DDMxJccDZXzfUudXjosUUbT54UAfjZYqn9fiI/edit?usp=sharing) defined
+Moved to [Scope](https://wiki.hyperledger.org/community/scope)
