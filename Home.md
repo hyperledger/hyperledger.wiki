@@ -1,3 +1,6 @@
+#
+# BEWARE: This wiki is being transitioned to [https://wiki.hyperledger.org](https://wiki.hyperledger.org). Do not add any new content here!
+
 # Welcome to the Hyperledger Project's wiki.
 
 ### Ongoing Incubated Projects
