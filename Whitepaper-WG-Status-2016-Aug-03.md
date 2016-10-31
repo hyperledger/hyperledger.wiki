@@ -1,2 +1,1 @@
-* reviewed and accepted the revised glossary section of the document
-* agreed to publish current version as Draft 2.0
+Moved to [Whitepaper WG Status 2016 Aug 03](https://wiki.hyperledger.org/groups/whitepaper/status/2016-08-03.md)
