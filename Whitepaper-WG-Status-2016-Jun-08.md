@@ -1,4 +1,1 @@
-* Continued discussion on RGB feedback
-* Reviewed and accepted revisions to the Vision section
-* Reviewed and accepted minor revisions throughout the whitepaper
-* Agreed to publish current version as Draft v1.0.0
+Moved to [Whitepaper WG Status 2016 Jun 08](https://wiki.hyperledger.org/groups/whitepaper/status/2016-06-08.md)
