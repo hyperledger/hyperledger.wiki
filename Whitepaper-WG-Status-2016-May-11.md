@@ -1,1 +1,1 @@
-Team held a 2-hour session reviewing the breakout group edits to the document.
+Moved to [Whitepaper WG Status 2016 May 11](https://wiki.hyperledger.org/groups/whitepaper/status/2016-05-11.md)
