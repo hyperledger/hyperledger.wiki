@@ -1,1 +1,1 @@
-TBD
+Moved to [https://wiki.hyperledger.org/requirements/use-cases/use-case-foreign-exchange](https://wiki.hyperledger.org/requirements/use-cases/use-case-foreign-exchange)
