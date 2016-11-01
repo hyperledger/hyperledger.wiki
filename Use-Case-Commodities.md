@@ -1,1 +1,1 @@
-TBD
+Moved to [https://wiki.hyperledger.org/requirements/use-cases/use-case-commodities](https://wiki.hyperledger.org/requirements/use-cases/use-case-commodities)
