@@ -1,3 +1,1 @@
-TBD
-
-Ideas: https://www.cryptocoinsnews.com/report-block-chain-will-revolutionize-charitable-giving/
+Moved to [https://wiki.hyperledger.org/requirements/use-cases/use-case-charity](https://wiki.hyperledger.org/requirements/use-cases/use-case-charity)
