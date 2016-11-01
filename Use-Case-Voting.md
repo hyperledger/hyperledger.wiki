@@ -1,5 +1,1 @@
-Voting - record that a particular person voted no more than once and ability to count votes.
-
-See, for example:  
-
-* http://www.v-initiative.org/
+Moved to [https://wiki.hyperledger.org/requirements/use-cases/use-case-voting](https://wiki.hyperledger.org/requirements/use-cases/use-case-voting)
