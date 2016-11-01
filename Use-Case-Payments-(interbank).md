@@ -1,8 +1,1 @@
-Jatinder Bali will author this
-
-Payments (interbank):
-
-Financial institutions process hundreds of thousands of interbank payments per day on behalf of their clients. These payment transactions occur over multiple networks such as the Fed Wire, CHIPS, ACH.
-* Money Markets
-* Commodities
-* Fixed Income
+Moved to [https://wiki.hyperledger.org/requirements/use-cases/use-case-payments-interbank](https://wiki.hyperledger.org/requirements/use-cases/use-case-payments-interbank)
