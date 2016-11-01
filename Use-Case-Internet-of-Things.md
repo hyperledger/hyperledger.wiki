@@ -1,1 +1,1 @@
-TBD
+Moved to [https://wiki.hyperledger.org/requirements/use-cases/use-case-internet-of-things](https://wiki.hyperledger.org/requirements/use-cases/use-case-internet-of-things)
