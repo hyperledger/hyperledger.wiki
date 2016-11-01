@@ -1,5 +1,1 @@
-### Introduction
-Placeholder for credit card ecosystem use case.
-
-### References
-[Mastercard's Developer APIs](https://developer.mastercard.com/portal/display/api/API)
+Moved to [https://wiki.hyperledger.org/requirements/use-cases/use-case-credit-cards](https://wiki.hyperledger.org/requirements/use-cases/use-case-credit-cards)
